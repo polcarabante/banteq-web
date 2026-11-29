@@ -1,11 +1,11 @@
-const endpoint='https://api.eu.ovhcloud.com/v1/order/cart';
+const endpoint='https://eu.api.ovh.com/1.0/order/cart';
 let cart,expires=0;
 async function cartId(){
   if(!cart||Date.now()>=expires){
     expires=Date.now()+15*60000;
     cart=fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ovhSubsidiary:'ES'}),signal:AbortSignal.timeout(5000)})
-      .then(async r=>{if(!r.ok)throw Error();const {cartId}=await r.json();if(!cartId)throw Error();return cartId;})
-      .catch(err=>{cart=null;throw err;});
+      .then(async r=>{if(!r.ok)throw Error('OVH cart '+r.status);const {cartId}=await r.json();if(!cartId)throw Error();return cartId;})
+      .catch(err=>{console.warn('domain cart',err.message);cart=null;throw err;});
   }
   return cart;
 }
@@ -21,17 +21,20 @@ export default async function handler(req,res){
       try{
         if(!id)throw Error();
         const r=await fetch(endpoint+'/'+id+'/domain?domain='+encodeURIComponent(name),{signal:AbortSignal.timeout(7500)});
-        if(!r.ok)throw Error();
+        if(!r.ok)throw Error('OVH lookup '+r.status);
         const offers=await r.json();
         const available=offers.some(o=>o.action==='create'&&o.orderable===true);
         return {name,status:available?'available':offers.length?'unavailable':'unknown'};
-      }catch{
+      }catch(err){
+        console.warn('domain lookup',err.message);
         try{
-          const r=await fetch('https://rdap.org/domain/'+name,{headers:{Accept:'application/rdap+json'},signal:AbortSignal.timeout(5500)});
+          const suffix=name.split('.').pop();
+          const rdap={com:'https://rdap.verisign.com/com/v1/domain/',net:'https://rdap.verisign.com/net/v1/domain/',cat:'https://rdap.nic.cat/domain/'};
+          const r=await fetch((rdap[suffix]||'https://rdap.org/domain/')+name,{headers:{Accept:'application/rdap+json'},signal:AbortSignal.timeout(5500)});
           const data=await r.json();
           if(r.ok&&data.objectClassName==='domain')return {name,status:'unavailable'};
           if(r.status===404&&data.errorCode===404)return {name,status:'unregistered'};
-        }catch{}
+        }catch(err){console.warn('domain registry',err.message);}
         return {name,status:'unknown'};
       }
     }));
