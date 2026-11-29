@@ -1,4 +1,4 @@
-import {groups,steps,sections,features,styles} from './schema.mjs';
+import {groups,steps,sections,features,styles,brandColors,isColor} from './schema.mjs';
 import {templatesFor} from './gallery.mjs';
 import {describe,animations,scenes} from './brief.mjs';
 const $=s=>document.querySelector(s), panel=$('#panel'), form=$('#brief'), storage='banteq.web.brief.v1';
@@ -12,6 +12,32 @@ function field([key,label,type,required]){
  const attrs=' name="'+esc(key)+'" '+(required?'required':'')+' maxlength="'+(type==='area'?1800:220)+'"';
  return '<label class="field">'+esc(label)+(required?' *':'')+(type==='area'?'<textarea'+attrs+'>'+esc(a[key])+'</textarea>':'<input type="'+type+'"'+attrs+' value="'+esc(a[key])+'">')+'</label>';
 }
+const swatches = [
+ ['Negro','#171717'],['Blanco','#FFFFFF'],['Marfil','#F5EFDF'],['Gris','#64748B'],
+ ['Azul marino','#162C51'],['Azul','#2563EB'],['Turquesa','#0D9488'],['Verde','#24734D'],
+ ['Lila','#A78BFA'],['Violeta','#713BB8'],['Rosa','#DB5287'],['Rojo','#C63838'],
+ ['Coral','#F47B68'],['Naranja','#F38A30'],['Dorado','#C79B40'],['Marrón','#795548']
+];
+function colorPalettes(){
+ return '<h3>Colores de tu web</h3><p>Escoge una muestra o ajusta un color a medida. Usaremos la tipografía de la plantilla.</p><div class="brand-palettes">'+Object.entries(brandColors).map(([key,label])=>{
+   const color=isColor(a[key])?a[key].toUpperCase():'';
+   const options=swatches.map(([name,hex])=>'<button type="button" class="swatch" data-key="'+key+'" data-hex="'+hex+'" style="--swatch:'+hex+'" title="'+name+'" aria-label="'+label+' · '+name+'" aria-pressed="'+(color===hex)+'"></button>').join('');
+   return '<fieldset class="palette"><legend>'+label+'</legend><div class="swatches">'+options+'</div><label class="custom-color">Personalizar <input type="color" name="'+key+'" value="'+(color||'#808080')+'"></label><output aria-live="polite">'+(color||'Color de la plantilla')+'</output><button type="button" class="reset-color" data-key="'+key+'" data-hex="">Usar color de la plantilla</button></fieldset>';
+ }).join('')+'</div>';
+}
+function showColor(box,hex){
+ box.querySelector('output').textContent=hex||'Color de la plantilla';
+ box.querySelectorAll('.swatch').forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.hex===hex)));
+}
+form.addEventListener('click',event=>{
+ const button=event.target.closest('button[data-hex]');
+ if(!button)return;
+ const {key,hex}=button.dataset;
+ if(hex)a[key]=hex;else delete a[key];
+ button.closest('fieldset').querySelector('input[type=color]').value=hex||'#808080';
+ showColor(button.closest('fieldset'),hex);
+ save();
+});
 function choices(name,title,values){
  return '<fieldset><legend>'+title+' *</legend><div class="options">'+values.map(v=>'<label class="choice"><input required type="radio" name="'+name+'" value="'+esc(v)+'"'+checked(a[name]===v)+'> '+esc(v)+'</label>').join('')+'</div></fieldset>';
 }
@@ -38,7 +64,7 @@ function design(){
 function render(focus=false){
  $('#steps').innerHTML=steps.map((s,i)=>'<span '+(i===step?'aria-current="step"':'')+'>'+(i+1)+'. '+s+'</span>').join('');
  let html='<h2 id="title" tabindex="-1">'+steps[step]+'</h2><p>Los campos con * son obligatorios.</p>';
- if(step===1)html+=design();
+ if(step===1)html+=design()+colorPalettes();
  if(step===2)html+='<h3>¿Qué secciones quieres incluir? *</h3><p>Selecciona al menos una. Si falta material, indica quién lo preparará.</p>'+detailList(sections,'sec:','detalle:');
  if(step===3)html+='<h3>¿Qué tiene que poder hacer el visitante?</h3><p>Selecciona las funciones que necesites.</p>'+detailList(features,'fun:','flujo:');
  html+=groups[step].map(field).join('');
@@ -46,7 +72,7 @@ function render(focus=false){
  panel.innerHTML=html;$('#prev').hidden=step===0;$('#next').textContent=step===4?'Enviar cuestionario':'Continuar';$('#status').textContent='';
  if(focus)$('#title').focus();
 }
-form.addEventListener('input',e=>{const el=e.target;if(!el.name)return;a[el.name]=el.type==='checkbox'?el.checked:el.value;save();if($('.summary'))$('.summary').textContent=describe(a);});
+form.addEventListener('input',e=>{const el=e.target;if(!el.name)return;if(el.type==='color')showColor(el.closest('fieldset'),el.value.toUpperCase());a[el.name]=el.type==='checkbox'?el.checked:el.value;save();if($('.summary'))$('.summary').textContent=describe(a);});
 form.addEventListener('change',e=>{const n=e.target.name;if(n==='style'||n==='motion'||n?.startsWith('sec:')||n?.startsWith('fun:')){const value=e.target.value;
  if(n==='style'&&a.template!=='delegar'&&!templatesFor(a.style).some(g=>g.id===a.template))delete a.template;
  if(n==='style'&&a.style!==styles[1]){delete a.motion;delete a.motionNotes;}

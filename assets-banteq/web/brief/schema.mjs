@@ -26,8 +26,11 @@ export const features = {
 };
 export const groups = [
   [['empresa','Nombre comercial','text',true],['contacto','Persona responsable','text',true],['email','Correo para hablar del proyecto','email',true],['actividad','¿Qué vendes y en qué zona trabajas?','area',true],['publico','¿Quién es tu cliente ideal y qué necesita resolver?','area',true],['objetivo','¿Qué acción principal quieres que haga el visitante?','text',true],['ventaja','¿Por qué te eligen a ti? ¿Qué prueba o ejemplo podemos mostrar?','area'],['idiomas','Idiomas de la web e idioma principal','text',true]],
-  [['marca','Colores, tipografías, tono de voz y elementos que debemos evitar','area'],['referencias','¿Qué te gusta de la plantilla elegida? Puedes añadir otras webs y explicar qué tomarías de cada una.','area']],
+  [['evitar','¿Hay algún elemento visual que quieras evitar?','area'],['referencias','¿Qué te gusta de la plantilla elegida? Puedes añadir otras webs y explicar qué tomarías de cada una.','area']],
   [['estructura','¿Qué orden prefieres? ¿Qué secciones tendrán página propia?','area'],['material','Enlaces a logotipo, fotos, vídeos, textos y carpeta de materiales con permiso de lectura','area'],['redaccion','¿Qué contenidos están aprobados y cuáles quieres que redactemos o fotografiemos?','area']],
   [['movil','¿Qué acción debe quedar más a mano en el móvil? ¿Algún requisito de accesibilidad?','area'],['seo','Localidades y búsquedas por las que quieres que te encuentren','area'],['metricas','¿Qué resultados quieres medir? Indica herramientas y eventos si los conoces.','area']],
   [['dominio','¿Tienes dominio, alojamiento y correo corporativo? Indica dirección y proveedores.','area'],['legal','Datos del titular y enlaces a textos de privacidad, cookies, venta o reservas que ya tengas','area'],['plazo','Fecha deseada y motivo, si tienes un lanzamiento previsto','text'],['presupuesto','Presupuesto orientativo','text'],['aprobacion','¿Quién aprobará la web y qué comprobará antes de publicarla?','area'],['pendientes','Material pendiente, dudas y decisiones que delegas en Banteq','area']]
 ];
+
+export const brandColors = {principal:'Color principal',secundario:'Color secundario'};
+export const isColor = value => typeof value==='string' && /^#[0-9a-f]{6}$/i.test(value);

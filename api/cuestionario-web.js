@@ -1,6 +1,6 @@
 import {createHash} from 'node:crypto';
 import {notionClient} from '../lib/notion-diagnostico.mjs';
-import {groups,features,sections,styles} from '../public/banteq/brief/schema.mjs';
+import {groups,features,sections,styles,brandColors,isColor} from '../public/banteq/brief/schema.mjs';
 import {templatesFor} from '../public/banteq/brief/gallery.mjs';
 import {animations,describe} from '../public/banteq/brief/brief.mjs';
 
@@ -16,6 +16,7 @@ export function valid(a){
     if(required&&(typeof a[key]!=='string'||!a[key].trim()))return false;
     if(a[key]!==undefined&&(typeof a[key]!=='string'||a[key].length>(type==='area'?1800:220)))return false;
   }
+  if(Object.keys(brandColors).some(key=>a[key]!==undefined&&!isColor(a[key])))return false;
   return styles.includes(a.style)&&(a.style!==styles[1]||(animations.includes(a.motion)&&(a.motion==='Sin animación'||(typeof a.motionNotes==='string'&&a.motionNotes.trim().length>0))))&&
     (a.template==='delegar'||templatesFor(a.style).some(g=>g.id===a.template))&&Object.keys(sections).some(k=>a['sec:'+k]===true)&&
     [...Object.keys(sections).map(k=>'sec:'+k),...Object.keys(features).map(k=>'fun:'+k)].every(k=>a[k]===undefined||typeof a[k]==='boolean');

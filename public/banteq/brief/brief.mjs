@@ -1,4 +1,4 @@
-import {groups,steps,sections,features,styles} from './schema.mjs';
+import {groups,steps,sections,features,styles,brandColors,isColor} from './schema.mjs';
 import {gallery} from './gallery.mjs';
 export const scenes=[
   {name:'Un recorrido por dentro',example:'El tren de Margon',description:'El visitante entra en el vagón y descubre qué fabrica Margon en cada zona. Imagina ese recorrido por tu local, una vivienda o una máquina.',url:'https://margon-web.vercel.app/',video:'/banteq/margon-demo.mp4'},
@@ -18,6 +18,8 @@ export function describe(a){
    if(i===1){
      const ref=gallery.find(x=>x.id===a.template);
      lines.push('Estilo: '+a.style,'Plantilla base: '+(ref?ref.name+' — '+ref.url:'A criterio de Banteq'));
+     lines.push('Tipografía: conservar la de la plantilla elegida.');
+     for(const [key,label] of Object.entries(brandColors))lines.push(label+': '+(isColor(a[key])?a[key].toUpperCase():'Usar el de la plantilla'));
      if(ref?.demo)lines.push('Demo de la plantilla: '+ref.demo);
      if(a.style===styles[1]){
        const scene=scenes.find(s=>s.name===a.motion);
