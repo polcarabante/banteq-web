@@ -1,6 +1,6 @@
 import {groups,steps,sections,features,styles} from './schema.mjs';
-import {gallery} from './gallery.mjs';
-import {describe,animations} from './brief.mjs';
+import {templatesFor} from './gallery.mjs';
+import {describe,animations,scenes} from './brief.mjs';
 const $=s=>document.querySelector(s), panel=$('#panel'), form=$('#brief'), storage='banteq.web.brief.v1';
 let a={},step=0,busy=false;
 try{const draft=JSON.parse(sessionStorage.getItem(storage));if(draft&&typeof draft==='object')a=draft;}catch{}
@@ -19,15 +19,21 @@ function detailList(items,prefix,detail){
  return Object.entries(items).map(([name,hint])=>'<div><label class="choice" style="display:inline-block;margin:.25rem 0"><input type="checkbox" name="'+prefix+esc(name)+'"'+checked(a[prefix+name])+'> '+esc(name)+'</label>'+(a[prefix+name]?field([detail+name,hint,'area']):'')+'</div>').join('');
 }
 function design(){
- const cards=gallery.map(g=>'<article class="card"><img loading="lazy" src="'+esc(g.image)+'" alt="Vista previa de '+esc(g.name)+'"><label><input type="radio" name="template" required value="'+esc(g.id)+'"'+checked(a.template===g.id)+'> '+esc(g.name)+'</label><small>'+esc(g.description)+'</small><a href="'+esc(g.url)+'" target="_blank" rel="noopener noreferrer">Ver plantilla en Lovable</a></article>').join('');
+ const personality=choices('style','¿Qué personalidad quieres para la web?',styles);
+ if(!a.style)return personality;
+ const link=(url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+esc(label)+'</a>';
+ const cards=templatesFor(a.style).map(g=>'<article class="card"><img loading="lazy" src="'+esc(g.image)+'" alt="Vista previa de '+esc(g.name)+'"><label><input type="radio" name="template" required value="'+esc(g.id)+'"'+checked(a.template===g.id)+'> '+esc(g.name)+'</label><small>'+esc(g.description)+'</small>'+link(g.url,'Ver plantilla en '+(g.provider||'Lovable'))+(g.demo?link(g.demo,'Probar la demo'):'')+'</article>').join('');
  let motion='';
  if(a.style===styles[1]){
-   motion=choices('motion','¿Qué tipo de animación te gustaría?',animations);
-   if(a.motion&&a.motion!=='Sin animación'){
-     motion+=(animations.indexOf(a.motion)<3?'<div class="motion '+(['','zoom','slide'][animations.indexOf(a.motion)])+'"><b>Banteq.</b></div><button type="button" id="play">Ver ejemplo de movimiento</button>':'')+field(['motionNotes','¿Qué elemento se anima, en qué sección y cuándo? Por ejemplo, al entrar, al pulsar o al hacer scroll. Añade referencias.','area']);
-   }
+   const examples=scenes.map(s=>{
+     const media=s.video?'<video controls playsinline muted preload="metadata" aria-label="'+esc(s.example)+'" src="'+s.video+'#t=0.1"></video>':'<img loading="lazy" alt="'+esc(s.example)+'" src="'+esc(s.image)+'">';
+     return '<article class="card">'+media+'<label><input required type="radio" name="motion" value="'+esc(s.name)+'"'+checked(a.motion===s.name)+'> '+esc(s.name)+'</label><small>'+esc(s.description)+'</small>'+link(s.url,'Explorar · '+s.example)+'</article>';
+   }).join('');
+   motion='<fieldset><legend>¿Qué experiencia te gustaría crear? *</legend><p>Explora los ejemplos y elige la idea que mejor encaje con tu negocio.</p><div class="gallery">'+examples+'</div><div class="options scene-options">'+animations.slice(scenes.length).map(v=>'<label class="choice"><input required type="radio" name="motion" value="'+v+'"'+checked(a.motion===v)+'> '+v+'</label>').join('')+'</div></fieldset>';
+   if(a.motion&&a.motion!=='Sin animación')motion+=field(['motionNotes','Cuéntanos tu escena. ¿Qué ve el visitante al empezar, qué puede hacer y qué descubre al final? Puedes pegar un enlace a otra animación.','area',true]);
  }
- return choices('style','¿Qué personalidad quieres para la web?',styles)+motion+'<h3>Elige una plantilla de partida *</h3><p>El sector es orientativo. Fíjate en las imágenes, los colores y la forma de organizar el contenido.</p><div class="gallery">'+cards+'</div><p><label class="choice"><input required type="radio" name="template" value="delegar"'+checked(a.template==='delegar')+'> Prefiero que Banteq elija la plantilla</label></p>';
+ const heading=a.style===styles[0]?'Plantillas sencillas y discretas':a.style===styles[1]?'Plantillas expresivas e interactivas':'Explora los dos estilos';
+ return personality+'<h3>'+heading+' *</h3><p>Elige un diseño de partida. Puedes adaptar una plantilla de otro sector.</p><div class="gallery">'+cards+'</div><p><label class="choice"><input required type="radio" name="template" value="delegar"'+checked(a.template==='delegar')+'> Prefiero que Banteq elija la plantilla</label></p>'+motion;
 }
 function render(focus=false){
  $('#steps').innerHTML=steps.map((s,i)=>'<span '+(i===step?'aria-current="step"':'')+'>'+(i+1)+'. '+s+'</span>').join('');
@@ -41,8 +47,10 @@ function render(focus=false){
  if(focus)$('#title').focus();
 }
 form.addEventListener('input',e=>{const el=e.target;if(!el.name)return;a[el.name]=el.type==='checkbox'?el.checked:el.value;save();if($('.summary'))$('.summary').textContent=describe(a);});
-form.addEventListener('change',e=>{const n=e.target.name;if(n==='style'||n==='motion'||n?.startsWith('sec:')||n?.startsWith('fun:')){const value=e.target.value;render();Array.from(form.elements).find(x=>x.name===n&&x.value===value)?.focus();}});
-form.addEventListener('click',e=>{if(e.target.id==='play'){const el=$('.motion');el.classList.remove('play');void el.offsetWidth;el.classList.add('play');}});
+form.addEventListener('change',e=>{const n=e.target.name;if(n==='style'||n==='motion'||n?.startsWith('sec:')||n?.startsWith('fun:')){const value=e.target.value;
+ if(n==='style'&&a.template!=='delegar'&&!templatesFor(a.style).some(g=>g.id===a.template))delete a.template;
+ if(n==='style'&&a.style!==styles[1]){delete a.motion;delete a.motionNotes;}
+ save();render();Array.from(form.elements).find(x=>x.name===n&&x.value===value)?.focus();}});
 panel.addEventListener('toggle',()=>{if($('.summary'))$('.summary').textContent=describe(a);},true);
 $('#prev').onclick=()=>{if(!busy&&step>0){step--;render(true);}};
 form.onsubmit=async e=>{
