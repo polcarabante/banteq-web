@@ -1,4 +1,4 @@
-import {groups,steps,sections,features,styles,brandColors,isColor} from './schema.mjs';
+import {groups,steps,sections,features,styles,brandColors,isColor,sectionOrder} from './schema.mjs';
 import {gallery} from './gallery.mjs';
 export const scenes=[
   {name:'Un recorrido por dentro',example:'El tren de Margon',description:'El visitante entra en el vagón y descubre qué fabrica Margon en cada zona. Imagina ese recorrido por tu local, una vivienda o una máquina.',url:'https://margon-web.vercel.app/',video:'/banteq/margon-demo.mp4'},
@@ -28,7 +28,11 @@ export function describe(a){
        if(a.motion!=='Sin animación'&&a.motionNotes)lines.push('Así quiere adaptarla el cliente: '+a.motionNotes);
      }
    }
-   if(i===2||i===3)for(const name of Object.keys(i===2?sections:features))if(a[(i===2?'sec:':'fun:')+name])lines.push(name+'\n'+(a[(i===2?'detalle:':'flujo:')+name]||'Pendiente de concretar'));
+   if(i===2)sectionOrder(a).forEach((name,index)=>lines.push((index+1)+'. '+name+' · '+(a['pagina:'+name]?'Página propia':'Sección en portada')+'\n'+(a['detalle:'+name]||'Pendiente de concretar')));
+   if(i===3){
+     for(const name of Object.keys(features))if(a['fun:'+name])lines.push(name+'\n'+(a['flujo:'+name]||'Pendiente de concretar'));
+     if(a['fun:Agenda y reservas']&&a.crearAgenda)lines.push('Banteq debe crear el sistema de agenda y reservas.');
+   }
  });
  return lines.join('\n\n');
 }
