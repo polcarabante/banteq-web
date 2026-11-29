@@ -2659,6 +2659,25 @@ def structured_data(rel, titulo="", descripcion=""):
     return _ld(ld_organizacion(), ld_pagina(url, titulo, descripcion), ld_migas((titulo.split(" | ")[0], url)))
 
 
+HOME_SHARE = {
+    "index.html": (
+        "es", "Banteq Digital | Automatización y webs a medida",
+        "Ahorra tiempo en tu empresa con automatizaciones, IA y desarrollo web a medida.",
+        "Banteq. Menos tareas. Más tiempo. Automatización, IA y webs a medida.",
+    ),
+    "ca/index.html": (
+        "ca", "Banteq Digital | Automatització i webs a mida",
+        "Estalvia temps a la teva empresa amb automatitzacions, IA i desenvolupament web a mida.",
+        "Banteq. Menys tasques. Més temps. Automatització, IA i webs a mida.",
+    ),
+    "en/index.html": (
+        "en", "Banteq Digital | Automation and custom websites",
+        "Save time in your business with workflow automation, AI and custom web development.",
+        "Banteq. Fewer tasks. More time. Automation, AI and custom websites.",
+    ),
+}
+
+
 def apply_seo():
     """Cada página se identifica a sí misma ante buscadores y redes. La plantilla dejaba en todas
     canonical y og:url = "/" (para Google, todas eran copias de la home) y el título, la descripción
@@ -2683,10 +2702,12 @@ def apply_seo():
             assert n == 1, f"{rel}: {attr} aparece {n} veces"
             return head
 
+        home_share = HOME_SHARE.get(rel)
+        social_title, social_desc = home_share[1:3] if home_share else (title, desc)
         for attr in ('property="og:title"', 'name="twitter:title"'):
-            head = meta(attr, title, head)
+            head = meta(attr, social_title, head)
         for attr in ('property="og:description"', 'name="twitter:description"'):
-            head = meta(attr, desc, head)
+            head = meta(attr, social_desc, head)
         # Las páginas de proyecto se comparten con su propia imagen (la tarjeta del proyecto).
         ruta_pagina = rel[: -len("index.html")].strip("/")
         idioma = ID.idioma_de(ruta_pagina)
@@ -2695,13 +2716,25 @@ def apply_seo():
         pr = next((x for x in C.PROYECTOS if m_pr and x["slug"] == m_pr.group(1)), None)
         imagen = f"{C.SITIO}/framerusercontent.com/images/{pr['tarjeta']}" if pr else og_image
         imagen_alt = f"{C.NOMBRE_ALTERNATIVO}: automatización, inteligencia artificial y desarrollo web"
-        if pr:
+        if home_share:
+            idioma_tarjeta, _, _, imagen_alt = home_share
+            imagen = f"{C.SITIO}/banteq/social/banteq-compartir-{idioma_tarjeta}.jpg"
+        elif pr:
             imagen_alt = f"Web de {pr['cliente']}, proyecto de Banteq" if idioma == "es" else tr(idioma, pr["titulo"])
         for attr in ('property="og:image"', 'name="twitter:image"'):
             head = meta(attr, imagen, head)
-        extra = (f'<meta property="og:image:alt" content="{html.escape(imagen_alt)}">'
-                 f'<meta property="og:site_name" content="{C.NOMBRE_SITIO}">'
+        alt_tag = f'<meta property="og:image:alt" content="{html.escape(imagen_alt)}">'
+        if home_share:
+            og_image_tag = f'<meta property="og:image" content="{imagen}">'
+            head = head.replace(og_image_tag, og_image_tag
+                                + '\n    <meta property="og:image:type" content="image/jpeg">'
+                                + '\n    <meta property="og:image:width" content="1200">'
+                                + '\n    <meta property="og:image:height" content="630">'
+                                + f'\n    {alt_tag}')
+        extra = (f'<meta property="og:site_name" content="{C.NOMBRE_SITIO}">'
                  f'<meta property="og:locale" content="{ID.LOCALE[idioma]}">')
+        if not home_share:
+            extra = alt_tag + extra
         # Páginas con versión en los dos idiomas: cada una declara las dos (y la de castellano como
         # opción por defecto), para que Google enseñe a cada persona la de su idioma.
         grupo = ID.grupo_de(ruta_pagina)
