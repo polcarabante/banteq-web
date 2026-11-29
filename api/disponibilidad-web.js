@@ -1,4 +1,4 @@
-const endpoint='https://eu.api.ovh.com/v1/order/cart';
+const endpoint='https://api.eu.ovhcloud.com/v1/order/cart';
 let cart,expires=0;
 async function cartId(){
   if(!cart||Date.now()>=expires){
@@ -16,15 +16,24 @@ export default async function handler(req,res){
   const [label,tld='com']=raw.split('.');
   const names=[...new Set([label+'.'+tld,label+'.es',label+'.com',label+'.net',label+'.cat',label+'web.'+tld])];
   try{
-    const id=await cartId();
+    const id=await cartId().catch(()=>null);
     const results=await Promise.all(names.map(async name=>{
       try{
+        if(!id)throw Error();
         const r=await fetch(endpoint+'/'+id+'/domain?domain='+encodeURIComponent(name),{signal:AbortSignal.timeout(7500)});
         if(!r.ok)throw Error();
         const offers=await r.json();
         const available=offers.some(o=>o.action==='create'&&o.orderable===true);
         return {name,status:available?'available':offers.length?'unavailable':'unknown'};
-      }catch{return {name,status:'unknown'};}
+      }catch{
+        try{
+          const r=await fetch('https://rdap.org/domain/'+name,{headers:{Accept:'application/rdap+json'},signal:AbortSignal.timeout(5500)});
+          const data=await r.json();
+          if(r.ok&&data.objectClassName==='domain')return {name,status:'unavailable'};
+          if(r.status===404&&data.errorCode===404)return {name,status:'unregistered'};
+        }catch{}
+        return {name,status:'unknown'};
+      }
     }));
     if(results.every(o=>o.status==='unknown'))return res.status(503).json({});
     res.setHeader('Cache-Control','public, s-maxage=60');
