@@ -1,14 +1,3 @@
-const endpoint='https://eu.api.ovh.com/1.0/order/cart';
-let cart,expires=0;
-async function cartId(){
-  if(!cart||Date.now()>=expires){
-    expires=Date.now()+15*60000;
-    cart=fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({ovhSubsidiary:'ES'}),signal:AbortSignal.timeout(5000)})
-      .then(async r=>{if(!r.ok)throw Error('OVH cart '+r.status);const {cartId}=await r.json();if(!cartId)throw Error();return cartId;})
-      .catch(err=>{console.warn('domain cart',err.message);cart=null;throw err;});
-  }
-  return cart;
-}
 export default async function handler(req,res){
   if(req.method!=='GET')return res.status(405).json({});
   const raw=String(req.query.name||'').trim().toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,'-');
@@ -16,21 +5,20 @@ export default async function handler(req,res){
   const [label,tld='com']=raw.split('.');
   const names=[...new Set([label+'.'+tld,label+'.es',label+'.com',label+'.net',label+'.cat',label+'web.'+tld])];
   try{
-    const id=await cartId().catch(()=>null);
     const results=await Promise.all(names.map(async name=>{
       try{
-        if(!id)throw Error();
-        const r=await fetch(endpoint+'/'+id+'/domain?domain='+encodeURIComponent(name),{signal:AbortSignal.timeout(7500)});
-        if(!r.ok)throw Error('OVH lookup '+r.status);
-        const offers=await r.json();
-        const available=offers.some(o=>o.action==='create'&&o.orderable===true);
-        return {name,status:available?'available':offers.length?'unavailable':'unknown'};
-      }catch(err){
-        console.warn('domain lookup',err.message);
+        const response=await fetch('https://public-api.wordpress.com/rest/v1.3/domains/'+name+'/is-available',{signal:AbortSignal.timeout(4500)});
+        if(!response.ok)throw Error();
+        const info=await response.json();
+        if(info.status==='available')return {name,status:'available'};
+        if(['registered','not_available','taken'].includes(info.status))return {name,status:'unavailable'};
+        throw Error();
+      }catch{
         try{
           const suffix=name.split('.').pop();
           const rdap={com:'https://rdap.verisign.com/com/v1/domain/',net:'https://rdap.verisign.com/net/v1/domain/',cat:'https://rdap.nic.cat/domain/'};
           const r=await fetch((rdap[suffix]||'https://rdap.org/domain/')+name,{headers:{Accept:'application/rdap+json'},signal:AbortSignal.timeout(5500)});
+          if(r.status===404&&rdap[suffix])return {name,status:'unregistered'};
           const data=await r.json();
           if(r.ok&&data.objectClassName==='domain')return {name,status:'unavailable'};
           if(r.status===404&&data.errorCode===404)return {name,status:'unregistered'};

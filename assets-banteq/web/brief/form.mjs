@@ -138,7 +138,7 @@ async function findDomain(){
    if(version!==lookupVersion||!box.isConnected||input.value.trim()!==name)return;
    const first=results[0],available=results.filter(x=>['available','unregistered'].includes(x.status));
    const message={available:'Disponible para registrar',unavailable:'No disponible para registrar',unregistered:'Sin registro encontrado. Pendiente de confirmación al contratar.',unknown:'Disponibilidad sin confirmar'};
-   box.innerHTML='<p>'+esc(first.name)+' · '+message[first.status]+'</p>'+(available.length?'<p>Opciones para tu web:</p>'+available.map(x=>'<button type="button" data-domain="'+esc(x.name)+'">'+esc(x.name)+(x.status==='unregistered'?' · sin registro':' · disponible')+'</button>').join(' '):'<p>Prueba con otro nombre.</p>');
+   box.innerHTML='<p>'+esc(first.name)+' · '+message[first.status]+'</p><a href="https://www.godaddy.com/es/dominios/buscar-nombre-de-dominio?domainToCheck='+encodeURIComponent(first.name)+'" target="_blank" rel="noopener noreferrer">Comprobar en GoDaddy</a>'+(available.length?'<p>Opciones para tu web:</p>'+available.map(x=>'<button type="button" data-domain="'+esc(x.name)+'">'+esc(x.name)+(x.status==='unregistered'?' · sin registro':' · disponible')+'</button>').join(' '):'<p>Prueba con otro nombre.</p>');
  }catch(err){if(version===lookupVersion&&box.isConnected)box.textContent=err.message==='400'?'Escribe un nombre o un dominio, por ejemplo miempresa.es.':'No hemos podido consultar la disponibilidad. Puedes guardar tu preferencia y volver a buscar.';}
 }
 panel.addEventListener('click',e=>{
