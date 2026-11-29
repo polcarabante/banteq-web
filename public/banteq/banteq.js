@@ -770,6 +770,26 @@
     true,
   );
 
+  function enlazarWebNueva(root) {
+    if (!["/", "/desarrollo-web", "/desarrollo-web/"].includes(location.pathname)) return;
+    const entries = root.matches?.(".bq-formula-entrada") ? [root] : root.querySelectorAll(".bq-formula-entrada");
+    for (const entry of entries) {
+      if (entry.querySelector("[data-web-nueva]")) continue;
+      const link = document.createElement("a");
+      link.href = "/desarrollo-web/cuestionario";
+      link.dataset.webNueva = "true";
+      link.className = "bq-formula-boton";
+      link.style.cssText = "padding:12px 18px;white-space:normal;text-align:center";
+      link.textContent = "¿No tienes web? Rellena el cuestionario";
+      const note = document.createElement("span");
+      note.textContent = "Tu web informativa en menos de una semana desde la aprobación del alcance y la recepción del material.";
+      note.style.cssText = "font:15px/1.45 Geist,sans-serif;color:inherit;max-width:36em;text-align:center";
+      entry.style.flexWrap = "wrap";
+      entry.style.alignItems = "center";
+      entry.style.gap = "10px";
+      entry.append(link,note);
+    }
+  }
   function enlazarDiagnostico(root) {
     const links = root.querySelectorAll ? root.querySelectorAll("a") : [];
     for (const link of links) {
@@ -796,6 +816,7 @@
     document.querySelectorAll("form:not([data-bq-contacto]):not([data-bq-propio])").forEach(enhanceContactForm);
     anclaPie();
     enlazarDiagnostico(document);
+    enlazarWebNueva(document);
   };
   // En cuanto Framer monta un formulario o una tarjeta con demo (al cargar, al cambiar de página o
   // al rehacer la página en móvil), antes de que se pinte: solo se miran los nodos recién añadidos.
@@ -807,6 +828,7 @@
       for (const node of mutation.addedNodes) {
         if (node.nodeType !== 1) continue;
         enlazarDiagnostico(node);
+        enlazarWebNueva(node);
         if (node.tagName === "A" && /^(?:solicitar diagn[oó]stico|realizar diagn[oó]stico avanzado|quiero mejorar)(?:\s*(?:solicitar diagn[oó]stico|realizar diagn[oó]stico avanzado|quiero mejorar))?$/i.test(node.textContent.trim())) node.setAttribute("href", "/diagnostico");
         forms = forms || node.tagName === "FORM" || !!node.querySelector("form");
         cards = cards || (!!DEMO_IMG && (node.matches(DEMO_IMG) || !!node.querySelector(DEMO_IMG)));
@@ -902,6 +924,8 @@
     '<p class="bq-fx-sello">Fórmula Banteq</p>' +
     '<h2 class="bq-fx-titulo" id="bq-fx-titulo">Tu web, renovada. <span>Tú solo contratas su mantenimiento.</span></h2>' +
     '<p class="bq-fx-intro">Remodelamos tu web sin coste de desarrollo básico al contratar nuestro mantenimiento. Ahorra un 25 % de tu cuota actual, hasta 50 €/mes, con una cuota mínima de 35 €/mes.</p>' +
+    '<p class="bq-fx-intro">La Fórmula Banteq se aplica exclusivamente a la remodelación de una web existente. La creación desde cero tiene presupuesto propio.</p>' +
+    '<a href="/desarrollo-web/cuestionario" style="display:inline-block;align-self:start;border-radius:2em;background:#d5e2ff;color:#10141d;padding:10px 16px;text-decoration:none;font-weight:650">¿No tienes web? Nosotros te la hacemos</a>' +
     '<ul class="bq-fx-cifras">' +
     '<li><strong>0 €</strong><span>de desarrollo en tu web informativa</span></li>' +
     '<li><strong>25 %</strong><span>menos que tu cuota actual</span></li>' +
