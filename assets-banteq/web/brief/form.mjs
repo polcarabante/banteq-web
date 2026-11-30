@@ -4,6 +4,9 @@ import {animations,scenes} from './brief.mjs';
 const $=s=>document.querySelector(s), panel=$('#panel'), form=$('#brief'), storage='banteq.web.brief.v1';
 let a={},step=0,busy=false;
 try{const draft=JSON.parse(sessionStorage.getItem(storage));if(draft&&typeof draft==='object')a=draft;}catch{}
+delete a.orden;
+delete a.movil;
+delete a.metricas;
 a.ref ||=crypto.randomUUID();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const checked=v=>v?' checked':'';
@@ -45,6 +48,7 @@ function detailList(items,prefix,detail){
  return Object.entries(items).map(([name,hint])=>{
    let extra='';
    if(a[prefix+name]){
+     if(prefix==='sec:')extra+='<label class="choice inline-choice"><input type="checkbox" name="pagina:'+esc(name)+'"'+checked(a['pagina:'+name])+'> Página propia</label>';
      if(name==='Agenda y reservas')extra+='<label class="choice inline-choice"><input type="checkbox" name="crearAgenda"'+checked(a.crearAgenda)+'> No tengo agenda y quiero que Banteq me cree una</label>';
      extra+=field([detail+name,hint,'area']);
      if(name==='Proyectos y galería'||name==='Sobre nosotros y equipo')extra+='<label class="field">Subir fotos desde el ordenador<input type="file" data-photo="'+esc(name)+'" multiple accept="image/jpeg,image/png,image/webp,image/gif,image/svg+xml"></label>';
@@ -52,31 +56,6 @@ function detailList(items,prefix,detail){
    return '<div><label class="choice inline-choice"><input type="checkbox" name="'+prefix+esc(name)+'"'+checked(a[prefix+name])+'> '+esc(name)+'</label>'+extra+'</div>';
  }).join('');
 }
-function orderEditor(){
- const items=sectionOrder(a);
- if(!items.length)return '';
- return '<h3>Orden de las secciones</h3><p>Arrastra las secciones para decidir el orden o usa las flechas. Solemos dedicar una página propia a las secciones más importantes, como Servicios o Proyectos.</p><ol class="order-list">'+items.map((n,i)=>'<li data-row="'+i+'"><span draggable="true" data-grip="'+i+'" title="Arrastrar sección">⠿ '+(i+1)+'. '+esc(n)+'</span><button type="button" data-move="-1" aria-label="Subir '+esc(n)+'" '+(i===0?'disabled':'')+'>↑</button><button type="button" data-move="1" aria-label="Bajar '+esc(n)+'" '+(i===items.length-1?'disabled':'')+'>↓</button><label><input type="checkbox" name="pagina:'+esc(n)+'"'+checked(a['pagina:'+n])+'> Página propia</label></li>').join('')+'</ol>';
-}
-function reorder(from,to){
- const items=sectionOrder(a);
- if(!Number.isInteger(from)||to<0||to>=items.length||from<0||from>=items.length||from===to)return;
- items.splice(to,0,items.splice(from,1)[0]);a.orden=items.join('|');save();render();
-}
-let dragging;
-panel.addEventListener('dragstart',event=>{
- const grip=event.target.closest('[data-grip]');
- if(!grip)return;
- const row=grip.closest('[data-row]');
- const bounds=row.getBoundingClientRect();
- dragging=Number(row.dataset.row);
- event.dataTransfer.effectAllowed='move';
- event.dataTransfer.setData('text/plain',String(dragging));
- event.dataTransfer.setDragImage(row,event.clientX-bounds.left,event.clientY-bounds.top);
-});
-panel.addEventListener('dragover',e=>{if(dragging!==undefined&&e.target.closest('[data-row]'))e.preventDefault();});
-panel.addEventListener('drop',e=>{const row=e.target.closest('[data-row]');if(row&&dragging!==undefined){e.preventDefault();reorder(dragging,Number(row.dataset.row));}dragging=undefined;});
-panel.addEventListener('dragend',()=>{dragging=undefined;});
-panel.addEventListener('click',e=>{const b=e.target.closest('[data-move]');if(b){const i=Number(b.closest('[data-row]').dataset.row);reorder(i,i+Number(b.dataset.move));}});
 function design(){
  const personality=choices('style','¿Qué personalidad quieres para la web?',styles);
  if(!a.style)return personality;
@@ -170,7 +149,7 @@ function render(focus=false){
  $('#steps').innerHTML=steps.map((s,i)=>'<button type="button" data-step="'+i+'" '+(i===step?'aria-current="step"':'')+'>'+(i+1)+'. '+s+'</button>').join('');
  let html='<h2 id="title" tabindex="-1">'+steps[step]+'</h2><p>Los campos con * son obligatorios.</p>';
  if(step===1)html+=design()+colorPalettes();
- if(step===2)html+='<h3>¿Qué secciones quieres incluir? *</h3><p>Selecciona al menos una. Si falta material, indica quién lo preparará.</p>'+detailList(sections,'sec:','detalle:')+orderEditor();
+ if(step===2)html+='<h3>¿Qué secciones quieres incluir? *</h3><p>Selecciona al menos una. Puedes marcar «Página propia» para las secciones más importantes. Si falta material, indica quién lo preparará.</p>'+detailList(sections,'sec:','detalle:');
  if(step===3)html+='<h3>¿Qué tiene que poder hacer el visitante?</h3><p>Selecciona las funciones que necesites.</p>'+detailList(features,'fun:','flujo:');
  html+=groups[step].map(q=>(q[0]==='material'?uploads():'')+field(q)+(q[0]==='dominio'?'<button type="button" id="find-domain">Buscar disponibilidad</button><div id="domain-results" role="status"></div>':'')).join('');
  if(step===4&&materials.length)html+='<p>Archivos que se enviarán: '+materials.map(m=>esc(m.file.name)).join(', ')+'</p>';
@@ -180,7 +159,6 @@ function render(focus=false){
 }
 form.addEventListener('input',e=>{const el=e.target;if(!el.name)return;if(el.type==='color')showColor(el.closest('fieldset'),el.value.toUpperCase());a[el.name]=el.type==='checkbox'?el.checked:el.value;save();if(el.name==='dominio'){lookupVersion++;$('#domain-results').textContent='';}});
 form.addEventListener('change',e=>{const n=e.target.name;if(n==='style'||n==='motion'||n?.startsWith('sec:')||n?.startsWith('fun:')){const value=e.target.value;
- if(n?.startsWith('sec:'))a.orden=sectionOrder(a).join('|');
  if(n==='style'&&a.template!=='delegar'&&!templatesFor(a.style).some(g=>g.id===a.template))delete a.template;
  if(n==='style'&&a.style!==styles[1]){delete a.motion;delete a.motionNotes;}
  save();render();Array.from(form.elements).find(x=>x.name===n&&x.value===value)?.focus();}});

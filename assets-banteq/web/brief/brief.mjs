@@ -28,7 +28,7 @@ export function describe(a){
        if(a.motion!=='Sin animación'&&a.motionNotes)lines.push('Así quiere adaptarla el cliente: '+a.motionNotes);
      }
    }
-   if(i===2)sectionOrder(a).forEach((name,index)=>lines.push((index+1)+'. '+name+' · '+(a['pagina:'+name]?'Página propia':'Sección en portada')+'\n'+(a['detalle:'+name]||'Pendiente de concretar')));
+   if(i===2)sectionOrder(a).forEach(name=>lines.push('• '+name+' · '+(a['pagina:'+name]?'Página propia':'Sección en portada')+'\n'+(a['detalle:'+name]||'Pendiente de concretar')));
    if(i===3){
      for(const name of Object.keys(features))if(a['fun:'+name])lines.push(name+'\n'+(a['flujo:'+name]||'Pendiente de concretar'));
      if(a['fun:Agenda y reservas']&&a.crearAgenda)lines.push('Banteq debe crear el sistema de agenda y reservas.');
