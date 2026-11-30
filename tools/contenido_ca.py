@@ -43,7 +43,7 @@ SERVICIOS_CA = [
             "Automatitzem tasques de pimes, com passar comandes del correu a l’Excel. Treballem des de "
             "Santa Perpètua de Mogoda. Explica’ns quina tasca repeteixes."
         ),
-        "h1": "Automatització de processos per a pimes",
+        "h1": "Automatització de processos per a pimes a Barcelona",
         "subtitulo": "Connectem el correu, els fulls de càlcul i el CRM que ja fa servir el teu equip.",
         "intro": [
             "Cada cop que arriba una comanda per correu, algú n’ha de copiar les dades a l’Excel? Des de Santa Perpètua de Mogoda ajudem pimes de Barcelona i del Vallès, com les de Sabadell, Terrassa, Granollers o Mollet, a automatitzar feines com aquesta. L’equip continua revisant les dades que falten o que no quadren.",
