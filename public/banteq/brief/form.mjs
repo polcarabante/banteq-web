@@ -145,20 +145,34 @@ function navigate(target){
  }
 }
 $('#steps').addEventListener('click',e=>{const b=e.target.closest('[data-step]');if(b)navigate(Number(b.dataset.step));});
+function question(q){
+ const [key,label]=q;
+ if(key==='tieneDominio')return choices(key,label,['Sí','No']);
+ if(key==='dominioActual')return a.tieneDominio==='Sí'?field([...q,true]):'';
+ if(key==='tieneCorreo')return a.tieneDominio==='Sí'?choices(key,label,['Sí','No']):'';
+ if(key==='correoEmpresa')return a.tieneDominio==='Sí'&&a.tieneCorreo==='Sí'?field([...q,true]):'';
+ if(key==='dominio')return a.tieneDominio==='No'?field(q)+'<button type="button" id="find-domain">Buscar disponibilidad</button><div id="domain-results" role="status"></div>':'';
+ return (key==='material'?uploads():'')+field(q);
+}
 function render(focus=false){
  $('#steps').innerHTML=steps.map((s,i)=>'<button type="button" data-step="'+i+'" '+(i===step?'aria-current="step"':'')+'>'+(i+1)+'. '+s+'</button>').join('');
  let html='<h2 id="title" tabindex="-1">'+steps[step]+'</h2><p>Los campos con * son obligatorios.</p>';
  if(step===1)html+=design()+colorPalettes();
  if(step===2)html+='<h3>¿Qué secciones quieres incluir? *</h3><p>Selecciona al menos una. Puedes marcar «Página propia» para las secciones más importantes. Si falta material, indica quién lo preparará.</p>'+detailList(sections,'sec:','detalle:');
  if(step===3)html+='<h3>¿Qué tiene que poder hacer el visitante?</h3><p>Selecciona las funciones que necesites.</p>'+detailList(features,'fun:','flujo:');
- html+=groups[step].map(q=>(q[0]==='material'?uploads():'')+field(q)+(q[0]==='dominio'?'<button type="button" id="find-domain">Buscar disponibilidad</button><div id="domain-results" role="status"></div>':'')).join('');
+ html+=groups[step].map(question).join('');
  if(step===4&&materials.length)html+='<p>Archivos que se enviarán: '+materials.map(m=>esc(m.file.name)).join(', ')+'</p>';
  if(step===4)html+='<p><label><input required name="consent" type="checkbox"'+checked(a.consent)+'> He leído la <a href="/privacidad" target="_blank" rel="noopener">política de privacidad</a> y acepto que Banteq gestione mi solicitud. *</label></p>';
  panel.innerHTML=html;$('#prev').hidden=step===0;$('#next').textContent=step===4?'Enviar cuestionario':'Continuar';$('#status').textContent='';
  if(focus)$('#title').focus();
 }
 form.addEventListener('input',e=>{const el=e.target;if(!el.name)return;if(el.type==='color')showColor(el.closest('fieldset'),el.value.toUpperCase());a[el.name]=el.type==='checkbox'?el.checked:el.value;save();if(el.name==='dominio'){lookupVersion++;$('#domain-results').textContent='';}});
-form.addEventListener('change',e=>{const n=e.target.name;if(n==='style'||n==='motion'||n?.startsWith('sec:')||n?.startsWith('fun:')){const value=e.target.value;
+form.addEventListener('change',e=>{const n=e.target.name;if(n==='tieneDominio'||n==='tieneCorreo'||n==='style'||n==='motion'||n?.startsWith('sec:')||n?.startsWith('fun:')){const value=e.target.value;
+ if(n==='tieneDominio'){
+   if(value==='Sí')delete a.dominio;
+   else {delete a.dominioActual;delete a.tieneCorreo;delete a.correoEmpresa;}
+ }
+ if(n==='tieneCorreo'&&value==='No')delete a.correoEmpresa;
  if(n==='style'&&a.template!=='delegar'&&!templatesFor(a.style).some(g=>g.id===a.template))delete a.template;
  if(n==='style'&&a.style!==styles[1]){delete a.motion;delete a.motionNotes;}
  save();render();Array.from(form.elements).find(x=>x.name===n&&x.value===value)?.focus();}});

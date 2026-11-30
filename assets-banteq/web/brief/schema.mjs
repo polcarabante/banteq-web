@@ -28,7 +28,7 @@ export const groups = [
   [['referencias','¿Qué te gusta de la plantilla elegida? Puedes añadir otras webs y explicar qué tomarías de cada una.','area']],
   [['material','Enlaces a tus materiales (opcional)','area']],
   [['seo','Localidades y búsquedas por las que quieres que te encuentren','area']],
-  [['dominio','¿Qué dominio te gustaría para tu web?','text'],['correoEmpresa','¿Tienes correo corporativo? Si quieres usarlo en la web, escríbelo aquí.','text'],['legal','¿Hay algo que quieras añadir a la política de privacidad o de cookies?','area']]
+  [['tieneDominio','¿Tienes dominio propio?','radio'],['dominioActual','¿Cuál es tu dominio?','text'],['dominio','¿Qué dominio te gustaría para tu web?','text'],['tieneCorreo','¿Tienes correo corporativo?','radio'],['correoEmpresa','¿Qué dirección de correo corporativo quieres usar en la web?','email'],['legal','¿Hay algo que quieras añadir a la política de privacidad o de cookies?','area']]
 ];
 
 export const brandColors = {principal:'Color principal',secundario:'Color secundario'};
