@@ -25,7 +25,7 @@ export const features = {
 };
 export const groups = [
   [['empresa','Nombre comercial','text',true],['contacto','Persona responsable','text',true],['email','Correo para hablar del proyecto','email',true],['actividad','¿Qué vendes y en qué zona trabajas?','area',true],['publico','¿Quién es tu cliente ideal y qué necesita resolver?','area',true],['objetivo','¿Qué acción principal quieres que haga el visitante?','text',true],['ventaja','¿Por qué te eligen a ti? ¿Qué prueba o ejemplo podemos mostrar?','area'],['idiomas','Idiomas de la web e idioma principal','text',true]],
-  [['evitar','¿Hay algún elemento visual que quieras evitar?','area'],['referencias','¿Qué te gusta de la plantilla elegida? Puedes añadir otras webs y explicar qué tomarías de cada una.','area']],
+  [['referencias','¿Qué te gusta de la plantilla elegida? Puedes añadir otras webs y explicar qué tomarías de cada una.','area']],
   [['material','Enlaces a tus materiales (opcional)','area']],
   [['seo','Localidades y búsquedas por las que quieres que te encuentren','area']],
   [['dominio','¿Qué dominio te gustaría para tu web?','text'],['correoEmpresa','¿Tienes correo corporativo? Si quieres usarlo en la web, escríbelo aquí.','text'],['legal','¿Hay algo que quieras añadir a la política de privacidad o de cookies?','area']]
