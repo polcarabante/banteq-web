@@ -15,7 +15,7 @@ export const sections = {
   'Otra sección':'¿Cómo se llama esta sección y qué debe poder ver o hacer el visitante?'
 };
 export const features = {
-  'Formulario de contacto':'¿Qué campos pedimos? ¿A qué correo o sistema llega y qué confirmación debe recibir el cliente?',
+  'Formulario de contacto':'¿Qué datos quieres pedir en el formulario? ¿En qué correo o sistema quieres recibir las consultas?',
   'WhatsApp':'Indica el número con prefijo y el mensaje inicial.',
   'Agenda y reservas':'¿Qué se podrá reservar y en qué horarios? Si ya usas una agenda, puedes compartir su enlace.',
   'Venta y pagos':'Indica pasarela, moneda, zonas y gastos de envío, impuestos, devoluciones y cómo recibes los pedidos.',
