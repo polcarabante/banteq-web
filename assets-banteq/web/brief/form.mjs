@@ -63,7 +63,16 @@ function reorder(from,to){
  items.splice(to,0,items.splice(from,1)[0]);a.orden=items.join('|');save();render();
 }
 let dragging;
-panel.addEventListener('dragstart',e=>{const h=e.target.closest('[data-grip]');if(h){dragging=Number(h.dataset.grip);e.dataTransfer.setData('text/plain',String(dragging));}});
+panel.addEventListener('dragstart',event=>{
+ const grip=event.target.closest('[data-grip]');
+ if(!grip)return;
+ const row=grip.closest('[data-row]');
+ const bounds=row.getBoundingClientRect();
+ dragging=Number(row.dataset.row);
+ event.dataTransfer.effectAllowed='move';
+ event.dataTransfer.setData('text/plain',String(dragging));
+ event.dataTransfer.setDragImage(row,event.clientX-bounds.left,event.clientY-bounds.top);
+});
 panel.addEventListener('dragover',e=>{if(dragging!==undefined&&e.target.closest('[data-row]'))e.preventDefault();});
 panel.addEventListener('drop',e=>{const row=e.target.closest('[data-row]');if(row&&dragging!==undefined){e.preventDefault();reorder(dragging,Number(row.dataset.row));}dragging=undefined;});
 panel.addEventListener('dragend',()=>{dragging=undefined;});
