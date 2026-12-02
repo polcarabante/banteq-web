@@ -1945,6 +1945,17 @@ def make_shells():
             data = json.loads(snap.read_text(encoding="utf-8"))
             if data.get("firma") != prerender_signature():
                 desactualizadas.append(path)
+            # El contenido prerenderizado puede quedar pendiente de recaptura en el equipo que
+            # tiene Chrome. El H1 sí debe seguir siempre la fuente actual: evita que un build
+            # posterior revierta un titular ya publicado mientras se renueva la instantánea.
+            servicio = next((s for s in C.SERVICIOS + CA.SERVICIOS_CA + EN.SERVICIOS_EN if s["slug"] == path), None)
+            if servicio:
+                data["html"], n = re.subn(
+                    r"(<h1\b[^>]*>).*?(</h1>)",
+                    lambda m: m.group(1) + html.escape(servicio["h1"]) + m.group(2),
+                    data["html"], count=1, flags=re.S,
+                )
+                assert n == 1, f"{path}: la instantánea no contiene un único h1"
             vacio = re.findall(r'<div id="main"[^>]*></div>', page)
             assert len(vacio) == 1, (path, vacio)
             # Imagen principal de las páginas de proyecto en el teléfono (la tarjeta del proyecto; en
@@ -2685,7 +2696,9 @@ def apply_seo():
     piden absoluta). Además genera robots.txt y sitemap.xml."""
     og_image = f"{C.SITIO}/framerusercontent.com/images/{OG_IMAGE}"
     indexables, titulos = [], {}
-    for rel in sorted(r for r in S.files if r.endswith(".html") and "third-party-assets" not in r):
+    for rel in sorted(r for r in S.files
+                      if r.endswith(".html") and "third-party-assets" not in r
+                      and r != "banteq/brief/index.html"):
         h = S[rel]
         head_end = h.find("</head>")
         head, rest = h[:head_end], h[head_end:]
