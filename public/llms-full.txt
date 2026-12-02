@@ -326,6 +326,8 @@ Si buscas desarrollo web en Badalona, Sabadell, Terrassa o cualquier punto del V
 
 [Pedir presupuesto para mi web](https://banteq.com/#hablemos). Si ya tienes una, incluye la dirección y qué te gustaría mejorar. Para ver cómo resolvimos dos encargos distintos, visita [la web industrial de Margon](https://banteq.com/proyectos/margon) o [los formularios de captación de RentUp Capital](https://banteq.com/proyectos/rentup-capital).
 
+Si vas a crear tu primera web, [rellena el cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestionario). Elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto.
+
 #### Qué tipo de webs hacemos
 
 - **Webs corporativas.** Modernas y cuidadas al detalle, pensadas para explicar bien lo que haces.
@@ -364,6 +366,10 @@ Diseño adaptado a móvil, tablet y escritorio, buen rendimiento y una base téc
 **RentUp Capital.** Web de once páginas para una firma de inversión inmobiliaria, con formularios conectados que registran cada contacto y avisan al equipo. [Ver el proyecto de RentUp Capital](https://banteq.com/proyectos/rentup-capital)
 
 #### Preguntas frecuentes
+
+**¿Cuánto tarda Banteq en entregar una web informativa?**
+
+Entregamos una web informativa en menos de una semana desde que acordamos el alcance y recibimos los materiales. Para una tienda online o una web con integraciones, concretamos el plazo en la propuesta.
 
 **¿Trabajáis con plantillas?**
 
@@ -930,10 +936,10 @@ Al servei d’automatització de processos per a pimes hi trobaràs exemples i c
 ### Cómo pedir presupuesto para una web a medida
 
 URL: https://banteq.com/guias/como-pedir-presupuesto-web-a-medida
-Actualizado: 2026-11-24
+Actualizado: 2026-12-02
 Idioma: es
 
-Banteq Digital · 23 de noviembre de 2026
+Banteq Digital · 23 de noviembre de 2026 · Actualizada el 2 de diciembre de 2026
 
 Para pedir presupuesto de una web a medida, explica qué debe poder hacer el cliente, qué pasa después en tu empresa y cómo comprobarás que funciona. Dos propuestas se pueden comparar cuando ambas incluyen el mismo recorrido, desde la primera visita hasta que tu equipo recibe la solicitud.
 
@@ -943,7 +949,7 @@ Somos [tipo de negocio] y vendemos [servicio o producto]. Nuestra web actual es 
 
 Por ejemplo, un taller que fabrica piezas bajo plano puede pedir que el comprador elija un material y adjunte un PDF. Comercial debe recibir ambos junto al mensaje. Si falta el plano, el cliente tiene que saberlo antes de enviar. Esas tres frases permiten presupuestar y probar una función que la etiqueta «formulario avanzado» dejaría abierta.
 
-Pedir a Banteq un presupuesto para mi web
+Si vas a pedir tu primera web, puedes usar el cuestionario de Banteq para preparar el presupuesto . Te permite elegir una referencia visual e indicar las páginas, los contenidos y las funciones que necesitas.
 
 #### Qué comparar cuando recibas dos ofertas
 

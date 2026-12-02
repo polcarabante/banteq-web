@@ -298,6 +298,7 @@ SERVICIOS_CA = [
         "intro": [
             "Si busques algú que desenvolupi el web del teu negoci a Badalona, Sabadell, Terrassa o qualsevol punt del Vallès, podem preparar el projecte des de Santa Perpètua de Mogoda. Explica’ns què vens, què hi hauria de poder fer un client i qui s’encarrega avui de respondre les consultes.",
             [("a", "Demanar pressupost per al meu web", "#hablemos"), ". Si ja en tens un, indica’n l’adreça i què t’agradaria millorar. Pots veure com vam resoldre dos encàrrecs diferents al ", ("a", "web industrial de Margon", "/proyectos/margon"), " i als ", ("a", "formularis de captació de RentUp Capital", "/proyectos/rentup-capital"), "."],
+            ["Si vols crear el teu primer web, ", ("a", "omple el qüestionari de desenvolupament web", "/desarrollo-web/cuestionario"), " (en castellà). Tria una referència visual, explica quins serveis ofereixes i què hi ha de poder fer el client, com ara demanar cita o sol·licitar un pressupost."],
         ],
         "secciones": [
             ("Quin tipus de webs fem", [
@@ -333,7 +334,8 @@ SERVICIOS_CA = [
             ]),
             ("Preguntes freqüents", [
                 ("faq", [
-                    ("Treballeu amb plantilles?", "No. Cada web es dissenya i es desenvolupa per a l'empresa que l'encarrega: el seu contingut, la seva imatge i les funcions que necessita."),
+                    ("Quant triga Banteq a lliurar un web informatiu?", "Lliurem un web informatiu en menys d’una setmana des que acordem l’abast del projecte i rebem els materials. Si necessites una botiga en línia o integracions amb altres eines, concretem el termini a la proposta."),
+                    ("Treballeu amb plantilles?", "Pots triar una plantilla visual de Lovable com a punt de partida. N’adaptem el disseny, els continguts i les funcions al teu negoci."),
                     ("Podeu redissenyar el web que ja tenim?", "Sí. Renovem webs que s'han quedat enrere: nova imatge, millor estructura i una experiència pensada primer per al mòbil."),
                     ("El web es pot connectar amb el nostre CRM o el nostre correu?", "Sí. Els formularis poden desar cada sol·licitud al teu CRM, enviar la confirmació a qui escriu i avisar el teu equip al moment, sense feina manual."),
                     ("Feu webs en diversos idiomes?", "Sí. El web que hem desenvolupat per a Margon, per exemple, està disponible en cinc idiomes, amb la terminologia tècnica correcta en cadascun."),

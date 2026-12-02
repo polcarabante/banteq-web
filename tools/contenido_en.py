@@ -363,13 +363,14 @@ SERVICIOS_EN = [
         "title": "Custom web design and development in Barcelona | Banteq",
         "descripcion": (
             "Custom corporate websites, redesigns and websites connected to your CRM and automations. "
-            "No templates. For businesses in Barcelona and across Spain."
+            "For businesses in Barcelona and across Spain."
         ),
         "h1": "Custom web development",
-        "subtitulo": "Corporate websites designed and built from scratch, connected to your business.",
+        "subtitulo": "Corporate websites, redesigns and forms connected to your team.",
         "intro": [
             "Your website is often the first meeting with a customer. It has to explain clearly what you do, build trust and turn visits into enquiries.",
-            "We design and build each website to measure, with no templates, and connect it to your email, your CRM or your automations so that it works for your business.",
+            "We design each website around your services and connect it to the tools your team uses to handle enquiries, such as email or a CRM.",
+            ["For a new website, ", ("a", "fill in the website questionnaire", "/desarrollo-web/cuestionario"), " (in Spanish). Choose a design reference, describe your services and tell us what visitors need to do, such as book an appointment or request a quote."],
         ],
         "secciones": [
             ("What kinds of websites we build", [
@@ -405,7 +406,8 @@ SERVICIOS_EN = [
             ]),
             ("Frequently asked questions", [
                 ("faq", [
-                    ("Do you work with templates?", "No. Each website is designed and built for the company that commissions it: its content, its image and the features it needs."),
+                    ("How long does Banteq take to deliver an informational website?", "We deliver an informational website in under a week once we agree on the scope and receive the materials. For an online store or a website with integrations, we confirm the delivery date in the proposal."),
+                    ("Do you work with templates?", "You can choose a Lovable template as a visual starting point. We adapt the design, content and features to your business."),
                     ("Can you redesign the website we already have?", "Yes. We renew websites that have fallen behind: a new look, better structure and an experience designed mobile-first."),
                     ("Can the website be connected to our CRM or our email?", "Yes. Forms can save each request in your CRM, send a confirmation to whoever wrote and alert your team straight away, with no manual work."),
                     ("Do you build websites in several languages?", "Yes. The website we built for Margon, for example, is available in five languages, with the right technical terminology in each."),

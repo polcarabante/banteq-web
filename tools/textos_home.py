@@ -112,9 +112,9 @@ TABLA = [
     ("RentUp Capital: web y formularios conectados", "RentUp Capital: web i formularis connectats", "RentUp Capital: website and connected forms"),
     ("Soluciones a medida", "Solucions a mida", "Custom solutions"),
     ("Lo que tu negocio necesite", "El que el teu negoci necessiti", "Whatever your business needs"),
-    ("Varios idiomas, newsletter, áreas específicas o funcionalidades propias: desarrollamos lo que tu negocio necesita, sin plantillas.",
-     "Diversos idiomes, newsletter, àrees específiques o funcionalitats pròpies: desenvolupem el que el teu negoci necessita, sense plantilles.",
-     "Multiple languages, newsletters, dedicated areas or custom features: we build what your business needs, with no templates."),
+    ("Podemos añadir otros idiomas, una newsletter o funciones a medida según lo que necesite tu negocio.",
+     "Podem afegir altres idiomes, un butlletí o funcions a mida segons el que necessiti el teu negoci.",
+     "We can add languages, a newsletter or custom features to suit your business."),
     # --- Proyectos (portada y listado) -----------------------------------------------------------
     ("proyectos", "projectes", "projects"),
     ("Proyectos reales de desarrollo web y automatización de procesos: una web corporativa en cinco idiomas y una web con formularios que registran cada contacto.",

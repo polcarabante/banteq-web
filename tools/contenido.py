@@ -298,7 +298,7 @@ HOME = [
     ("CMO, Elevate Commerce Co.", "Lo que tu negocio necesite"),
     (
         "Marketing automation always felt fragmented — too many tools, not enough cohesion. They unified everything into one intelligent ecosystem. Campaign triggers, abandoned cart flows, segmentation — all automated with precision.",
-        "Varios idiomas, newsletter, áreas específicas o funcionalidades propias: desarrollamos lo que tu negocio necesita, sin plantillas.",
+        "Podemos añadir otros idiomas, una newsletter o funciones a medida según lo que necesite tu negocio.",
     ),
     # Variantes de tablet y valores por defecto de componentes
     ("Automate repetitive tasks using intelligent triggers and decision logic.", "Documentos, facturas, correos y formularios que se resuelven solos, con revisión humana.", "opcional"),
@@ -1132,6 +1132,7 @@ SERVICIOS = [
         "intro": [
             "Si buscas desarrollo web en Badalona, Sabadell, Terrassa o cualquier punto del Vallès, podemos preparar tu proyecto desde Santa Perpètua de Mogoda. Dinos qué vendes, qué debería poder hacer un cliente en tu web y quién recibe hoy las consultas.",
             [("a", "Pedir presupuesto para mi web", "#hablemos"), ". Si ya tienes una, incluye la dirección y qué te gustaría mejorar. Para ver cómo resolvimos dos encargos distintos, visita ", ("a", "la web industrial de Margon", "/proyectos/margon"), " o ", ("a", "los formularios de captación de RentUp Capital", "/proyectos/rentup-capital"), "."],
+            ["Si vas a crear tu primera web, ", ("a", "rellena el cuestionario de desarrollo web", "/desarrollo-web/cuestionario"), ". Elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto."],
         ],
         "secciones": [
             ("Qué tipo de webs hacemos", [
@@ -1168,6 +1169,7 @@ SERVICIOS = [
             ]),
             ("Preguntas frecuentes", [
                 ("faq", [
+                    ("¿Cuánto tarda Banteq en entregar una web informativa?", "Entregamos una web informativa en menos de una semana desde que acordamos el alcance y recibimos los materiales. Para una tienda online o una web con integraciones, concretamos el plazo en la propuesta."),
                     ("¿Trabajáis con plantillas?", "Puedes elegir una plantilla visual de Lovable como punto de partida. Adaptamos el diseño, el contenido y las funciones a tu negocio."),
                     ("¿Podéis rediseñar la web que ya tenemos?", "Sí. Renovamos webs que se han quedado atrás: nueva imagen, mejor estructura y una experiencia pensada primero para el móvil."),
                     ("¿La web puede conectarse con nuestro CRM o nuestro correo?", "Sí. Los formularios pueden guardar cada solicitud en tu CRM, enviar la confirmación a quien escribe y avisar a tu equipo al momento, sin trabajo manual."),
