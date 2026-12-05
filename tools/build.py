@@ -33,6 +33,7 @@ import demos_interactivas as DI  # noqa: E402
 import whatsapp as WA  # noqa: E402
 import jsx  # noqa: E402
 import seo_tecnico as ST  # noqa: E402
+import tarjetas_sociales as TS  # noqa: E402
 
 ROOT = TOOLS.parent
 SRC = ROOT / "plantilla-original"
@@ -565,6 +566,8 @@ def copy_banteq_static():
     if dst.exists():
         shutil.rmtree(dst)
     shutil.copytree(ROOT / "assets-banteq" / "web", dst)
+    # Tarjetas para compartir: también con nombre versionado por contenido (tarjetas_sociales.py).
+    TS.publicar(dst / "social")
     # Reglas de secciones ocultas (bloques marcados en banteq.css con el nombre de la sección):
     # no se publican; vuelven solas al mostrar la sección.
     css = dst / "banteq.css"
@@ -2717,17 +2720,17 @@ HOME_SHARE = {
     "index.html": (
         "es", "Banteq Digital | Digitalización de pymes",
         "Automatización de procesos, software a medida de uso interno y diseño web para pymes.",
-        "Banteq. Menos tareas. Más tiempo. Automatización, IA y webs a medida.",
+        TS.TEXTOS["es"]["alt"],
     ),
     "ca/index.html": (
         "ca", "Banteq Digital | Digitalització de pimes",
         "Automatització de processos, programari a mida d'ús intern i disseny web per a pimes.",
-        "Banteq. Menys tasques. Més temps. Automatització, IA i webs a mida.",
+        TS.TEXTOS["ca"]["alt"],
     ),
     "en/index.html": (
         "en", "Banteq Digital | SME digitalisation",
         "Process automation, custom software for internal use and web design for SMEs.",
-        "Banteq. Fewer tasks. More time. Automation, AI and custom websites.",
+        TS.TEXTOS["en"]["alt"],
     ),
 }
 
@@ -2737,7 +2740,6 @@ def apply_seo():
     canonical y og:url = "/" (para Google, todas eran copias de la home) y el título, la descripción
     y la imagen de Open Graph/Twitter de la home, con la imagen en ruta relativa (las redes la
     piden absoluta). Además genera robots.txt y sitemap.xml."""
-    og_image = f"{C.SITIO}/framerusercontent.com/images/{OG_IMAGE}"
     indexables, titulos = [], {}
     for rel in sorted(r for r in S.files
                       if r.endswith(".html") and "third-party-assets" not in r
@@ -2764,33 +2766,29 @@ def apply_seo():
             head = meta(attr, social_title, head)
         for attr in ('property="og:description"', 'name="twitter:description"'):
             head = meta(attr, social_desc, head)
-        # Las páginas de proyecto se comparten con su propia imagen (la tarjeta del proyecto).
+        # Las páginas de proyecto se comparten con su propia imagen (la tarjeta del proyecto); el
+        # resto, con la tarjeta de su idioma (tarjetas_sociales.py), con tipo, medidas y alt.
         ruta_pagina = rel[: -len("index.html")].strip("/")
         idioma = ID.idioma_de(ruta_pagina)
         ruta_es = ID.es_de_alias(ruta_pagina) or ruta_pagina
         m_pr = re.fullmatch(r"proyectos/([^/]+)", ruta_es)
         pr = next((x for x in C.PROYECTOS if m_pr and x["slug"] == m_pr.group(1)), None)
-        imagen = f"{C.SITIO}/framerusercontent.com/images/{pr['tarjeta']}" if pr else og_image
-        imagen_alt = f"{C.NOMBRE_ALTERNATIVO}: digitalización de pymes con automatización de procesos, software a medida y diseño web"
-        if home_share:
-            idioma_tarjeta, _, _, imagen_alt = home_share
-            imagen = f"{C.SITIO}/banteq/social/banteq-compartir-{idioma_tarjeta}.jpg"
-        elif pr:
+        assert not home_share or home_share[0] == idioma, rel
+        if pr:
+            imagen = f"{C.SITIO}/framerusercontent.com/images/{pr['tarjeta']}"
             imagen_alt = f"Web de {pr['cliente']}, proyecto de Banteq" if idioma == "es" else tr(idioma, pr["titulo"])
+        else:
+            imagen = TS.url(idioma, C.SITIO)
         for attr in ('property="og:image"', 'name="twitter:image"'):
             head = meta(attr, imagen, head)
-        alt_tag = f'<meta property="og:image:alt" content="{html.escape(imagen_alt)}">'
-        if home_share:
-            og_image_tag = f'<meta property="og:image" content="{imagen}">'
-            head = head.replace(og_image_tag, og_image_tag
-                                + '\n    <meta property="og:image:type" content="image/jpeg">'
-                                + '\n    <meta property="og:image:width" content="1200">'
-                                + '\n    <meta property="og:image:height" content="630">'
-                                + f'\n    {alt_tag}')
         extra = (f'<meta property="og:site_name" content="{C.NOMBRE_SITIO}">'
                  f'<meta property="og:locale" content="{ID.LOCALE[idioma]}">')
-        if not home_share:
-            extra = alt_tag + extra
+        if pr:
+            extra = f'<meta property="og:image:alt" content="{html.escape(imagen_alt)}">' + extra
+        else:
+            og_image_tag = f'<meta property="og:image" content="{imagen}">'
+            assert head.count(og_image_tag) == 1 and "og:image:alt" not in head, rel
+            head = head.replace(og_image_tag, og_image_tag + TS.metas(idioma))
         # Páginas con versión en los dos idiomas: cada una declara las dos (y la de castellano como
         # opción por defecto), para que Google enseñe a cada persona la de su idioma.
         grupo = ID.grupo_de(ruta_pagina)
@@ -3212,6 +3210,7 @@ def main():
     integrar_calculadora_ahorro()
     from demos_interactivas import integrar as integrar_demos_interactivas
     integrar_demos_interactivas()
+    TS.aplicar_publicadas(OUT)  # guías, calculadora y demos: tarjeta de su idioma para compartir
     if not ST.informar(*ST.comprobar(ROOT, OUT)[:2]):
         sys.exit(1)
     if MISSES:
