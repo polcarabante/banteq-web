@@ -212,7 +212,9 @@ Todo sale de `tools/contenido.py` (`META_TITLE`, `META_DESCRIPTION`, `SITIO`, `N
   huella del texto visible de cada página en `assets-banteq/seo/lastmod.json` y solo cambia la
   fecha cuando cambia ese texto (hay que subir ese archivo con cada cambio de contenido).
 - Las páginas de proyecto se comparten en redes con su propia imagen (la tarjeta del proyecto); el
-  resto, con la imagen general. Todas llevan `og:image:alt`.
+  resto (portadas, servicios, guías, demos, calculadora, cuestionario), con la **tarjeta de su
+  idioma**, con tipo, medidas (1200×630) y `og:image:alt`, y `twitter:card` `summary_large_image`.
+  Ver «Tarjetas para compartir en redes».
 - El pie no lleva los iconos de redes de la plantilla (enlazaban a la portada de LinkedIn,
   Instagram, Facebook y X): `remove_social_links()`. Cuando haya perfiles reales, van en `PERFILES`.
 - La página 404 lleva `noindex`.
@@ -220,6 +222,24 @@ Todo sale de `tools/contenido.py` (`META_TITLE`, `META_DESCRIPTION`, `SITIO`, `N
   plantilla (`framer.app`): ahora usa el `<title>` de cada ruta y `SITIO`.
 - **Textos alternativos** de las imágenes (`ALT` en `build.py`): descriptivos en las ilustraciones y
   capturas; vacíos en las decorativas.
+
+### Tarjetas para compartir en redes
+
+`python3 tools/tarjetas_sociales.py` (Chrome y `puppeteer-core`, como `assets.py`) genera
+`assets-banteq/web/social/banteq-compartir-{es,ca,en}.jpg`: 1200×630, fondo oscuro con los
+degradados iris, logo original de Banteq, titular («Digitalización de pymes», «Digitalització de
+pimes», «Digitalisation for SMEs») y los tres servicios. Todo centrado y con márgenes amplios, para
+que el recorte cuadrado central de WhatsApp o LinkedIn en el móvil conserve logo y titular. Los
+textos y los `alt` están en `TEXTOS` de ese archivo; nada de cifras, promesas ni ayudas. Después,
+`python3 tools/build.py`.
+
+El build publica cada tarjeta dos veces en `public/banteq/social/`: con su nombre de siempre (para
+enlaces antiguos) y como `banteq-compartir-<idioma>-<huella>.jpg`, con la huella del contenido. Las
+páginas apuntan a la versionada: si cambia la imagen, cambia la URL y las redes la vuelven a pedir
+(LinkedIn, WhatsApp o Facebook guardan la imagen por URL durante días). `apply_seo()` la pone en las
+páginas del build y `tarjetas_sociales.aplicar_publicadas()`, al final, en las que se copian aparte;
+el build falla si alguna página sigue con la imagen general (`og.png`, que sigue publicada y en los
+datos estructurados) o con una tarjeta sin huella.
 
 ### Páginas de servicio
 
