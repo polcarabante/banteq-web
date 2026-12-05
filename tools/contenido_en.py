@@ -224,7 +224,7 @@ SERVICIOS_EN = [
             ]),
             ("Shall we talk about your processes?", [
                 ("p", _TANCAMENT),
-                ("p", ["Prefer WhatsApp? ", ("a", "Message us on WhatsApp", "/whatsapp/automatizar"), "."]),
+                ("p", ["Prefer WhatsApp? ", ("a", "Message us on WhatsApp", "/whatsapp/en/automate"), "."]),
                 ("p", ["You may also be interested in: ", ("a", "artificial intelligence for businesses", "/en/artificial-intelligence"), ", ", ("a", "n8n automation", "/en/n8n-automation"), ", ", ("a", "custom software", "/en/custom-software"), " and ", ("a", "web design for SMEs", "/en/web-development"), "."]),
             ]),
         ],
@@ -442,7 +442,7 @@ SERVICIOS_EN = [
             ]),
             ("Shall we talk about your website?", [
                 ("p", _TANCAMENT),
-                ("p", ["Prefer WhatsApp? ", ("a", "Message us on WhatsApp", "/whatsapp/web"), "."]),
+                ("p", ["Prefer WhatsApp? ", ("a", "Message us on WhatsApp", "/whatsapp/en/web"), "."]),
                 ("p", ["You may also be interested in: ", ("a", "web maintenance for businesses", "/en/web-maintenance"), " and ", ("a", "process automation", "/en/process-automation"), "."]),
             ]),
         ],

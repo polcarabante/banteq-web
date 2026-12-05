@@ -67,6 +67,46 @@
       "source": "/whatsapp/web",
       "destination": "https://wa.me/34681366909?text=Hola%2C%20vengo%20de%20banteq.com.%20Queremos%20dise%C3%B1ar%20o%20renovar%20nuestra%20web%20para%20captar%20m%C3%A1s%20clientes.",
       "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/ca",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vinc%20de%20banteq.com%20i%20m%E2%80%99agradaria%20parlar%20sobre%20digitalitzar%20la%20meva%20empresa.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/ca/automatitzar",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vinc%20de%20banteq.com.%20Repetim%20les%20mateixes%20tasques%20cada%20dia%20i%20volem%20automatitzar%20comandes%20o%20cites.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/ca/programari",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vinc%20de%20banteq.com.%20Tenim%20la%20informaci%C3%B3%20repartida%20en%20diversos%20Excel%20i%20ens%20interessa%20un%20programari%20a%20mida%20d%E2%80%99%C3%BAs%20intern.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/ca/web",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vinc%20de%20banteq.com.%20Volem%20dissenyar%20o%20renovar%20el%20nostre%20web%20per%20captar%20m%C3%A9s%20clients.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/en",
+      "destination": "https://wa.me/34681366909?text=Hi%2C%20I%27m%20coming%20from%20banteq.com%20and%20I%27d%20like%20to%20talk%20about%20digitalising%20my%20business.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/en/automate",
+      "destination": "https://wa.me/34681366909?text=Hi%2C%20I%27m%20coming%20from%20banteq.com.%20We%20repeat%20the%20same%20tasks%20every%20day%20and%20want%20to%20automate%20orders%20or%20appointments.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/en/software",
+      "destination": "https://wa.me/34681366909?text=Hi%2C%20I%27m%20coming%20from%20banteq.com.%20Our%20information%20is%20spread%20across%20several%20spreadsheets%20and%20we%27re%20interested%20in%20custom%20software%20for%20internal%20use.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/en/web",
+      "destination": "https://wa.me/34681366909?text=Hi%2C%20I%27m%20coming%20from%20banteq.com.%20We%20want%20to%20design%20or%20redesign%20our%20website%20to%20win%20more%20customers.",
+      "statusCode": 302
     }
   ],
   "headers": [

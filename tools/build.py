@@ -30,6 +30,7 @@ import contenido_ca as CA  # noqa: E402
 import contenido_en as EN  # noqa: E402
 import idiomas as ID  # noqa: E402
 import demos_interactivas as DI  # noqa: E402
+import whatsapp as WA  # noqa: E402
 import jsx  # noqa: E402
 import seo_tecnico as ST  # noqa: E402
 
@@ -1809,7 +1810,7 @@ def build_i18n_layers():
         faltan = [es for es in textos if es not in fuentes and es not in fuentes_js and es not in demos_textos()
                   and not es_texto_compuesto(es, fuentes)]
         assert not faltan, f"contenido_{idioma}.TEXTOS: textos que ya no existen en castellano: {faltan[:12]} (+{max(0, len(faltan) - 12)})"
-        enlaces = {**ID.pares_ruta(idioma), **DI.pares_ruta(idioma)}  # + demostraciones interactivas
+        enlaces = {**ID.pares_ruta(idioma), **DI.pares_ruta(idioma), **WA.pares_ruta(idioma)}  # + demostraciones interactivas y WhatsApp
         datos = {"idioma": idioma, "textos": textos, "reglas": [list(r) for r in ID.reglas(idioma)], "enlaces": enlaces}
         assert plantilla.count("/*DATOS*/ {}") == 1
         (OUT / "banteq" / f"i18n-{idioma}.js").write_text(
@@ -1973,6 +1974,9 @@ def make_shells():
                     data["html"], count=1, flags=re.S,
                 )
                 assert n == 1, f"{path}: la instantánea no contiene un único h1"
+            if idioma != "es":  # las instantáneas se capturaron con los WhatsApp en castellano (tools/whatsapp.py)
+                for es_, loc in WA.pares_ruta(idioma).items():
+                    data["html"] = data["html"].replace(f'href="{es_}"', f'href="{loc}"')
             vacio = re.findall(r'<div id="main"[^>]*></div>', page)
             assert len(vacio) == 1, (path, vacio)
             # Imagen principal de las páginas de proyecto en el teléfono (la tarjeta del proyecto; en

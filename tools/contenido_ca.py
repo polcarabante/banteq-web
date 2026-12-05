@@ -147,7 +147,7 @@ SERVICIOS_CA = [
             ]),
             ("Parlem dels teus processos?", [
                 ("p", _TANCAMENT),
-                ("p", ["Prefereixes WhatsApp? ", ("a", "Escriu-nos per WhatsApp", "/whatsapp/automatizar"), "."]),
+                ("p", ["Prefereixes WhatsApp? ", ("a", "Escriu-nos per WhatsApp", "/whatsapp/ca/automatitzar"), "."]),
                 ("p", ["També et pot interessar: ", ("a", "intel·ligència artificial per a empreses", "/ca/intelligencia-artificial"), ", ", ("a", "automatització amb n8n", "/ca/automatitzacio-n8n"), ", ", ("a", "programari a mida", "/ca/programari-a-mida"), " i ", ("a", "disseny web per a pimes", "/ca/desenvolupament-web"), "."]),
             ]),
         ],
@@ -370,7 +370,7 @@ SERVICIOS_CA = [
             ]),
             ("Parlem del teu web?", [
                 ("p", _TANCAMENT),
-                ("p", ["Prefereixes WhatsApp? ", ("a", "Escriu-nos per WhatsApp", "/whatsapp/web"), "."]),
+                ("p", ["Prefereixes WhatsApp? ", ("a", "Escriu-nos per WhatsApp", "/whatsapp/ca/web"), "."]),
                 ("p", ["També et pot interessar: ", ("a", "manteniment web per a empreses", "/ca/manteniment-web"), " i ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), "."]),
             ]),
         ],
