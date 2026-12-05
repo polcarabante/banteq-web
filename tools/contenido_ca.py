@@ -38,14 +38,15 @@ SERVICIOS_CA = [
         "es": "automatizacion-procesos",
         "id": "bqCaAuto1",
         "nombre": "Automatització de processos",
-        "title": "Empresa per automatitzar processos a Barcelona | Banteq",
+        "title": "Automatitzar comandes, cites i factures a pimes | Banteq",
         "descripcion": (
-            "Automatitzem tasques de pimes, com passar comandes del correu a l’Excel. Treballem des de "
-            "Santa Perpètua de Mogoda. Explica’ns quina tasca repeteixes."
+            "Automatitzem comandes, cites, factures i tasques repetitives de pimes connectant les eines que ja "
+            "fas servir. Barcelona, el Vallès i tot Espanya."
         ),
-        "h1": "Automatització de processos per a pimes a Barcelona",
+        "h1": "Automatització de processos per a pimes: comandes, cites i factures",
         "subtitulo": "Connectem el correu, els fulls de càlcul i el CRM que ja fa servir el teu equip.",
         "intro": [
+            "A Banteq automatitzem els processos repetitius de les pimes, com ara registrar comandes, gestionar cites o processar factures, connectant les eines que ja fas servir i amb revisió humana allà on importa. Treballem amb pimes de Barcelona, el Vallès i tot Espanya. Es comença explicant-nos quina tasca repeteixes: et proposem un primer pas raonable.",
             "Cada cop que arriba una comanda per correu, algú n’ha de copiar les dades a l’Excel? Des de Santa Perpètua de Mogoda ajudem pimes de Barcelona i del Vallès, com les de Sabadell, Terrassa, Granollers o Mollet, a automatitzar feines com aquesta. L’equip continua revisant les dades que falten o que no quadren.",
             ["A ", ("a", "RentUp Capital", "/proyectos/rentup-capital"), " vam connectar els formularis del web amb la seva llista de contactes. Quan algú hi deixa les dades, rep una confirmació i l’equip rep un avís per fer-ne el seguiment."],
             [("a", "Vull saber si puc automatitzar una tasca", "#hablemos"), ". Explica’ns què fas a mà, amb quins programes treballes i quantes vegades al mes ho repeteixes. Si et cal una diagnosi avançada, t’explicarem què inclou i quant costa abans de contractar-la."],
@@ -69,6 +70,15 @@ SERVICIOS_CA = [
                     [("b", "Informe setmanal. "), "Les dades de vendes, comandes o incidències es recullen de cada eina i arriben resumides al correu cada dilluns."],
                     [("b", "Reserves i cites. "), "La cita queda al calendari, el client rep la confirmació i un recordatori, i els canvis s'actualitzen sols."],
                 ]),
+            ]),
+            ("Abans i després d’automatitzar", [
+                ("p", "Tres exemples il·lustratius de tasques habituals en una pime. No són clients concrets: a la teva empresa s’adapten als teus programes i a la teva manera de treballar."),
+                ("ul", [
+                    [("b", "Comandes per correu. "), "Abans: la comanda arriba per correu i algú la copia a mà a l’Excel o a l’ERP. Després: la comanda es registra i es confirma automàticament al client, i una persona revisa les que tenen dades que falten o no quadren."],
+                    [("b", "Cites per telèfon o WhatsApp. "), "Abans: s’apunten en paper o en una llibreta. Després: el client reserva en línia, rep la confirmació i un recordatori, i la cita queda al calendari."],
+                    [("b", "Factures de proveïdors. "), "Abans: els PDF arriben al correu i es teclegen un per un. Després: es llegeixen i es registren, el PDF s’arxiva a la seva carpeta i una persona revisa només les que no quadren."],
+                ]),
+                ("p", ["Així es veu una reserva: ", ("a", "demostració de reserves", "/ca/automatitzacions/reserves"), ". També pots veure com es veuen les ", ("a", "factures", "/ca/automatitzacions/factures"), " i el ", ("a", "CRM", "/ca/automatitzacions/crm"), " automatitzats. Són demostracions interactives."]),
             ]),
             ("Com pots calcular si et surt a compte automatitzar una tasca?", [
                 ("p", "Tria una tasca d’una setmana habitual, com ara passar comandes del correu a l’Excel. Compta les comandes i mesura quants minuts hi dediques cada vegada. Quan provis el nou procés, compta també el temps de revisar les excepcions i corregir els errors."),
@@ -107,6 +117,7 @@ SERVICIOS_CA = [
             ("Sobre les eines que ja fas servir", [
                 ("p", ["No cal canviar de programes. Treballem amb Microsoft 365, Google Drive, WhatsApp, Notion, Airtable o Odoo, i les connectem amb n8n, Make o integracions a mida quan el procés ho requereix. Ho expliquem a ", ("a", "automatització amb n8n i integració d'eines", "/ca/automatitzacio-n8n"), "."]),
                 ("p", ["Quan la tasca exigeix entendre un text, com ara llegir un document, classificar un correu o redactar una resposta, afegim ", ("a", "intel·ligència artificial", "/ca/intelligencia-artificial"), " al procés."]),
+                ("p", ["Si les teves dades viuen en diversos Excel i connectar eines ja no n’hi ha prou, també fem ", ("a", "programari a mida d’ús intern", "/ca/programari-a-mida"), "."]),
             ]),
             ("Amb control i supervisió", [
                 ("ul", [
@@ -122,10 +133,12 @@ SERVICIOS_CA = [
             ("Preguntes freqüents", [
                 ("faq", [
                     ("Quins processos es poden automatitzar?", "Els que es repeteixen i segueixen regles clares: registrar documents i factures, respondre i classificar correus, passar dades entre programes, fer seguiment de contactes o preparar informes. En el diagnòstic veiem quins compensen en el teu cas."),
-                    ("Hem de canviar d'eines?", "No. Partim de les que ja fa servir la teva empresa i les connectem entre si. Només proposem una eina nova quan resol alguna cosa que les actuals no poden."),
+                    ("S’integra amb les eines que ja fem servir?", "Sí. No cal canviar de programes: partim dels que ja fa servir la teva empresa (correu, fulls de càlcul, CRM, ERP, WhatsApp…) i els connectem entre si. Només proposem una eina nova quan resol alguna cosa que les actuals no poden."),
                     ("Què passa si una automatització s'equivoca?", "Les dissenyem amb validacions, registre d'accions i revisió humana en els passos sensibles, i les provem abans de posar-les en marxa. Les decisions importants continuen passant per una persona."),
                     ("Necessitem coneixements tècnics?", "No. Ens encarreguem de l'anàlisi, el desenvolupament, les integracions i les proves. Després formem el teu equip i deixem documentació perquè faci servir el sistema amb autonomia."),
-                    ("Quant costa automatitzar un procés?", "Depèn dels programes que hi intervenen, del volum, de les excepcions i dels passos que ha de revisar una persona. A l’apartat «Quant costa automatitzar un procés en una pime?» d’aquesta pàgina expliquem cada factor amb tres exemples i com separem la implantació de les llicències i el manteniment."),
+                    ("Quant costa automatitzar un procés?", "Depèn de l’abast: dels programes que hi intervenen, del volum, de les excepcions i dels passos que ha de revisar una persona. Un cop entès el procés, et donem un pressupost tancat. A l’apartat «Quant costa automatitzar un procés en una pime?» d’aquesta pàgina expliquem cada factor amb tres exemples i com separem la implantació de les llicències i el manteniment. En les automatitzacions incloses a la garantia, si en 60 dies no estalvies temps, et retornem el cost d’implementació segons les seves condicions."),
+                    ("Què inclou una primera fase?", "Triem amb tu un procés concret i el portem de principi a fi: anàlisi, disseny del flux, connexió amb les teves eines, proves i formació del teu equip. El que queda dins i fora de l’abast es detalla per escrit abans de començar."),
+                    ("Com es tracten les dades de la nostra empresa?", "Es tracten d’acord amb el RGPD i només per a l’abast acordat. Deixem revisió humana en els passos on importa, i qui hi té accés i a qui pertany cada element del projecte s’acorda per escrit a la proposta."),
                     ("Per què dos pressupostos per a la mateixa tasca poden ser tan diferents?", "Perquè sovint no tenen el mateix abast: l’un preveu els duplicats, les dades que falten i la revisió humana, i l’altre només el cas en què tot arriba bé. També pot variar qui paga les llicències i què cobreix el manteniment. Demana que cada proposta indiqui on comença i on acaba la feina i quines despeses es repeteixen cada mes."),
                     ("Demanar una valoració té cost?", "No. Enviar-nos la consulta o el qüestionari no suposa contractar ni pagar. Si el teu cas necessita una diagnosi avançada, que és de pagament, t’expliquem què inclou i quant costa abans que la contractis."),
                     ("Quant de temps s'estalvia?", "Depèn de quantes vegades es repeteix la tasca i de quant triga avui. En les automatitzacions amb garantia ho deixem per escrit abans de començar: quant de temps dedica el teu equip al procés i com es mesurarà després."),
@@ -134,7 +147,8 @@ SERVICIOS_CA = [
             ]),
             ("Parlem dels teus processos?", [
                 ("p", _TANCAMENT),
-                ("p", ["També et pot interessar: ", ("a", "intel·ligència artificial per a empreses", "/ca/intelligencia-artificial"), ", ", ("a", "automatització amb n8n", "/ca/automatitzacio-n8n"), " i ", ("a", "desenvolupament web a mida", "/ca/desenvolupament-web"), "."]),
+                ("p", ["Prefereixes WhatsApp? ", ("a", "Escriu-nos per WhatsApp", "/whatsapp/automatizar"), "."]),
+                ("p", ["També et pot interessar: ", ("a", "intel·ligència artificial per a empreses", "/ca/intelligencia-artificial"), ", ", ("a", "automatització amb n8n", "/ca/automatitzacio-n8n"), ", ", ("a", "programari a mida", "/ca/programari-a-mida"), " i ", ("a", "disseny web per a pimes", "/ca/desenvolupament-web"), "."]),
             ]),
         ],
     },
@@ -197,7 +211,7 @@ SERVICIOS_CA = [
             ]),
             ("Parlem del teu cas?", [
                 ("p", _TANCAMENT),
-                ("p", ["També et pot interessar: ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), " i ", ("a", "automatització amb n8n", "/ca/automatitzacio-n8n"), "."]),
+                ("p", ["També et pot interessar: ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), ", ", ("a", "automatització amb n8n", "/ca/automatitzacio-n8n"), " i ", ("a", "programari a mida d’ús intern", "/ca/programari-a-mida"), "."]),
             ]),
         ],
     },
@@ -280,7 +294,7 @@ SERVICIOS_CA = [
             ]),
             ("Parlem de les teves eines?", [
                 ("p", _TANCAMENT),
-                ("p", ["També et pot interessar: ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), " i ", ("a", "intel·ligència artificial per a empreses", "/ca/intelligencia-artificial"), "."]),
+                ("p", ["També et pot interessar: ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), ", ", ("a", "intel·ligència artificial per a empreses", "/ca/intelligencia-artificial"), " i ", ("a", "programari a mida d’ús intern", "/ca/programari-a-mida"), "."]),
             ]),
         ],
     },
@@ -289,13 +303,14 @@ SERVICIOS_CA = [
         "es": "desarrollo-web",
         "id": "bqCaWebM1",
         "nombre": "Desenvolupament web a mida",
-        "title": "Disseny i desenvolupament web a mida a Barcelona | Banteq",
+        "title": "Disseny web per a pimes a Barcelona i Badalona | Banteq",
         "descripcion": (
-            "Webs a mida per a empreses de Barcelona, Badalona i el Vallès. Mira els projectes de Margon i RentUp Capital i demana pressupost per al teu web."
+            "Disseny i renovació de webs per a pimes de Barcelona, Badalona i el Vallès. Mira Margon i RentUp Capital i demana pressupost per al teu web o redisseny."
         ),
-        "h1": "Desenvolupament web a mida per a empreses",
+        "h1": "Disseny web a mida per a pimes i renovació de webs",
         "subtitulo": "Webs corporatius, redissenys i formularis connectats amb el teu equip.",
         "intro": [
+            "A Banteq dissenyem i renovem webs per a pimes: webs corporatius, redissenys de webs antics, webs en diversos idiomes i formularis connectats amb el teu equip. Treballem amb empreses de Barcelona, Badalona, el Vallès i tot Espanya. Es comença explicant-nos què vens i què hi hauria de poder fer un client al teu web, o enviant-nos l’adreça de l’actual.",
             "Si busques algú que desenvolupi el web del teu negoci a Badalona, Sabadell, Terrassa o qualsevol punt del Vallès, podem preparar el projecte des de Santa Perpètua de Mogoda. Explica’ns què vens, què hi hauria de poder fer un client i qui s’encarrega avui de respondre les consultes.",
             [("a", "Demanar pressupost per al meu web", "#hablemos"), ". Si ja en tens un, indica’n l’adreça i què t’agradaria millorar. Pots veure com vam resoldre dos encàrrecs diferents al ", ("a", "web industrial de Margon", "/proyectos/margon"), " i als ", ("a", "formularis de captació de RentUp Capital", "/proyectos/rentup-capital"), "."],
             ["Si vols crear el teu primer web, ", ("a", "omple el qüestionari de desenvolupament web", "/desarrollo-web/cuestionario"), " (en castellà). Tria una referència visual, explica quins serveis ofereixes i què hi ha de poder fer el client, com ara demanar cita o sol·licitar un pressupost."],
@@ -323,10 +338,19 @@ SERVICIOS_CA = [
                     "Avís al teu equip al moment",
                     "Integració amb el teu correu i amb les teves automatitzacions",
                 ]),
-                ("p", ["És la mateixa feina que fem a ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), ", aplicada al teu web. Quan el formulari s’ha de connectar amb el CRM, el correu o el programa de gestió, ho fem amb ", ("a", "n8n o integracions a mida", "/ca/automatitzacio-n8n"), "."]),
+                ("p", ["És la mateixa feina que fem a ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), ", aplicada al teu web. quan el formulari s’ha de connectar amb el CRM, el correu o el programa de gestió, ho fem amb ", ("a", "n8n o integracions a mida", "/ca/automatitzacio-n8n"), "."]),
+                ("p", ["Si les teves dades viuen en diversos Excel i necessites una cosa més que un web, fem ", ("a", "programari a mida d’ús intern", "/ca/programari-a-mida"), "."]),
             ]),
             ("Ràpid i ben construït", [
                 ("p", "Disseny adaptat a mòbil, tauleta i escriptori, bon rendiment i una base tècnica preparada per créixer amb tu. Cuidem també l'estructura i el SEO de cada pàgina, perquè els teus clients et trobin."),
+            ]),
+            ("Abans i després de renovar un web", [
+                ("p", "Dos exemples il·lustratius de situacions habituals. No són clients concrets: en el teu cas s’adapten al teu negoci."),
+                ("ul", [
+                    [("b", "Web antic. "), "Abans: un web que no es veu bé al mòbil i s’ha quedat enrere. Després: un web renovat, amb nova imatge, millor estructura i un disseny pensat primer per al mòbil."],
+                    [("b", "Formulari de contacte. "), "Abans: el formulari envia un correu que ningú no mira i les consultes es perden. Després: el formulari registra cada sol·licitud, confirma a qui escriu i avisa l’equip al moment."],
+                ]),
+                ("p", ["Casos reals: a ", ("a", "RentUp Capital", "/ca/projectes/rentup-capital"), " els formularis registren cada contacte i avisen l’equip, i ", ("a", "Margon", "/ca/projectes/margon"), " és un web corporatiu en cinc idiomes."]),
             ]),
             ("Projectes reals", [
                 ("p", [("b", "Margon. "), "Web corporatiu en cinc idiomes per a una empresa metal·lúrgica, amb una pàgina per sector, un recorregut interactiu per l'interior d'un tren i una secció de notícies amb newsletter. ", ("a", "Veure el projecte de Margon", "/proyectos/margon"), ]),
@@ -335,14 +359,18 @@ SERVICIOS_CA = [
             ("Preguntes freqüents", [
                 ("faq", [
                     ("Quant triga Banteq a lliurar un web informatiu?", "Lliurem un web informatiu en menys d’una setmana des que acordem l’abast del projecte i rebem els materials. Si necessites una botiga en línia o integracions amb altres eines, concretem el termini a la proposta."),
+                    ("Quant costa un web?", "Depèn de l’abast: les pàgines, els idiomes, les funcions i les integracions. Un cop entès què necessites, et donem un pressupost tancat. Si ja pagues el manteniment del teu web, la Fórmula Banteq permet remodelar-lo sense cost de desenvolupament bàsic en contractar el nostre manteniment; les condicions són a l’avís legal."),
+                    ("Què inclou una primera fase del projecte?", "Una primera fase habitual és un web informatiu amb disseny adaptat a mòbils, el contingut bàsic de l’empresa i un formulari de contacte. El que ho excedeixi es pressuposta a part i només es fa si ho acceptes."),
                     ("Treballeu amb plantilles?", "Pots triar una plantilla visual de Lovable com a punt de partida. N’adaptem el disseny, els continguts i les funcions al teu negoci."),
                     ("Podeu redissenyar el web que ja tenim?", "Sí. Renovem webs que s'han quedat enrere: nova imatge, millor estructura i una experiència pensada primer per al mòbil."),
-                    ("El web es pot connectar amb el nostre CRM o el nostre correu?", "Sí. Els formularis poden desar cada sol·licitud al teu CRM, enviar la confirmació a qui escriu i avisar el teu equip al moment, sense feina manual."),
+                    ("El web es pot connectar amb les eines que ja fem servir?", "Sí. Els formularis poden desar cada sol·licitud al teu CRM, enviar la confirmació a qui escriu, avisar el teu equip al moment i connectar-se amb el teu correu, sense feina manual."),
+                    ("Com es tracten les dades que arriben pels formularis?", "Es tracten d’acord amb el RGPD i només per a la finalitat acordada. Qui hi té accés i a qui pertany cada element del projecte s’acorda per escrit a la proposta."),
                     ("Feu webs en diversos idiomes?", "Sí. El web que hem desenvolupat per a Margon, per exemple, està disponible en cinc idiomes, amb la terminologia tècnica correcta en cadascun."),
                 ]),
             ]),
             ("Parlem del teu web?", [
                 ("p", _TANCAMENT),
+                ("p", ["Prefereixes WhatsApp? ", ("a", "Escriu-nos per WhatsApp", "/whatsapp/web"), "."]),
                 ("p", ["També et pot interessar: ", ("a", "manteniment web per a empreses", "/ca/manteniment-web"), " i ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), "."]),
             ]),
         ],
@@ -398,7 +426,7 @@ SERVICIOS_CA = [
                 ("p", ["Les condicions completes són a l'", ("a", "avís legal", "/aviso-legal"), "."]),
             ]),
             ("Webs que hem fet", [
-                ("p", ["Si vols veure com treballem, aquests són dos projectes reals: ", ("a", "el web de Margon", "/proyectos/margon"), ", en cinc idiomes, i ", ("a", "el web de RentUp Capital", "/proyectos/rentup-capital"), ", amb formularis automatitzats. I si necessites alguna cosa més que un web informatiu, mira ", ("a", "desenvolupament web a mida", "/ca/desenvolupament-web"), "."]),
+                ("p", ["Si vols veure com treballem, aquests són dos projectes reals: ", ("a", "el web de Margon", "/proyectos/margon"), ", en cinc idiomes, i ", ("a", "el web de RentUp Capital", "/proyectos/rentup-capital"), ", amb formularis automatitzats. I si necessites alguna cosa més que un web informatiu, mira ", ("a", "disseny web per a pimes", "/ca/desenvolupament-web"), "."]),
             ]),
             ("Preguntes freqüents", [
                 ("faq", [
