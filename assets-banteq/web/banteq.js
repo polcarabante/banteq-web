@@ -1626,11 +1626,20 @@
   document.addEventListener(
     "click",
     (event) => {
-      const link = event.target.closest && event.target.closest('a[href$="#formula-banteq"], a[href$="#hablemos"]');
+      const link = event.target.closest && event.target.closest('a[href$="#formula-banteq"], a[href$="#hablemos"], a[href$="#por-donde-empezar"]');
       if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const url = new URL(link.href, window.location.href);
       if (url.origin !== window.location.origin) return;
-      if (url.hash === "#formula-banteq") {
+      if (url.hash === "#por-donde-empezar") {
+        // «Ver servicios» de la portada: el selector de tres necesidades de la misma página. Framer
+        // escribe «./#por-donde-empezar», que en /ca y /en llevaría a la portada en castellano.
+        const selector = document.getElementById("por-donde-empezar");
+        if (!selector) return;
+        event.preventDefault();
+        event.stopPropagation();
+        selector.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth", block: "start" });
+        history.replaceState(history.state, "", window.location.pathname + window.location.search + "#por-donde-empezar");
+      } else if (url.hash === "#formula-banteq") {
         event.preventDefault();
         event.stopPropagation();
         abrirFormula(link);

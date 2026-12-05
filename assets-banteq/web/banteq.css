@@ -4162,6 +4162,7 @@ dialog.bq-fx.bq-fx-cerrando::backdrop {
   --nc-iris: linear-gradient(120deg, rgb(180, 195, 255), rgb(201, 251, 241) 45%, rgb(214, 204, 255) 75%, rgb(168, 230, 255));
   position: relative;
   width: 100%;
+  scroll-margin-top: 104px; /* /#por-donde-empezar: que la cabecera fija no tape el título */
   padding: 44px 24px 8px;
   background: var(--token-b8e0a22d-b3cf-42bc-b665-955c33d5412d, #b7b7b7);
   color: var(--nc-tinta);

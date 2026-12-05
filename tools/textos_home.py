@@ -19,6 +19,7 @@ TABLA = [
     ("Diseño web", "Disseny web", "Web design"),
     ("Mantenimiento", "Manteniment", "Maintenance"),  # nombre corto en el menú (build.py, apply_service_links)
     ("Mantenimiento web", "Manteniment web", "Web maintenance"),
+    ("Software a medida", "Programari a mida", "Custom software"),  # pie (nombre largo de servicio_software)
     ("Aviso legal", "Avís legal", "Legal notice"),
     ("Privacidad", "Privacitat", "Privacy"),
     ("© Banteq 2026 · Santa Perpètua de Mogoda, Barcelona", "© Banteq 2026 · Santa Perpètua de Mogoda, Barcelona", "© Banteq 2026 · Santa Perpètua de Mogoda, Barcelona"),

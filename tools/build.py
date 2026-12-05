@@ -435,7 +435,14 @@ def fix_links():
     assert n == 1, n
     # La imagen de "Quiénes somos" abría un vídeo de YouTube de la plantilla.
     replace(HOME_MOD, "WwoFhkv5M:`https://www.youtube.com/watch?v=8AHPXm9Y6mI`", "WwoFhkv5M:`/proyectos`")
-    set_links_before(HOME_MOD, "Ver servicios", "{webPageId:`augiA20Il`,hash:`v30xxKYcD`}")
+    # «Ver servicios» baja al selector de tres necesidades (#por-donde-empezar, apply_necesidades_home),
+    # que es donde se elige servicio. La sección #servicios sigue existiendo para enlaces de fuera.
+    set_links_before(HOME_MOD, "Ver servicios", "`#por-donde-empezar`")
+    h = S[INDEX]
+    botones = [m for m in re.finditer(r'<a [^>]*>', h) if "Ver servicios" in h[m.end():h.find("</a>", m.end())]]
+    assert len(botones) == 1, f"«Ver servicios» en el HTML inicial: {len(botones)}"
+    etiqueta = re.sub(r'href="[^"]*"', 'href="#por-donde-empezar"', botones[0].group(0), count=1)
+    S[INDEX] = h[:botones[0].start()] + etiqueta + h[botones[0].end():]
     replace(HOME_MOD, "href:`framer.com`", "href:{webPageId:`mow46yhcP`}")
     set_links_before(HOME_MOD, "Calcular mi crédito FUNDAE", "`https://simuladorcredito.fundae.es`")
     # Cabecera: "Hablemos" baja al formulario del pie; el enlace "Servicios" (antes 404) a la sección.
@@ -1723,6 +1730,14 @@ PRE_CSS = (
 # En la cabecera: decide si esta visita usa la instantánea (teléfono) y lo anota en BANTEQ_PRE, que
 # es lo que miran los módulos de página para no repetir la animación de entrada. Sin JavaScript,
 # en un teléfono la instantánea se queda a la vista (CSS de arriba).
+# Sin JavaScript nada de lo anterior se ejecuta: la instantánea se enseña también en tableta y
+# escritorio (#main está vacío en esas páginas), y los elementos que Framer deja casi transparentes
+# esperando su animación de entrada (título de la portada, cabecera) se ven en su estado final.
+SIN_JS = (
+    '<noscript><style>#bq-pre{display:block!important}'
+    '[style*="opacity:0.001"],[style*="opacity: 0.001"]{opacity:1!important;filter:none!important;transform:none!important}'
+    '</style></noscript>'
+)
 PRE_BOOT = (
     "<script>(function(){var c=!!window.BANTEQ_CAPTURA,m=!c&&matchMedia('(max-width: 799.98px)').matches;"
     # Al capturar (tools/prerender.mjs) no se enseña ninguna instantánea, pero la página se pinta
@@ -2807,6 +2822,7 @@ def apply_seo():
             head = head.replace('<meta property="og:url" content="/">', f'<meta property="og:url" content="{url}">' + extra)
             indexables.append((url, rel))
             head += structured_data(rel, title, desc)
+        head += SIN_JS
         S[rel] = head + rest
     # Framer, en el navegador (y Google ejecuta JavaScript): al navegar reescribe la canónica con el
     # dominio del sitio, que en la exportación era el de la plantilla en framer.app…
