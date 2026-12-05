@@ -1338,7 +1338,8 @@ def js_link(text, dest, scope, contador):
     """Enlace dentro de un texto: navega con el router de Framer (sin recargar) si es una página
     de la web; en pestaña nueva si es externa."""
     if dest in ("#hablemos", "/desarrollo-web/cuestionario") or dest.startswith(
-            ("/guias/", "/automatizaciones/", "/ca/automatitzacions/", "/en/automations/", "/whatsapp/")):
+            ("/guias/", "/automatizaciones/", "/ca/automatitzacions/", "/en/automations/", "/whatsapp/",
+             "/ca/projectes/", "/en/projects/")):
         return f'o(`a`,{{className:`bq-enlace`,href:`{dest}`,children:`{js_template(text)}`}})'
     rutas, anclas = static_routes()
     externo = dest.startswith("http")
