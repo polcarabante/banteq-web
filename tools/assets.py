@@ -215,12 +215,12 @@ def og_image():
     servicios = (
         "Automatización · Inteligencia artificial · Microsoft Copilot · Formación FUNDAE · Desarrollo web"
         if C.MOSTRAR_COPILOT_FUNDAE
-        else "Automatización · Inteligencia artificial · Desarrollo web"
+        else "Automatización de procesos · Software a medida · Diseño web"
     )
     html_asset(
         "og", 1200, 630,
         f"""<div class="og"><div class="lock">{mark_svg("#fff", "92px")}<span>banteq</span></div>
-        <h1>Tecnología que mejora<br>cómo trabaja tu empresa</h1>
+        <h1>Digitalización de pymes<br>hecha a tu medida</h1>
         <p>{servicios}</p></div>""",
         f""".og{{width:1200px;height:630px;padding:80px 90px;color:#fff;
            background:radial-gradient(80% 90% at 85% 10%,rgba(95,125,255,.35),transparent 60%),

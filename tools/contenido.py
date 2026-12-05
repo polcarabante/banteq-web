@@ -25,12 +25,14 @@ MOSTRAR_COPILOT_FUNDAE = False
 # #por-que-banteq y la numeración corrida.
 MOSTRAR_POR_QUE_BANTEQ = False
 
-META_TITLE = "Banteq | Automatización, IA y desarrollo web en Barcelona"
+# Intención principal (2026-12-05): «digitalización de pymes». Banteq Digital tiene tres líneas:
+# automatización de procesos, software privado a medida de uso interno y diseño/renovación web.
+META_TITLE = "Digitalización de pymes en Barcelona | Banteq"
 # Descripción para buscadores y redes (home y páginas sin una propia). Texto fijado por Banteq: no
 # menciona Copilot ni FUNDAE, que ya no se ofrecen (MOSTRAR_COPILOT_FUNDAE no la cambia).
 META_DESCRIPTION = (
-    "Banteq Digital ayuda a las empresas a mejorar sus procesos mediante automatización, "
-    "inteligencia artificial y desarrollo web a medida."
+    "Digitalización de pymes: automatizamos procesos, creamos software a medida de uso interno y "
+    "diseñamos o renovamos tu web. Barcelona, el Vallès y en remoto."
 )
 
 # Identidad en buscadores (tools/build.py → apply_seo): dominio canónico, sin www ni barra final, y
@@ -59,7 +61,8 @@ INDEXNOW_CLAVE = "3aa6673d9a329961f6f02809a2197440"
 # LinkedIn, Google Business Profile, etc. cuando existan.
 PERFILES = ["https://es.trustpilot.com/review/banteq.com"]
 # Temas de los que trata la web (datos estructurados: knowsAbout). Solo lo que Banteq ofrece.
-TEMAS = ["Automatización de procesos", "Inteligencia artificial aplicada a empresas", "n8n", "Make",
+TEMAS = ["Digitalización de pymes", "Automatización de procesos", "Software a medida de uso interno",
+         "Inteligencia artificial aplicada a empresas", "n8n", "Make",
          "Integración de herramientas mediante API", "Desarrollo web a medida", "Rediseño de páginas web",
          "Mantenimiento web"]
 
@@ -146,29 +149,30 @@ TITULARES = [
 
 REVEAL = (
     "We help startups, SMEs & enterprises design and deploy intelligent automation systems that streamline operations and unlock scalable growth.",
-    "Ayudamos a las empresas a trabajar mejor: analizamos cómo funcionan y aplicamos automatización, inteligencia artificial y desarrollo web donde de verdad aportan.",
+    "Ayudamos a las pymes a digitalizarse: analizamos cómo trabajan y aplicamos automatización de procesos, software a medida de uso interno y diseño web donde de verdad aportan.",
 )
 
 # Sustituciones de texto en la home (módulo de la página + HTML pre-renderizado).
 HOME = [
     # Hero
     ("Unicorn AI Partner", "Tecnología aplicada a empresas"),
-    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Tecnología que mejora `,g(`br`,{}),`cómo trabaja tu empresa`"),
-    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Tecnología que mejora <br class=\"framer-text\">cómo trabaja tu empresa"),
-    ("`Intelligent Automation for Modern Teams`", "`Tecnología que mejora cómo trabaja tu empresa`"),
-    ("\"Intelligent Automation for Modern Teams\"", "\"Tecnología que mejora cómo trabaja tu empresa\""),
+    # Titular (2026-12-05): digitalización de pymes, sin promesas. El subtítulo nombra las tres líneas.
+    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Digitalización de pymes `,g(`br`,{}),`hecha a tu medida`"),
+    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Digitalización de pymes <br class=\"framer-text\">hecha a tu medida"),
+    ("`Intelligent Automation for Modern Teams`", "`Digitalización de pymes hecha a tu medida`"),
+    ("\"Intelligent Automation for Modern Teams\"", "\"Digitalización de pymes hecha a tu medida\""),
     (
         "We build AI-powered automation systems that eliminate manual work, reduce costs, and multiply your business performance.",
-        "Analizamos cómo funciona tu empresa y aplicamos automatización, inteligencia artificial y desarrollo web para ganar tiempo, mejorar tu imagen y abrir nuevas oportunidades.",
+        "Automatizamos tareas repetitivas, creamos software a medida para el uso interno de tu equipo y diseñamos o renovamos tu web.",
     ),
     ("Work with Us", "Ver servicios"),
     # About: ticker
     ("`500+`", "`Procesos`"),
     (">500+<", ">Procesos<"),
     ("saved hours+", "automatizados"),
-    ("`80%`", "`IA`"),
-    (">80%<", ">IA<"),
-    ("productivity boost", "y Copilot" if MOSTRAR_COPILOT_FUNDAE else "aplicada"),
+    ("`80%`", "`IA`" if MOSTRAR_COPILOT_FUNDAE else "`Software`"),
+    (">80%<", ">IA<" if MOSTRAR_COPILOT_FUNDAE else ">Software<"),
+    ("productivity boost", "y Copilot" if MOSTRAR_COPILOT_FUNDAE else "a medida"),
     ("`5x`", "`Webs`"),
     (">5x<", ">Webs<"),
     ("FASTER RESPONSE", "a medida"),
@@ -886,7 +890,9 @@ _CIERRE = [
 #   /automatizacion-n8n       → la herramienta: n8n, Make, APIs e integración entre programas
 #   /desarrollo-web           → diseño y desarrollo de webs a medida y rediseños
 #   /mantenimiento-web        → mantenimiento y Fórmula Banteq (precio y condiciones)
-# "principal": va en el menú (dos filas de la plantilla: no caben más). Todas van en el pie.
+# "principal": va en el menú (dos o tres: con tres, automatización, software a medida y diseño web,
+# en ese orden, el menú gana una fila y el cuarto hueco es Mantenimiento web; build.py,
+# apply_service_links). Todas van en el pie.
 SERVICIOS = [
     {
         "slug": "automatizacion-procesos",
@@ -1120,7 +1126,7 @@ SERVICIOS = [
     {
         "slug": "desarrollo-web",
         "id": "bqSvWebM1",
-        "menu": "Desarrollo web",
+        "menu": "Diseño web",
         "principal": True,
         "nombre": "Desarrollo web a medida",
         "title": "Desarrollo web a medida en Barcelona y Badalona | Banteq",

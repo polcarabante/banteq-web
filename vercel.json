@@ -47,6 +47,26 @@
       "source": "/contacto",
       "destination": "/#hablemos",
       "permanent": true
+    },
+    {
+      "source": "/whatsapp",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vengo%20de%20banteq.com%20y%20me%20gustar%C3%ADa%20hablar%20sobre%20digitalizar%20mi%20empresa.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/automatizar",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vengo%20de%20banteq.com.%20Repetimos%20las%20mismas%20tareas%20cada%20d%C3%ADa%20y%20queremos%20automatizar%20pedidos%20o%20citas.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/software",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vengo%20de%20banteq.com.%20Tenemos%20la%20informaci%C3%B3n%20repartida%20en%20varios%20Excel%20y%20nos%20interesa%20un%20software%20a%20medida%20de%20uso%20interno.",
+      "statusCode": 302
+    },
+    {
+      "source": "/whatsapp/web",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vengo%20de%20banteq.com.%20Queremos%20dise%C3%B1ar%20o%20renovar%20nuestra%20web%20para%20captar%20m%C3%A1s%20clientes.",
+      "statusCode": 302
     }
   ],
   "headers": [

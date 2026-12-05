@@ -479,6 +479,18 @@
     io.observe(g);
   });
 
+  // Selector de necesidades de la portada (tools/necesidades.py): las maquetas de antes/después solo
+  // se animan mientras están en pantalla o cerca (clase bq-nc-vista; el movimiento es CSS de opacidad
+  // y desplazamiento). Sin JavaScript, sin IntersectionObserver o con «reducir movimiento» se queda
+  // el estado final, quieto.
+  const ioNecesidades = "IntersectionObserver" in window && new IntersectionObserver((entradas) => {
+    for (const e of entradas) e.target.classList.toggle("bq-nc-vista", e.isIntersecting && !reduceMotion.matches);
+  }, { rootMargin: "80px 0px" });
+  const montarNecesidades = () => document.querySelectorAll(".bq-nc-prueba:not([data-bq-listo])").forEach((p) => {
+    p.dataset.bqListo = "1";
+    if (ioNecesidades) ioNecesidades.observe(p);
+  });
+
   // ---------------------------------------------------------------------------------------------
   // Formulario de contacto: el cliente elige cómo prefiere que le contactemos, WhatsApp (por
   // defecto) o correo, y solo tiene que dar ese dato. El formulario es el de Framer; aquí se le
@@ -772,6 +784,7 @@
     let forms = false;
     let cards = false;
     let demos = false;
+    let necesidades = false;
     for (const mutation of mutations) {
       for (const node of mutation.addedNodes) {
         if (node.nodeType !== 1) continue;
@@ -781,8 +794,10 @@
         forms = forms || node.tagName === "FORM" || !!node.querySelector("form");
         cards = cards || (!!DEMO_IMG && (node.matches(DEMO_IMG) || !!node.querySelector(DEMO_IMG)));
         demos = demos || node.classList.contains("bq-demos") || !!node.querySelector(".bq-dm-video");
+        necesidades = necesidades || node.classList.contains("bq-nc") || !!node.querySelector(".bq-nc-prueba");
       }
     }
+    if (necesidades) montarNecesidades();
     if (forms) scanForms();
     if (cards) scanDemos();
     if (demos) {
@@ -794,6 +809,7 @@
   scanDemos();
   montarDemos();
   montarGarantia();
+  montarNecesidades();
 
   setInterval(scanTickers, 1500);
   window.addEventListener("load", scanTickers);
