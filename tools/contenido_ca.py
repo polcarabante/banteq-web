@@ -548,3 +548,6 @@ def fundir(base, columna):
 
 
 TEXTOS_CA = fundir(INTERFAZ_CA, 1)
+
+from servicio_software import SOFTWARE_CA  # noqa: E402
+SERVICIOS_CA.insert(1, SOFTWARE_CA)
