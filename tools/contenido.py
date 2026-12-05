@@ -1272,3 +1272,6 @@ CUADRO_CENTRAL = {
     "video": None,              # p. ej. "cuadro.mp4" (en assets-banteq/web)
     "poster": None,             # p. ej. "cuadro.jpg" (en assets-banteq/web)
 }
+
+from servicio_software import SOFTWARE_ES  # noqa: E402
+SERVICIOS.insert(1, SOFTWARE_ES)

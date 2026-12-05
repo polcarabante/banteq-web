@@ -492,3 +492,6 @@ import textos_demos, textos_home, textos_legal, textos_proyectos, textos_meta  #
 
 TABLAS = [textos_home.TABLA, textos_demos.TABLA, textos_proyectos.TABLA, textos_legal.TABLA, textos_meta.TABLA]
 TEXTOS_EN = CA.fundir(INTERFAZ_EN, 2)
+
+from servicio_software import SOFTWARE_EN  # noqa: E402
+SERVICIOS_EN.insert(1, SOFTWARE_EN)
