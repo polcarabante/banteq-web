@@ -16,6 +16,12 @@ from urllib.parse import urlsplit
 import contenido as C
 import idiomas as ID
 
+# Términos que no deben aparecer en nada publicado (posicionamiento de 2026-12-05: Banteq no se
+# presenta como agente de ayudas públicas). «bono» a secas no se busca: las guías hablan de bonos de
+# clases de un gimnasio.
+PROHIBIDOS = re.compile(r"kit[\s_-]*digital|subvenci[oó]n|subvenciones|agentes? digitalizador|bonos? digital"
+                        r"|adhesi[oó]n al programa|next ?generation ?eu|acelera ?pyme", re.I)
+
 # Rastreadores de buscadores y de asistentes de IA que se permiten de forma explícita. No se bloquea
 # ninguno: la regla general (*) ya permite todo, pero los bloques con nombre evitan dudas cuando un
 # rastreador solo obedece a su propio bloque.
@@ -344,6 +350,18 @@ def comprobar(root, out, avisar_solo=()):
         en_sitemap = dict(re.findall(r'hreflang="([^"]+)" href="([^"]+)"', paginas[url][0]))
         if en_sitemap != alts:
             fallo(url, "los xhtml:link del sitemap no coinciden con los hreflang de la página")
+    # Posicionamiento (2026-12-05): ninguna referencia pública a Kit Digital, subvenciones, bonos
+    # digitales ni adhesiones, tampoco en metadatos, datos estructurados, módulos ni llms*.txt.
+    for f in sorted(out.rglob("*")):
+        if f.suffix not in (".html", ".mjs", ".js", ".txt", ".xml", ".json", ".webmanifest") or "vendor" in f.parts:
+            continue
+        try:
+            t = f.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            continue
+        m = PROHIBIDOS.search(t)
+        if m:
+            errores.append(f"{f.relative_to(out)}: término prohibido en público «{m.group(0)}»")
     # llms.txt debe nombrar todas las páginas del sitemap
     llms = (out / "llms.txt").read_text(encoding="utf-8")
     for url in paginas:
