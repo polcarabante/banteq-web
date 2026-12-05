@@ -2,12 +2,13 @@
 catalán e inglés. Cada entrada: (castellano, catalán, inglés)."""
 
 TABLA = [
-    ("Banteq | Automatización, IA y desarrollo web en Barcelona",
-     "Banteq | Automatització, IA i desenvolupament web a Barcelona",
-     "Banteq | Automation, AI and web development in Barcelona"),
-    ("Banteq Digital ayuda a las empresas a mejorar sus procesos mediante automatización, inteligencia artificial y desarrollo web a medida.",
-     "Banteq Digital ajuda les empreses a millorar els seus processos mitjançant automatització, intel·ligència artificial i desenvolupament web a mida.",
-     "Banteq Digital helps businesses improve their processes through automation, artificial intelligence and custom web development."),
+    # Portada (contenido.META_TITLE sin « | Banteq», que no se traduce, y META_DESCRIPTION).
+    ("Digitalización de pymes en Barcelona",
+     "Digitalització de pimes a Barcelona",
+     "SME digitalisation in Barcelona"),
+    ("Digitalización de pymes: automatizamos procesos, creamos software a medida de uso interno y diseñamos o renovamos tu web. Barcelona, el Vallès y en remoto.",
+     "Digitalització de pimes: automatitzem processos, creem programari a mida d'ús intern i dissenyem o renovem el teu web. Barcelona, el Vallès i en remot.",
+     "SME digitalisation: we automate processes, build custom software for internal use and design or renew your website. Barcelona, the Vallès and remotely."),
     ("Proyectos: webs y automatizaciones reales", "Projectes: webs i automatitzacions reals", "Projects: real websites and automations"),
     ("Casos reales de Banteq: la web corporativa en cinco idiomas de Margon y la web con formularios automatizados de RentUp Capital. Qué necesitaban y qué hicimos.",
      "Casos reals de Banteq: el web corporatiu en cinc idiomes de Margon i el web amb formularis automatitzats de RentUp Capital. Què necessitaven i què vam fer.",

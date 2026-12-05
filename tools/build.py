@@ -480,9 +480,21 @@ def apply_service_links():
     «Automatización · Desarrollo web» (el menú sigue con 3 filas) y en el pie «Servicios» se
     convierte en dos enlaces, con los mismos componentes y clases."""
     t = S[NAV_MOD]
-    # Menú: los dos servicios principales (la fila de la plantilla tiene dos huecos). Pie: todos.
-    sv = [s_ for s_ in C.SERVICIOS if s_.get("principal")]
-    assert len(sv) == 2
+    # Menú: los servicios principales (cada fila de la plantilla tiene dos huecos). Pie: todos.
+    # Con tres (automatización, software a medida y diseño web: 2026-12-05) se añade una fila igual
+    # que la de servicios, debajo, y su segundo hueco es Mantenimiento web (va con el diseño web y la
+    # Fórmula Banteq). El menú crece una fila (44 px) y conserva la composición de dos columnas.
+    orden = ("automatizacion-procesos", "software-a-medida", "desarrollo-web")  # las tres líneas, en este orden
+    sv = sorted((s_ for s_ in C.SERVICIOS if s_.get("principal")),
+                key=lambda s_: orden.index(s_["slug"]) if s_["slug"] in orden else len(orden))
+    assert len(sv) in (2, 3), f"el menú admite 2 o 3 servicios principales, no {len(sv)}"
+    if len(sv) == 3:
+        sv.append(next(s_ for s_ in C.SERVICIOS if s_["slug"] == "mantenimiento-web"))
+    # En el menú cada enlace mide ~113 px útiles: «Software a medida» y «Mantenimiento web» se partían
+    # en dos líneas y se montaban sobre la fila siguiente. Ahí van con su nombre corto (el pie, con
+    # más sitio, conserva el de "menu"). Traducciones en textos_home.py.
+    corto = {"software-a-medida": "Software", "mantenimiento-web": "Mantenimiento"}
+    sv = [{**s_, "menu": corto.get(s_["slug"], s_["menu"])} for s_ in sv]
     pie = C.SERVICIOS
     # Menú: la fila «Contacto · Servicios» pasa a ser la de los dos servicios.
     a = t.find("o(d.div,{className:`framer-f26tnn`,\"data-framer-name\":`Row`")
@@ -502,8 +514,11 @@ def apply_service_links():
         return f.replace("\0IZQ\0", izq[1]).replace("\0DER\0", der[1])
 
     enlace = lambda rid: f"{{href:{{webPageId:`{rid}`}},implicitPathVariables:void 0}}"
-    fila = variante((sv[0]["menu"], enlace(sv[0]["id"]), "bqMnSrv01"), (sv[1]["menu"], enlace(sv[1]["id"]), "bqMnSrv02"), "K6gMgeQhK")
-    t = t[:a] + fila + t[b:]
+    filas = [variante((sv[k]["menu"], enlace(sv[k]["id"]), f"bqMnSrv{k + 1:02d}"),
+                      (sv[k + 1]["menu"], enlace(sv[k + 1]["id"]), f"bqMnSrv{k + 2:02d}"),
+                      "K6gMgeQhK" if k == 0 else f"bqMnFila{k // 2 + 1}")
+             for k in range(0, len(sv), 2)]
+    t = t[:a] + ",".join(filas) + t[b:]
     # Pie: el enlace «Servicios» se convierte en uno por servicio.
     a = t.find("s(U,{", t.rfind("s(U,{", 0, t.find("children:`Servicios`}")))
     b = jsx.match_bracket(t, a + 1)
@@ -2278,6 +2293,28 @@ def apply_demos_home():
     S[INDEX] = h[:s] + f'<div class="bq-demos">{contenido}</div>' + h[e:]
 
 
+def apply_necesidades_home():
+    """Selector de necesidades (tools/necesidades.py) justo después del hero, como una sección más
+    entre el hero y «Quiénes somos». Mismo HTML en el módulo (dangerouslySetInnerHTML: React no lo
+    toca al hidratar) y en el HTML inicial, para que no cambie al hidratar. No toca el hero (la B ni
+    la tira de logos) ni «Quiénes somos». Va después de reorder_sections_* (que exigen que las
+    secciones de la plantilla sean hermanas contiguas)."""
+    import necesidades
+    seccion = necesidades.seccion_html()
+    atributos = 'class="bq-nc" id="por-donde-empezar" aria-labelledby="bq-nc-titulo"'
+    t = S[HOME_MOD]
+    i = t.find("h(`section`,{className:`framer-mpj3x2`,\"data-framer-name\":`About Section`")
+    assert i > 0 and t.count("\"data-framer-name\":`About Section`") == 1, "no se encuentra «Quiénes somos» en el módulo de la home"
+    assert t[i - 1] == ",", "«Quiénes somos» ya no es hermana del hero"
+    S[HOME_MOD] = (t[:i] + "g(`section`,{className:`bq-nc`,id:`por-donde-empezar`,\"aria-labelledby\":`bq-nc-titulo`,"
+                   "dangerouslySetInnerHTML:{__html:`" + seccion + "`}}),") + t[i:]
+    h = S[INDEX]
+    j = h.find('<section class="framer-mpj3x2" data-framer-name="About Section"')
+    assert j > 0 and h.count('data-framer-name="About Section"') == 1
+    assert h[:j].endswith("</section>"), "«Quiénes somos» ya no va justo después del hero en el HTML"
+    S[INDEX] = h[:j] + f"<section {atributos}>{seccion}</section>" + h[j:]
+
+
 CONTACTO_ID = "mow46yhcP"  # página /contacto de la plantilla
 
 
@@ -2674,18 +2711,18 @@ def structured_data(rel, titulo="", descripcion=""):
 
 HOME_SHARE = {
     "index.html": (
-        "es", "Banteq Digital | Automatización y webs a medida",
-        "Ahorra tiempo en tu empresa con automatizaciones, IA y desarrollo web a medida.",
+        "es", "Banteq Digital | Digitalización de pymes",
+        "Automatización de procesos, software a medida de uso interno y diseño web para pymes.",
         "Banteq. Menos tareas. Más tiempo. Automatización, IA y webs a medida.",
     ),
     "ca/index.html": (
-        "ca", "Banteq Digital | Automatització i webs a mida",
-        "Estalvia temps a la teva empresa amb automatitzacions, IA i desenvolupament web a mida.",
+        "ca", "Banteq Digital | Digitalització de pimes",
+        "Automatització de processos, programari a mida d'ús intern i disseny web per a pimes.",
         "Banteq. Menys tasques. Més temps. Automatització, IA i webs a mida.",
     ),
     "en/index.html": (
-        "en", "Banteq Digital | Automation and custom websites",
-        "Save time in your business with workflow automation, AI and custom web development.",
+        "en", "Banteq Digital | SME digitalisation",
+        "Process automation, custom software for internal use and web design for SMEs.",
         "Banteq. Fewer tasks. More time. Automation, AI and custom websites.",
     ),
 }
@@ -2730,7 +2767,7 @@ def apply_seo():
         m_pr = re.fullmatch(r"proyectos/([^/]+)", ruta_es)
         pr = next((x for x in C.PROYECTOS if m_pr and x["slug"] == m_pr.group(1)), None)
         imagen = f"{C.SITIO}/framerusercontent.com/images/{pr['tarjeta']}" if pr else og_image
-        imagen_alt = f"{C.NOMBRE_ALTERNATIVO}: automatización, inteligencia artificial y desarrollo web"
+        imagen_alt = f"{C.NOMBRE_ALTERNATIVO}: digitalización de pymes con automatización de procesos, software a medida y diseño web"
         if home_share:
             idioma_tarjeta, _, _, imagen_alt = home_share
             imagen = f"{C.SITIO}/banteq/social/banteq-compartir-{idioma_tarjeta}.jpg"
@@ -3145,6 +3182,7 @@ def main():
     apply_project_links()
     apply_formula_home()
     apply_demos_home()
+    apply_necesidades_home()
     remove_contact_page()
     apply_alts()
     for rel in html_pages():

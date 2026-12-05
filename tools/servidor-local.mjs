@@ -59,16 +59,20 @@ const resolveFile = async (urlPath) => {
 };
 
 // Redirecciones de vercel.json (/contacto → /#hablemos…), para que en local se comporte igual.
+// Mismo código que Vercel: statusCode si lo hay (las de WhatsApp, 302), si no 308 o 307 según «permanent».
 const REDIRECTS = Object.fromEntries(
-  (JSON.parse(await readFile(fileURLToPath(new URL("../vercel.json", import.meta.url)), "utf8")).redirects || []).map((r) => [r.source, r.destination]),
+  (JSON.parse(await readFile(fileURLToPath(new URL("../vercel.json", import.meta.url)), "utf8")).redirects || []).map((r) => [
+    r.source,
+    [r.destination, r.statusCode || (r.permanent === false ? 307 : 308)],
+  ]),
 );
 
 const handler = async (req, res) => {
   const url = new URL(req.url, "http://localhost");
 
-  const destino = REDIRECTS[url.pathname.replace(/\/+$/, "")];
-  if (destino) {
-    res.writeHead(308, { Location: destino });
+  const redireccion = REDIRECTS[url.pathname.replace(/\/+$/, "")];
+  if (redireccion) {
+    res.writeHead(redireccion[1], { Location: redireccion[0] });
     res.end();
     return;
   }

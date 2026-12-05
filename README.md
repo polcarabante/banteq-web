@@ -230,8 +230,10 @@ entre sí: qué procesos automatizar · cuándo aporta la IA · la herramienta (
 medida · mantenimiento y Fórmula Banteq. Cada una
 es una copia del módulo de la página de texto de la plantilla (la del aviso legal) con otra columna
 de contenido, registrada como una ruta más de Framer: misma cabecera, mismo pie con formulario,
-mismas tipografías y puntos de corte. El menú enlaza a las dos marcadas como `"principal"` (su
-fila tiene dos huecos) y el pie de todas las páginas, a las cinco (`apply_service_links`); cada
+mismas tipografías y puntos de corte. El menú enlaza a las marcadas como `"principal"` (dos o tres:
+con tres, automatización, software a medida y diseño web, el menú gana una fila igual y el cuarto
+hueco es Mantenimiento; en el menú, «Software» y «Mantenimiento» van con nombre corto para no partirse
+en dos líneas) y el pie de todas las páginas, a todas (`apply_service_links`); cada
 proyecto enlaza a sus servicios (`apply_project_seo`). `/inteligencia-artificial` se quitó el
 2026-11-01 y vuelve el 2026-11-13 con contenido nuevo (auditoría SEO; pendiente de que Pol la
 apruebe): ya no hay redirección en `vercel.json`. La página de mantenimiento no describe qué incluye
@@ -475,7 +477,7 @@ activo (el Magnetic Hover ya quedó inerte en la auditoría anterior).
 
 ## Cuadrado central de «Quiénes somos»
 
-Encima del carrusel de palabras (PROCESOS AUTOMATIZADOS · IA APLICADA · WEBS A MEDIDA) hay un
+Encima del carrusel de palabras (PROCESOS AUTOMATIZADOS · SOFTWARE A MEDIDA · WEBS A MEDIDA) hay un
 cuadrado opaco con el logotipo de Banteq; el carrusel pasa por detrás. Su contenido se define en
 `tools/contenido.py` → `CUADRO_CENTRAL`:
 
@@ -515,7 +517,9 @@ pone en negrita («cinco idiomas» en Margon).
 
 ## Estructura de la home
 
-1. Hero: "Tecnología que mejora cómo trabaja tu empresa" + carrusel "Empresas que ya confían en Banteq" (Margon, RentUp Capital)
+1. Hero: "Digitalización de pymes hecha a tu medida" (desde el 2026-12-05; antes "Tecnología que mejora cómo
+   trabaja tu empresa") + carrusel "Empresas que ya confían en Banteq" (Margon, RentUp Capital)
+   - Selector de necesidades «¿Qué quieres resolver primero?», justo después del hero (ver abajo)
 2. 001 Quiénes somos
 3. 002 Automatización e IA (procesos, asistentes IA, ventas y CRM, informes, conexión entre herramientas, seguridad)
 4. 003 Desarrollo web (diseño, rediseño, experiencias interactivas, formularios, integraciones, responsive, a medida)
@@ -524,6 +528,24 @@ pone en negrita («cinco idiomas» en Margon).
 7. 006 Herramientas
 8. 007 Preguntas frecuentes
 9. Formulario de contacto (en todas las páginas)
+
+### Selector de necesidades (tras el hero)
+
+Tres tarjetas, una por línea de Banteq Digital: automatización de procesos, software privado a medida
+de uso interno y diseño web. Cada una lleva la necesidad tal como la diría el cliente, la solución, una
+maqueta pequeña de antes/después (HTML y CSS, sin imágenes), un ejemplo, el enlace a la página del
+servicio, una demostración o los proyectos y un WhatsApp con el mensaje de esa necesidad. Debajo,
+ejemplos por sector que solo enlazan a páginas que existen.
+
+- Contenido: `tools/necesidades.py`. `apply_necesidades_home` (build.py) pone el mismo HTML en el
+  módulo de la home (dangerouslySetInnerHTML) y en el HTML inicial: no cambia al hidratar.
+- Traducciones: `tools/textos_home.py` (cada nodo de texto, tal cual). En /ca y /en los enlaces van
+  a la página de ese idioma (banteq-i18n.js, igual que `SERVICIOS_HOME`).
+- Aspecto: `banteq.css` («Selector de necesidades»). Las maquetas solo se animan mientras se ven
+  (`montarNecesidades` en banteq.js); sin JavaScript o con «reducir movimiento», estado final quieto.
+- WhatsApp: `/whatsapp`, `/whatsapp/automatizar`, `/whatsapp/software` y `/whatsapp/web` son
+  redirecciones 302 de `vercel.json` a wa.me con el mensaje ya escrito (el número no va en el HTML).
+  El servidor local las sirve igual.
 
 ### «¿Por qué Banteq?» (retirada)
 
