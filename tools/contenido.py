@@ -894,14 +894,15 @@ SERVICIOS = [
         "menu": "Automatización",
         "principal": True,
         "nombre": "Automatización de procesos",
-        "title": "Automatización de procesos para pymes en Barcelona | Banteq",
+        "title": "Automatizar pedidos, citas y facturas en pymes | Banteq",
         "descripcion": (
-            "Automatizamos facturas, correos, formularios y tareas repetitivas conectando las herramientas "
-            "que ya usa tu empresa. Para pymes de Barcelona y de toda España."
+            "Automatizamos pedidos, citas, facturas y tareas repetitivas de pymes conectando las herramientas "
+            "que ya usas. Barcelona, el Vallès y toda España."
         ),
-        "h1": "Automatización de procesos para pymes en Barcelona",
+        "h1": "Automatización de procesos para pymes: pedidos, citas y facturas",
         "subtitulo": "Conectamos el correo, las hojas de cálculo y el CRM que ya utiliza tu equipo.",
         "intro": [
+            "En Banteq automatizamos los procesos repetitivos de las pymes, como registrar pedidos, gestionar citas o procesar facturas, conectando las herramientas que ya usas y con revisión humana donde importa. Trabajamos con pymes de Barcelona, el Vallès y toda España. Se empieza contándonos qué tarea repites: te proponemos un primer paso razonable.",
             "¿Tu equipo vuelve a teclear en Excel los pedidos que llegan por correo? Desde Santa Perpètua de Mogoda ayudamos a pymes de Barcelona y del Vallès, como las de Sabadell, Terrassa, Granollers o Mollet, a automatizar tareas como esta. El equipo sigue revisando los datos que faltan o no cuadran.",
             ["En ", ("a", "RentUp Capital", "/proyectos/rentup-capital"), " conectamos los formularios de la web con su lista de contactos. Alguien deja sus datos, recibe una confirmación y el equipo recibe el aviso para hacer el seguimiento."],
             [("a", "Consultar si puedo automatizar una tarea", "#hablemos"), ". Cuéntanos qué haces a mano, con qué programas y cuántas veces al mes. Si necesitas un diagnóstico avanzado, te explicaremos su alcance y sus honorarios antes de contratarlo."],
@@ -927,6 +928,15 @@ SERVICIOS = [
                     [("b", "Reservas y citas. "), "La cita queda en el calendario, el cliente recibe la confirmación y un recordatorio, y los cambios se actualizan solos."],
                 ]),
             ]),
+            ("Antes y después de automatizar", [
+                ("p", "Tres ejemplos ilustrativos de tareas habituales en una pyme. No son clientes concretos: en tu empresa se adaptan a tus programas y a tu forma de trabajar."),
+                ("ul", [
+                    [("b", "Pedidos por correo. "), "Antes: el pedido llega por correo y alguien lo copia a mano al Excel o al ERP. Después: el pedido se registra y se confirma automáticamente al cliente, y una persona revisa los que tienen datos que faltan o no cuadran."],
+                    [("b", "Citas por teléfono o WhatsApp. "), "Antes: se apuntan en papel o en una libreta. Después: el cliente reserva en línea, recibe la confirmación y un recordatorio, y la cita queda en el calendario."],
+                    [("b", "Facturas de proveedores. "), "Antes: los PDF llegan al correo y se teclean uno a uno. Después: se leen y se registran, el PDF se archiva en su carpeta y una persona revisa solo las que no cuadran."],
+                ]),
+                ("p", ["Así se ve una reserva: ", ("a", "demostración de reservas", "/automatizaciones/reservas"), ". También puedes ver cómo se ven las ", ("a", "facturas", "/automatizaciones/facturas"), " y el ", ("a", "CRM", "/automatizaciones/crm"), " automatizados. Son demostraciones interactivas."]),
+            ]),
             ("Cómo calcular si te compensa automatizar una tarea", [
                 ("p", "Elige una tarea de una semana normal, por ejemplo copiar pedidos del correo a Excel. Cuenta los pedidos y mide los minutos que lleva procesar cada uno. En una prueba del nuevo flujo, incluye también el tiempo de revisar excepciones y corregir errores."),
                 ("p", "Ejemplo orientativo: con 100 pedidos al mes, pasar de 6 a 2 minutos por pedido libera 6 horas y 40 minutos al mes. Si valoras la hora en 24 €, son 160 € mensuales de tiempo recuperado. Resta licencias y mantenimiento para estimar el beneficio mensual y divide el coste inicial entre ese beneficio para calcular los meses de recuperación. Si el beneficio es cero o negativo, la inversión no se recupera con ese ahorro."),
@@ -940,6 +950,7 @@ SERVICIOS = [
             ("Sobre las herramientas que ya usas", [
                 ("p", ["No hace falta cambiar de programas. Trabajamos con Microsoft 365, Google Drive, WhatsApp, Notion, Airtable u Odoo, y las conectamos con n8n, Make o integraciones a medida cuando el proceso lo requiere. Lo explicamos en ", ("a", "automatización con n8n e integración de herramientas", "/automatizacion-n8n"), "."]),
                 ("p", ["Cuando la tarea exige entender un texto, como leer un documento, clasificar un correo o redactar una respuesta, añadimos ", ("a", "inteligencia artificial", "/inteligencia-artificial"), " al proceso."]),
+                ("p", ["Si tus datos viven en varios Excel y conectar herramientas ya no basta, también hacemos ", ("a", "software a medida de uso interno", "/software-a-medida"), "."]),
             ]),
             ("Con control y supervisión", [
                 ("ul", [
@@ -955,17 +966,20 @@ SERVICIOS = [
             ("Preguntas frecuentes", [
                 ("faq", [
                     ("¿Qué procesos se pueden automatizar?", "Los que se repiten y siguen reglas claras: registrar documentos y facturas, responder y clasificar correos, pasar datos entre programas, hacer seguimiento de contactos o preparar informes. En el diagnóstico vemos cuáles compensan en tu caso."),
-                    ("¿Tenemos que cambiar de herramientas?", "No. Partimos de las que ya usa tu empresa y las conectamos entre sí. Solo proponemos una herramienta nueva cuando resuelve algo que las actuales no pueden."),
+                    ("¿Se integra con las herramientas que ya usamos?", "Sí. No hace falta cambiar de programas: partimos de las que ya usa tu empresa (correo, hojas de cálculo, CRM, ERP, WhatsApp…) y las conectamos entre sí. Solo proponemos una herramienta nueva cuando resuelve algo que las actuales no pueden."),
                     ("¿Qué pasa si una automatización se equivoca?", "Las diseñamos con validaciones, registro de acciones y revisión humana en los pasos sensibles, y las probamos antes de ponerlas en marcha. Las decisiones importantes siguen pasando por una persona."),
                     ("¿Necesitamos conocimientos técnicos?", "No. Nos encargamos del análisis, el desarrollo, las integraciones y las pruebas. Después formamos a tu equipo y dejamos documentación para que use el sistema con autonomía."),
-                    ("¿Cuánto cuesta automatizar un proceso?", "Para presupuestarlo revisamos cuántos programas intervienen, cómo se accede a los datos y qué excepciones hay que comprobar. Separamos la implantación de los gastos recurrentes de licencias y mantenimiento para que puedas compararlos con el tiempo que recupera tu equipo."),
+                    ("¿Cuánto cuesta automatizar un proceso?", "Depende del alcance: cuántos programas intervienen, cómo se accede a los datos y qué excepciones hay que comprobar. Después de entender el proceso te damos un presupuesto cerrado, y separamos la implantación de los gastos recurrentes de licencias y mantenimiento para que puedas compararlos con el tiempo que recupera tu equipo. En las automatizaciones incluidas en la garantía, si en 60 días no ahorras tiempo, te devolvemos el coste de implementación según sus condiciones."),
+                    ("¿Qué incluye una primera fase?", "Elegimos contigo un proceso concreto y lo llevamos de principio a fin: análisis, diseño del flujo, conexión con tus herramientas, pruebas y formación de tu equipo. Lo que queda dentro y fuera del alcance se detalla por escrito antes de empezar."),
+                    ("¿Cómo se tratan los datos de nuestra empresa?", "Se tratan conforme al RGPD y solo para el alcance acordado. Dejamos revisión humana en los pasos donde importa, y quién accede a qué y a quién pertenece cada elemento del proyecto se acuerda por escrito en la propuesta."),
                     ("¿Cuánto tiempo se ahorra?", "Depende de cuántas veces se repite la tarea y de cuánto tarda hoy. En las automatizaciones con garantía lo dejamos por escrito antes de empezar: cuánto tiempo dedica tu equipo al proceso y cómo se medirá después."),
                     ("¿Trabajáis con empresas de fuera de Barcelona?", "Sí. El análisis, el desarrollo y la formación pueden hacerse en remoto, así que trabajamos con empresas de toda España. Con las de Barcelona y el Vallès (Sabadell, Terrassa, Granollers, Mollet o Santa Perpètua) también podemos vernos en persona."),
                 ]),
             ]),
             ("¿Hablamos de tus procesos?", [
                 ("p", _CIERRE),
-                ("p", ["También te puede interesar: ", ("a", "inteligencia artificial para empresas", "/inteligencia-artificial"), ", ", ("a", "automatización con n8n", "/automatizacion-n8n"), " y ", ("a", "desarrollo web a medida", "/desarrollo-web"), "."]),
+                ("p", ["¿Prefieres WhatsApp? ", ("a", "Escríbenos por WhatsApp", "/whatsapp/automatizar"), "."]),
+                ("p", ["También te puede interesar: ", ("a", "inteligencia artificial para empresas", "/inteligencia-artificial"), ", ", ("a", "automatización con n8n", "/automatizacion-n8n"), ", ", ("a", "software a medida", "/software-a-medida"), " y ", ("a", "diseño web para pymes", "/desarrollo-web"), "."]),
             ]),
         ],
     },
@@ -1028,7 +1042,7 @@ SERVICIOS = [
             ]),
             ("¿Hablamos de tu caso?", [
                 ("p", _CIERRE),
-                ("p", ["También te puede interesar: ", ("a", "automatización de procesos", "/automatizacion-procesos"), " y ", ("a", "automatización con n8n", "/automatizacion-n8n"), "."]),
+                ("p", ["También te puede interesar: ", ("a", "automatización de procesos", "/automatizacion-procesos"), ", ", ("a", "automatización con n8n", "/automatizacion-n8n"), " y ", ("a", "software a medida de uso interno", "/software-a-medida"), "."]),
             ]),
         ],
     },
@@ -1113,7 +1127,7 @@ SERVICIOS = [
             ]),
             ("¿Hablamos de tus herramientas?", [
                 ("p", _CIERRE),
-                ("p", ["También te puede interesar: ", ("a", "automatización de procesos", "/automatizacion-procesos"), " e ", ("a", "inteligencia artificial para empresas", "/inteligencia-artificial"), "."]),
+                ("p", ["También te puede interesar: ", ("a", "automatización de procesos", "/automatizacion-procesos"), ", ", ("a", "inteligencia artificial para empresas", "/inteligencia-artificial"), " y ", ("a", "software a medida de uso interno", "/software-a-medida"), "."]),
             ]),
         ],
     },
@@ -1123,13 +1137,14 @@ SERVICIOS = [
         "menu": "Desarrollo web",
         "principal": True,
         "nombre": "Desarrollo web a medida",
-        "title": "Desarrollo web a medida en Barcelona y Badalona | Banteq",
+        "title": "Diseño web para pymes en Barcelona y Badalona | Banteq",
         "descripcion": (
-            "Webs a medida para empresas de Barcelona, Badalona y el Vallès. Mira los proyectos de Margon y RentUp Capital y pide presupuesto para tu web o rediseño."
+            "Diseño y renovación de webs para pymes de Barcelona, Badalona y el Vallès. Mira Margon y RentUp Capital y pide presupuesto para tu web o rediseño."
         ),
-        "h1": "Desarrollo web a medida para empresas",
+        "h1": "Diseño web a medida para pymes y renovación de webs",
         "subtitulo": "Webs corporativas, rediseños y formularios conectados con tu equipo.",
         "intro": [
+            "En Banteq diseñamos y renovamos webs para pymes: webs corporativas, rediseños de webs antiguas, webs en varios idiomas y formularios conectados con tu equipo. Trabajamos con empresas de Barcelona, Badalona, el Vallès y toda España. Se empieza contándonos qué vendes y qué debería poder hacer un cliente en tu web, o enviándonos la dirección de la actual.",
             "Si buscas desarrollo web en Badalona, Sabadell, Terrassa o cualquier punto del Vallès, podemos preparar tu proyecto desde Santa Perpètua de Mogoda. Dinos qué vendes, qué debería poder hacer un cliente en tu web y quién recibe hoy las consultas.",
             [("a", "Pedir presupuesto para mi web", "#hablemos"), ". Si ya tienes una, incluye la dirección y qué te gustaría mejorar. Para ver cómo resolvimos dos encargos distintos, visita ", ("a", "la web industrial de Margon", "/proyectos/margon"), " o ", ("a", "los formularios de captación de RentUp Capital", "/proyectos/rentup-capital"), "."],
             ["Si vas a crear tu primera web, ", ("a", "rellena el cuestionario de desarrollo web", "/desarrollo-web/cuestionario"), ". Elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto."],
@@ -1159,9 +1174,18 @@ SERVICIOS = [
                     "Integración con tu correo y con tus automatizaciones",
                 ]),
                 ("p", ["Es el mismo trabajo que hacemos en ", ("a", "automatización de procesos", "/automatizacion-procesos"), ", aplicado a tu web. Si das entrenamiento online, consulta nuestra ", ("a", "guía de aplicaciones para entrenadores", "/guias/aplicaciones-para-entrenadores-online"), " para decidir qué puedes resolver con tu plataforma y cuándo conviene conectar tu web."]),
+                ("p", ["Si tus datos viven en varios Excel y necesitas algo más que una web, hacemos ", ("a", "software a medida de uso interno", "/software-a-medida"), "."]),
             ]),
             ("Rápida y bien construida", [
                 ("p", "Diseño adaptado a móvil, tablet y escritorio, buen rendimiento y una base técnica preparada para crecer contigo. Cuidamos también la estructura y el SEO de cada página, para que tus clientes te encuentren."),
+            ]),
+            ("Antes y después de renovar una web", [
+                ("p", "Dos ejemplos ilustrativos de situaciones habituales. No son clientes concretos: en tu caso se adaptan a tu negocio."),
+                ("ul", [
+                    [("b", "Web antigua. "), "Antes: una web que no se ve bien en el móvil y se ha quedado atrás. Después: una web renovada, con nueva imagen, mejor estructura y un diseño pensado primero para el móvil."],
+                    [("b", "Formulario de contacto. "), "Antes: el formulario envía un correo que nadie mira y las consultas se pierden. Después: el formulario registra cada solicitud, confirma a quien escribe y avisa al equipo al momento."],
+                ]),
+                ("p", ["Casos reales: en ", ("a", "RentUp Capital", "/proyectos/rentup-capital"), " los formularios registran cada contacto y avisan al equipo, y ", ("a", "Margon", "/proyectos/margon"), " es una web corporativa en cinco idiomas."]),
             ]),
             ("Proyectos reales", [
                 ("p", [("b", "Margon. "), "Web corporativa en cinco idiomas para una empresa metalúrgica, con una página por sector, un recorrido interactivo por el interior de un tren y una sección de noticias con newsletter. ", ("a", "Ver el proyecto de Margon", "/proyectos/margon")]),
@@ -1170,14 +1194,18 @@ SERVICIOS = [
             ("Preguntas frecuentes", [
                 ("faq", [
                     ("¿Cuánto tarda Banteq en entregar una web informativa?", "Entregamos una web informativa en menos de una semana desde que acordamos el alcance y recibimos los materiales. Para una tienda online o una web con integraciones, concretamos el plazo en la propuesta."),
+                    ("¿Cuánto cuesta una web?", "Depende del alcance: las páginas, los idiomas, las funciones y las integraciones. Después de entender qué necesitas te damos un presupuesto cerrado. Si ya pagas el mantenimiento de tu web, la Fórmula Banteq permite remodelarla sin coste de desarrollo básico al contratar nuestro mantenimiento; las condiciones están en el aviso legal."),
+                    ("¿Qué incluye una primera fase del proyecto?", "Una primera fase habitual es una web informativa con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace si lo aceptas."),
                     ("¿Trabajáis con plantillas?", "Puedes elegir una plantilla visual de Lovable como punto de partida. Adaptamos el diseño, el contenido y las funciones a tu negocio."),
                     ("¿Podéis rediseñar la web que ya tenemos?", "Sí. Renovamos webs que se han quedado atrás: nueva imagen, mejor estructura y una experiencia pensada primero para el móvil."),
-                    ("¿La web puede conectarse con nuestro CRM o nuestro correo?", "Sí. Los formularios pueden guardar cada solicitud en tu CRM, enviar la confirmación a quien escribe y avisar a tu equipo al momento, sin trabajo manual."),
+                    ("¿La web puede conectarse con las herramientas que ya usamos?", "Sí. Los formularios pueden guardar cada solicitud en tu CRM, enviar la confirmación a quien escribe, avisar a tu equipo al momento y conectarse con tu correo, sin trabajo manual."),
+                    ("¿Cómo se tratan los datos que llegan por los formularios?", "Se tratan conforme al RGPD y solo para el fin acordado. Quién accede a qué y a quién pertenece cada elemento del proyecto se acuerda por escrito en la propuesta."),
                     ("¿Hacéis webs en varios idiomas?", "Sí. La web que hemos desarrollado para Margon, por ejemplo, está disponible en cinco idiomas, con la terminología técnica correcta en cada uno."),
                 ]),
             ]),
             ("¿Hablamos de tu web?", [
                 ("p", _CIERRE),
+                ("p", ["¿Prefieres WhatsApp? ", ("a", "Escríbenos por WhatsApp", "/whatsapp/web"), "."]),
                 ("p", ["También te puede interesar: ", ("a", "mantenimiento web para empresas", "/mantenimiento-web"), " y ", ("a", "automatización de procesos", "/automatizacion-procesos"), "."]),
             ]),
         ],
@@ -1228,7 +1256,7 @@ SERVICIOS = [
                 ("p", ["Las condiciones completas están en el ", ("a", "aviso legal", "/aviso-legal"), "."]),
             ]),
             ("Webs que hemos hecho", [
-                ("p", ["Si quieres ver cómo trabajamos, estos son dos proyectos reales: ", ("a", "la web de Margon", "/proyectos/margon"), ", en cinco idiomas, y ", ("a", "la web de RentUp Capital", "/proyectos/rentup-capital"), ", con formularios automatizados. Y si necesitas algo más que una web informativa, mira ", ("a", "desarrollo web a medida", "/desarrollo-web"), "."]),
+                ("p", ["Si quieres ver cómo trabajamos, estos son dos proyectos reales: ", ("a", "la web de Margon", "/proyectos/margon"), ", en cinco idiomas, y ", ("a", "la web de RentUp Capital", "/proyectos/rentup-capital"), ", con formularios automatizados. Y si necesitas algo más que una web informativa, mira ", ("a", "diseño web para pymes", "/desarrollo-web"), "."]),
             ]),
             ("Preguntas frecuentes", [
                 ("faq", [

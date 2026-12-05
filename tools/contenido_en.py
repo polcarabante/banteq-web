@@ -136,14 +136,15 @@ SERVICIOS_EN = [
         "es": "automatizacion-procesos",
         "id": "bqEnAuto1",
         "nombre": "Process automation",
-        "title": "Process automation for SMEs in Barcelona | Banteq",
+        "title": "Automate orders, bookings and invoices for SMEs | Banteq",
         "descripcion": (
-            "We automate invoices, emails, forms and repetitive tasks by connecting the tools your business already "
-            "uses. For SMEs in Barcelona and across Spain."
+            "We automate orders, bookings, invoices and repetitive tasks for SMEs by connecting the tools you "
+            "already use. Barcelona, the Vallès and across Spain."
         ),
-        "h1": "Process automation for businesses and SMEs",
+        "h1": "Process automation for SMEs: orders, bookings and invoices",
         "subtitulo": "Repetitive tasks that take care of themselves, connected with the tools your team already uses.",
         "intro": [
+            "At Banteq we automate the repetitive processes of small and medium-sized businesses, such as recording orders, managing bookings or processing invoices, by connecting the tools you already use and keeping human review where it matters. We work with SMEs in Barcelona, the Vallès and across Spain. You start by telling us which task you repeat: we suggest a sensible first step.",
             "Invoices entered by hand, emails that have to be forwarded, data copied from one spreadsheet to another, "
             "requests left unanswered. These are small tasks that add up to hours every week and end up causing mistakes.",
             "At Banteq we analyse how your business works, decide with you what is worth automating and build it on top of "
@@ -169,6 +170,15 @@ SERVICIOS_EN = [
                     [("b", "Bookings and appointments. "), "The appointment goes into the calendar, the customer receives a confirmation and a reminder, and changes update themselves."],
                 ]),
             ]),
+            ("Before and after automating", [
+                ("p", "Three illustrative examples of everyday tasks in an SME. They are not specific clients: in your business they are adapted to your software and the way you work."),
+                ("ul", [
+                    [("b", "Orders by email. "), "Before: the order arrives by email and someone copies it by hand into Excel or the ERP. After: the order is recorded and confirmed to the customer automatically, and a person reviews the ones with missing or inconsistent data."],
+                    [("b", "Appointments by phone or WhatsApp. "), "Before: they are written down on paper or in a notebook. After: the customer books online, receives a confirmation and a reminder, and the appointment lands in the calendar."],
+                    [("b", "Supplier invoices. "), "Before: PDFs arrive by email and are typed in one by one. After: they are read and recorded, the PDF is filed in its folder and a person only reviews the ones that don't add up."],
+                ]),
+                ("p", ["This is what a booking looks like: ", ("a", "bookings demo", "/en/automations/bookings"), ". You can also see the automated ", ("a", "invoices", "/en/automations/invoices"), " and ", ("a", "CRM", "/en/automations/crm"), ". They are interactive demos."]),
+            ]),
             ("How to estimate whether a task is worth automating", [
                 ("p", "Pick a task from a typical week, such as copying emailed orders into Excel. Count the orders and time how long each one takes. When you trial the new workflow, include the time someone still spends reviewing exceptions and correcting errors."),
                 ("p", "For example, processing 100 orders a month in 2 minutes each instead of 6 frees up 6 hours and 40 minutes. At €24 an hour, that time is worth €160 a month. Subtract ongoing software and maintenance costs, then divide the setup cost by the monthly benefit to estimate the payback period. If the monthly benefit is zero or negative, these savings will not cover the investment."),
@@ -182,6 +192,7 @@ SERVICIOS_EN = [
             ("About the tools you already use", [
                 ("p", ["There is no need to switch software. We work with Microsoft 365, Google Drive, WhatsApp, Notion, Airtable or Odoo, and connect them with n8n, Make or custom integrations when the process calls for it. We explain this in ", ("a", "n8n automation and tool integration", "/en/n8n-automation"), "."]),
                 ("p", ["When the task requires understanding text, such as reading a document, sorting an email or drafting a reply, we add ", ("a", "artificial intelligence", "/en/artificial-intelligence"), " to the process."]),
+                ("p", ["If your data lives in several Excel files and connecting tools is no longer enough, we also build ", ("a", "custom software for internal use", "/en/custom-software"), "."]),
             ]),
             ("With control and oversight", [
                 ("ul", [
@@ -201,17 +212,20 @@ SERVICIOS_EN = [
             ("Frequently asked questions", [
                 ("faq", [
                     ("Which processes can be automated?", "Those that repeat and follow clear rules: recording documents and invoices, replying to and sorting emails, moving data between programs, following up on contacts or preparing reports. In the diagnostic we see which ones are worth it in your case."),
-                    ("Do we have to change tools?", "No. We start from the ones your business already uses and connect them to each other. We only propose a new tool when it solves something the current ones can't."),
+                    ("Does it integrate with the tools we already use?", "Yes. There is no need to switch software: we start from the ones your business already uses (email, spreadsheets, CRM, ERP, WhatsApp…) and connect them to each other. We only propose a new tool when it solves something the current ones can't."),
                     ("What happens if an automation gets something wrong?", "We design them with validations, action logs and human review at sensitive steps, and we test them before they go live. Important decisions still go through a person."),
                     ("Do we need technical knowledge?", "No. We take care of the analysis, development, integrations and testing. Afterwards we train your team and leave documentation so they can use the system independently."),
-                    ("How much does it cost to automate a process?", "It depends on the process and the tools that need to be connected. That is why we start with the diagnostic: afterwards you receive a proposal with the scope, phases and price, and you decide with that information."),
+                    ("How much does it cost to automate a process?", "It depends on the scope: the process and the tools that need to be connected. Once we have understood the process, we give you a fixed quote, and we separate the setup from the recurring licence and maintenance costs so you can compare them with the time your team gets back. For automations covered by the guarantee, if you don't save time within 60 days, we refund the implementation fee under its terms."),
+                    ("What does a first phase include?", "We choose one specific process with you and take it from start to finish: analysis, workflow design, connection to your tools, testing and training for your team. What is in and out of scope is set out in writing before we start."),
+                    ("How is our company's data handled?", "It is handled in line with the GDPR and only for the agreed scope. We keep human review at the steps where it matters, and who has access to what and who owns each part of the project is agreed in writing in the proposal."),
                     ("How much time will it save?", "It depends on how often the task is repeated and how long it takes today. For automations with a guarantee we put it in writing before starting: how much time your team spends on the process and how it will be measured afterwards."),
                     ("Do you work with companies outside Barcelona?", "Yes. Analysis, development and training can be done remotely, so we work with businesses across Spain. With companies in Barcelona and the Vallès we can also meet in person."),
                 ]),
             ]),
             ("Shall we talk about your processes?", [
                 ("p", _TANCAMENT),
-                ("p", ["You may also be interested in: ", ("a", "artificial intelligence for businesses", "/en/artificial-intelligence"), ", ", ("a", "n8n automation", "/en/n8n-automation"), " and ", ("a", "custom web development", "/en/web-development"), "."]),
+                ("p", ["Prefer WhatsApp? ", ("a", "Message us on WhatsApp", "/whatsapp/automatizar"), "."]),
+                ("p", ["You may also be interested in: ", ("a", "artificial intelligence for businesses", "/en/artificial-intelligence"), ", ", ("a", "n8n automation", "/en/n8n-automation"), ", ", ("a", "custom software", "/en/custom-software"), " and ", ("a", "web design for SMEs", "/en/web-development"), "."]),
             ]),
         ],
     },
@@ -274,7 +288,7 @@ SERVICIOS_EN = [
             ]),
             ("Shall we talk about your case?", [
                 ("p", _TANCAMENT),
-                ("p", ["You may also be interested in: ", ("a", "process automation", "/en/process-automation"), " and ", ("a", "n8n automation", "/en/n8n-automation"), "."]),
+                ("p", ["You may also be interested in: ", ("a", "process automation", "/en/process-automation"), ", ", ("a", "n8n automation", "/en/n8n-automation"), " and ", ("a", "custom software for internal use", "/en/custom-software"), "."]),
             ]),
         ],
     },
@@ -351,7 +365,7 @@ SERVICIOS_EN = [
             ]),
             ("Shall we talk about your tools?", [
                 ("p", _TANCAMENT),
-                ("p", ["You may also be interested in: ", ("a", "process automation", "/en/process-automation"), " and ", ("a", "artificial intelligence for businesses", "/en/artificial-intelligence"), "."]),
+                ("p", ["You may also be interested in: ", ("a", "process automation", "/en/process-automation"), ", ", ("a", "artificial intelligence for businesses", "/en/artificial-intelligence"), " and ", ("a", "custom software for internal use", "/en/custom-software"), "."]),
             ]),
         ],
     },
@@ -360,14 +374,15 @@ SERVICIOS_EN = [
         "es": "desarrollo-web",
         "id": "bqEnWebM1",
         "nombre": "Custom web development",
-        "title": "Custom web design and development in Barcelona | Banteq",
+        "title": "Web design for SMEs in Barcelona and Badalona | Banteq",
         "descripcion": (
-            "Custom corporate websites, redesigns and websites connected to your CRM and automations. "
-            "For businesses in Barcelona and across Spain."
+            "Web design and website renewal for SMEs in Barcelona, Badalona and the Vallès. See Margon and "
+            "RentUp Capital and request a quote for your site or redesign."
         ),
-        "h1": "Custom web development",
+        "h1": "Custom web design for SMEs and website renewals",
         "subtitulo": "Corporate websites, redesigns and forms connected to your team.",
         "intro": [
+            "At Banteq we design and renew websites for SMEs: corporate websites, redesigns of outdated sites, multilingual websites and forms connected to your team. We work with businesses in Barcelona, Badalona, the Vallès and across Spain. You start by telling us what you sell and what a customer should be able to do on your website, or by sending us the address of your current one.",
             "Your website is often the first meeting with a customer. It has to explain clearly what you do, build trust and turn visits into enquiries.",
             "We design each website around your services and connect it to the tools your team uses to handle enquiries, such as email or a CRM.",
             ["For a new website, ", ("a", "fill in the website questionnaire", "/desarrollo-web/cuestionario"), " (in Spanish). Choose a design reference, describe your services and tell us what visitors need to do, such as book an appointment or request a quote."],
@@ -396,9 +411,18 @@ SERVICIOS_EN = [
                     "Integration with your email and your automations",
                 ]),
                 ("p", ["It is the same work we do in ", ("a", "process automation", "/en/process-automation"), ", applied to your website."]),
+                ("p", ["If your data lives in several Excel files and you need more than a website, we build ", ("a", "custom software for internal use", "/en/custom-software"), "."]),
             ]),
             ("Fast and well built", [
                 ("p", "A design that adapts to mobile, tablet and desktop, good performance and a technical foundation ready to grow with you. We also take care of the structure and SEO of every page, so your customers can find you."),
+            ]),
+            ("Before and after renewing a website", [
+                ("p", "Two illustrative examples of everyday situations. They are not specific clients: in your case they are adapted to your business."),
+                ("ul", [
+                    [("b", "An old website. "), "Before: a website that doesn't display well on mobile and has fallen behind. After: a renewed website, with a new look, better structure and a design made mobile-first."],
+                    [("b", "The contact form. "), "Before: the form sends an email nobody checks and enquiries get lost. After: the form records every request, confirms to whoever wrote and alerts the team straight away."],
+                ]),
+                ("p", ["Real cases: at ", ("a", "RentUp Capital", "/en/projects/rentup-capital"), " the forms record each contact and alert the team, and ", ("a", "Margon", "/en/projects/margon"), " is a corporate website in five languages."]),
             ]),
             ("Real projects", [
                 ("p", [("b", "Margon. "), "A corporate website in five languages for a metalworking company, with a page for each sector, an interactive walk through the inside of a train and a news section with a newsletter. ", ("a", "See the Margon project", "/proyectos/margon")]),
@@ -407,14 +431,18 @@ SERVICIOS_EN = [
             ("Frequently asked questions", [
                 ("faq", [
                     ("How long does Banteq take to deliver an informational website?", "We deliver an informational website in under a week once we agree on the scope and receive the materials. For an online store or a website with integrations, we confirm the delivery date in the proposal."),
+                    ("How much does a website cost?", "It depends on the scope: the pages, languages, features and integrations. Once we understand what you need, we give you a fixed quote. If you already pay for your website's maintenance, the Banteq Formula lets us remodel it at no basic development cost when you hire our maintenance; the terms are in the legal notice."),
+                    ("What does a first phase of the project include?", "A typical first phase is an informational website with a mobile-friendly design, the company's basic content and a contact form. Anything beyond that is quoted separately and only done if you accept it."),
                     ("Do you work with templates?", "You can choose a Lovable template as a visual starting point. We adapt the design, content and features to your business."),
                     ("Can you redesign the website we already have?", "Yes. We renew websites that have fallen behind: a new look, better structure and an experience designed mobile-first."),
-                    ("Can the website be connected to our CRM or our email?", "Yes. Forms can save each request in your CRM, send a confirmation to whoever wrote and alert your team straight away, with no manual work."),
+                    ("Can the website be connected to the tools we already use?", "Yes. Forms can save each request in your CRM, send a confirmation to whoever wrote, alert your team straight away and connect to your email, with no manual work."),
+                    ("How is the data from the forms handled?", "It is handled in line with the GDPR and only for the agreed purpose. Who has access to what and who owns each part of the project is agreed in writing in the proposal."),
                     ("Do you build websites in several languages?", "Yes. The website we built for Margon, for example, is available in five languages, with the right technical terminology in each."),
                 ]),
             ]),
             ("Shall we talk about your website?", [
                 ("p", _TANCAMENT),
+                ("p", ["Prefer WhatsApp? ", ("a", "Message us on WhatsApp", "/whatsapp/web"), "."]),
                 ("p", ["You may also be interested in: ", ("a", "web maintenance for businesses", "/en/web-maintenance"), " and ", ("a", "process automation", "/en/process-automation"), "."]),
             ]),
         ],
@@ -470,7 +498,7 @@ SERVICIOS_EN = [
                 ("p", ["The full terms are in the ", ("a", "legal notice", "/aviso-legal"), "."]),
             ]),
             ("Websites we have built", [
-                ("p", ["If you want to see how we work, here are two real projects: ", ("a", "the Margon website", "/proyectos/margon"), ", in five languages, and ", ("a", "the RentUp Capital website", "/proyectos/rentup-capital"), ", with automated forms. And if you need more than an informational website, take a look at ", ("a", "custom web development", "/en/web-development"), "."]),
+                ("p", ["If you want to see how we work, here are two real projects: ", ("a", "the Margon website", "/proyectos/margon"), ", in five languages, and ", ("a", "the RentUp Capital website", "/proyectos/rentup-capital"), ", with automated forms. And if you need more than an informational website, take a look at ", ("a", "web design for SMEs", "/en/web-development"), "."]),
             ]),
             ("Frequently asked questions", [
                 ("faq", [
