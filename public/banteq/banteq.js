@@ -531,6 +531,18 @@
     io.observe(g);
   });
 
+  // Selector de necesidades de la portada (tools/necesidades.py): las maquetas de antes/después solo
+  // se animan mientras están en pantalla o cerca (clase bq-nc-vista; el movimiento es CSS de opacidad
+  // y desplazamiento). Sin JavaScript, sin IntersectionObserver o con «reducir movimiento» se queda
+  // el estado final, quieto.
+  const ioNecesidades = "IntersectionObserver" in window && new IntersectionObserver((entradas) => {
+    for (const e of entradas) e.target.classList.toggle("bq-nc-vista", e.isIntersecting && !reduceMotion.matches);
+  }, { rootMargin: "80px 0px" });
+  const montarNecesidades = () => document.querySelectorAll(".bq-nc-prueba:not([data-bq-listo])").forEach((p) => {
+    p.dataset.bqListo = "1";
+    if (ioNecesidades) ioNecesidades.observe(p);
+  });
+
   // ---------------------------------------------------------------------------------------------
   // Formulario de contacto: el cliente elige cómo prefiere que le contactemos, WhatsApp (por
   // defecto) o correo, y solo tiene que dar ese dato. El formulario es el de Framer; aquí se le
@@ -824,6 +836,7 @@
     let forms = false;
     let cards = false;
     let demos = false;
+    let necesidades = false;
     for (const mutation of mutations) {
       for (const node of mutation.addedNodes) {
         if (node.nodeType !== 1) continue;
@@ -833,8 +846,10 @@
         forms = forms || node.tagName === "FORM" || !!node.querySelector("form");
         cards = cards || (!!DEMO_IMG && (node.matches(DEMO_IMG) || !!node.querySelector(DEMO_IMG)));
         demos = demos || node.classList.contains("bq-demos") || !!node.querySelector(".bq-dm-video");
+        necesidades = necesidades || node.classList.contains("bq-nc") || !!node.querySelector(".bq-nc-prueba");
       }
     }
+    if (necesidades) montarNecesidades();
     if (forms) scanForms();
     if (cards) scanDemos();
     if (demos) {
@@ -846,6 +861,7 @@
   scanDemos();
   montarDemos();
   montarGarantia();
+  montarNecesidades();
 
   setInterval(scanTickers, 1500);
   window.addEventListener("load", scanTickers);
@@ -1708,7 +1724,7 @@
   // de verdad a la misma página en ese idioma (build.py pone la tabla de direcciones en
   // RUTAS_IDIOMAS: [castellano, catalán, inglés] de cada página). Va fuera del árbol de React.
   // ---------------------------------------------------------------------------------------------
-  const RUTAS_IDIOMAS = [["/", "/ca", "/en"], ["/proyectos", "/ca/projectes", "/en/projects"], ["/aviso-legal", "/ca/avis-legal", "/en/legal-notice"], ["/privacidad", "/ca/privacitat", "/en/privacy"], ["/proyectos/margon", "/ca/projectes/margon", "/en/projects/margon"], ["/proyectos/rentup-capital", "/ca/projectes/rentup-capital", "/en/projects/rentup-capital"], ["/automatizacion-procesos", "/ca/automatitzacio-processos", "/en/process-automation"], ["/inteligencia-artificial", "/ca/intelligencia-artificial", "/en/artificial-intelligence"], ["/automatizacion-n8n", "/ca/automatitzacio-n8n", "/en/n8n-automation"], ["/desarrollo-web", "/ca/desenvolupament-web", "/en/web-development"], ["/mantenimiento-web", "/ca/manteniment-web", "/en/web-maintenance"], ["/automatizaciones/facturas", "/ca/automatitzacions/factures", "/en/automations/invoices"], ["/automatizaciones/asistente", "/ca/automatitzacions/assistent", "/en/automations/assistant"], ["/automatizaciones/crm", "/ca/automatitzacions/crm", "/en/automations/crm"], ["/automatizaciones/informes", "/ca/automatitzacions/informes", "/en/automations/reports"], ["/automatizaciones/reservas", "/ca/automatitzacions/reserves", "/en/automations/bookings"]];
+  const RUTAS_IDIOMAS = [["/", "/ca", "/en"], ["/proyectos", "/ca/projectes", "/en/projects"], ["/aviso-legal", "/ca/avis-legal", "/en/legal-notice"], ["/privacidad", "/ca/privacitat", "/en/privacy"], ["/proyectos/margon", "/ca/projectes/margon", "/en/projects/margon"], ["/proyectos/rentup-capital", "/ca/projectes/rentup-capital", "/en/projects/rentup-capital"], ["/automatizacion-procesos", "/ca/automatitzacio-processos", "/en/process-automation"], ["/software-a-medida", "/ca/programari-a-mida", "/en/custom-software"], ["/inteligencia-artificial", "/ca/intelligencia-artificial", "/en/artificial-intelligence"], ["/automatizacion-n8n", "/ca/automatitzacio-n8n", "/en/n8n-automation"], ["/desarrollo-web", "/ca/desenvolupament-web", "/en/web-development"], ["/mantenimiento-web", "/ca/manteniment-web", "/en/web-maintenance"], ["/automatizaciones/facturas", "/ca/automatitzacions/factures", "/en/automations/invoices"], ["/automatizaciones/asistente", "/ca/automatitzacions/assistent", "/en/automations/assistant"], ["/automatizaciones/crm", "/ca/automatitzacions/crm", "/en/automations/crm"], ["/automatizaciones/informes", "/ca/automatitzacions/informes", "/en/automations/reports"], ["/automatizaciones/reservas", "/ca/automatitzacions/reserves", "/en/automations/bookings"]];
   const IDIOMAS = [
     ["es", "ES", "Español"],
     ["ca", "CA", "Català"],

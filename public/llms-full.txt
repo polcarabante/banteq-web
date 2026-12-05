@@ -6,13 +6,15 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 ## Servicios
 
-### Automatización de procesos para pymes en Barcelona
+### Automatización de procesos para pymes: pedidos, citas y facturas
 
 URL: https://banteq.com/automatizacion-procesos
-Actualizado: 2026-11-26
+Actualizado: 2026-12-05
 Idioma: es
 
 Conectamos el correo, las hojas de cálculo y el CRM que ya utiliza tu equipo.
+
+En Banteq automatizamos los procesos repetitivos de las pymes, como registrar pedidos, gestionar citas o procesar facturas, conectando las herramientas que ya usas y con revisión humana donde importa. Trabajamos con pymes de Barcelona, el Vallès y toda España. Se empieza contándonos qué tarea repites: te proponemos un primer paso razonable.
 
 ¿Tu equipo vuelve a teclear en Excel los pedidos que llegan por correo? Desde Santa Perpètua de Mogoda ayudamos a pymes de Barcelona y del Vallès, como las de Sabadell, Terrassa, Granollers o Mollet, a automatizar tareas como esta. El equipo sigue revisando los datos que faltan o no cuadran.
 
@@ -39,6 +41,16 @@ Así queda una tarea cuando deja de hacerse a mano. Son ejemplos habituales; en 
 - **Presupuestos y consultas.** Los correos entrantes se clasifican por tipo, se crea la ficha con los datos y se prepara un borrador de respuesta para revisar y enviar.
 - **Informe semanal.** Los datos de ventas, pedidos o incidencias se recogen de cada herramienta y llegan resumidos al correo cada lunes.
 - **Reservas y citas.** La cita queda en el calendario, el cliente recibe la confirmación y un recordatorio, y los cambios se actualizan solos.
+
+#### Antes y después de automatizar
+
+Tres ejemplos ilustrativos de tareas habituales en una pyme. No son clientes concretos: en tu empresa se adaptan a tus programas y a tu forma de trabajar.
+
+- **Pedidos por correo.** Antes: el pedido llega por correo y alguien lo copia a mano al Excel o al ERP. Después: el pedido se registra y se confirma automáticamente al cliente, y una persona revisa los que tienen datos que faltan o no cuadran.
+- **Citas por teléfono o WhatsApp.** Antes: se apuntan en papel o en una libreta. Después: el cliente reserva en línea, recibe la confirmación y un recordatorio, y la cita queda en el calendario.
+- **Facturas de proveedores.** Antes: los PDF llegan al correo y se teclean uno a uno. Después: se leen y se registran, el PDF se archiva en su carpeta y una persona revisa solo las que no cuadran.
+
+Así se ve una reserva: [demostración de reservas](https://banteq.com/automatizaciones/reservas). También puedes ver cómo se ven las [facturas](https://banteq.com/automatizaciones/facturas) y el [CRM](https://banteq.com/automatizaciones/crm) automatizados. Son demostraciones interactivas.
 
 #### Cómo automatizar el seguimiento de pedidos a proveedores en Excel
 
@@ -80,6 +92,8 @@ No hace falta cambiar de programas. Trabajamos con Microsoft 365, Google Drive, 
 
 Cuando la tarea exige entender un texto, como leer un documento, clasificar un correo o redactar una respuesta, añadimos [inteligencia artificial](https://banteq.com/inteligencia-artificial) al proceso.
 
+Si tus datos viven en varios Excel y conectar herramientas ya no basta, también hacemos [software a medida de uso interno](https://banteq.com/software-a-medida).
+
 #### Con control y supervisión
 
 - Revisión humana en los pasos sensibles
@@ -101,9 +115,9 @@ Cubre la implementación de las automatizaciones incluidas en la garantía. No i
 
 Los que se repiten y siguen reglas claras: registrar documentos y facturas, responder y clasificar correos, pasar datos entre programas, hacer seguimiento de contactos o preparar informes. En el diagnóstico vemos cuáles compensan en tu caso.
 
-**¿Tenemos que cambiar de herramientas?**
+**¿Se integra con las herramientas que ya usamos?**
 
-No. Partimos de las que ya usa tu empresa y las conectamos entre sí. Solo proponemos una herramienta nueva cuando resuelve algo que las actuales no pueden.
+Sí. No hace falta cambiar de programas: partimos de las que ya usa tu empresa (correo, hojas de cálculo, CRM, ERP, WhatsApp…) y las conectamos entre sí. Solo proponemos una herramienta nueva cuando resuelve algo que las actuales no pueden.
 
 **¿Qué pasa si una automatización se equivoca?**
 
@@ -115,7 +129,15 @@ No. Nos encargamos del análisis, el desarrollo, las integraciones y las pruebas
 
 **¿Cuánto cuesta automatizar un proceso?**
 
-Para presupuestarlo revisamos cuántos programas intervienen, cómo se accede a los datos y qué excepciones hay que comprobar. Separamos la implantación de los gastos recurrentes de licencias y mantenimiento para que puedas compararlos con el tiempo que recupera tu equipo.
+Depende del alcance: cuántos programas intervienen, cómo se accede a los datos y qué excepciones hay que comprobar. Después de entender el proceso te damos un presupuesto por escrito, y separamos la implantación de los gastos recurrentes de licencias y mantenimiento para que puedas compararlos con el tiempo que recupera tu equipo. En las automatizaciones incluidas en la garantía, si en 60 días no ahorras tiempo, te devolvemos el coste de implementación según sus condiciones.
+
+**¿Qué incluye una primera fase?**
+
+Elegimos contigo un proceso concreto y lo llevamos de principio a fin: análisis, diseño del flujo, conexión con tus herramientas, pruebas y formación de tu equipo. Lo que queda dentro y fuera del alcance se detalla por escrito antes de empezar.
+
+**¿Cómo se tratan los datos de nuestra empresa?**
+
+Se tratan conforme al RGPD y solo para el alcance acordado. Dejamos revisión humana en los pasos donde importa, y quién accede a qué y a quién pertenece cada elemento del proyecto se acuerda por escrito en la propuesta.
 
 **¿Cuánto tiempo se ahorra?**
 
@@ -129,12 +151,108 @@ Sí. El análisis, el desarrollo y la formación pueden hacerse en remoto, así 
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Cuéntanos tu caso](https://banteq.com/#hablemos) y te proponemos un primer paso razonable.
 
-También te puede interesar: [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial), [automatización con n8n](https://banteq.com/automatizacion-n8n) y [desarrollo web a medida](https://banteq.com/desarrollo-web).
+¿Prefieres WhatsApp? [Escríbenos por WhatsApp](https://banteq.com/whatsapp/automatizar).
+
+También te puede interesar: [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial), [automatización con n8n](https://banteq.com/automatizacion-n8n), [software a medida](https://banteq.com/software-a-medida) y [diseño web para pymes](https://banteq.com/desarrollo-web).
+
+### Software a medida de uso interno para pymes
+
+URL: https://banteq.com/software-a-medida
+Actualizado: 2026-12-05
+Idioma: es
+
+Una herramienta privada, hecha para cómo trabaja tu equipo, que sustituye a los Excel dispersos y a los correos.
+
+El software a medida de uso interno es una aplicación privada que se construye para los procesos de tu empresa: pedidos, clientes, partes de trabajo, inventario o aprobaciones. No es pública: solo entra tu equipo, con usuario y con permisos según su función. Es para pymes que hoy llevan ese trabajo en varios Excel, hojas compartidas y correos, y quieren una sola herramienta con los datos en un único sitio.
+
+[Cuéntanos qué llevas hoy en Excel](https://banteq.com/#hablemos) y vemos si compensa una primera versión pequeña. Puedes ver ejemplos de lo que se construye en las demostraciones de [informes automáticos](https://banteq.com/automatizaciones/informes) y de [CRM](https://banteq.com/automatizaciones/crm).
+
+¿Prefieres ordenar el trabajo repetitivo sin crear una aplicación nueva? Mira la [automatización de procesos](https://banteq.com/automatizacion-procesos).
+
+#### Para quién es y para quién no
+
+- **Sí encaja si** la información está repartida en varios Excel que se envían por correo, hay versiones que no coinciden y alguien dedica horas a juntarlas.
+- **Sí encaja si** tu proceso es propio y ningún programa estándar lo cubre sin forzarlo.
+- **Quizá no hace falta si** un programa que ya existe hace lo que necesitas. En ese caso te lo decimos: es mejor no construir lo que ya está hecho.
+- **No es lo que buscas si** necesitas una web pública o una tienda. Para eso, mira el [desarrollo web a medida](https://banteq.com/desarrollo-web).
+
+#### Un ejemplo: de tres Excel a una sola herramienta
+
+Es un ejemplo ilustrativo, no un cliente concreto: una distribuidora pequeña que controla los pedidos, el stock y las entregas.
+
+|  | Antes | Después |
+| --- | --- | --- |
+| Dónde están los datos | Tres Excel (pedidos, stock y entregas) que se envían por correo y se copian a mano | Una aplicación interna con una sola base de datos |
+| Cómo se ve el día | Hay que abrir los tres archivos y cruzarlos | Un panel con los pedidos del día y su estado |
+| Qué pasa si algo se retrasa | Se detecta cuando el cliente llama | La herramienta avisa al responsable de que una entrega va con retraso |
+| Versiones | Cada persona trabaja con su copia | Todos ven y editan lo mismo, con registro de quién cambió qué |
+
+Cada empresa es distinta: este ejemplo solo muestra el tipo de cambio. El alcance real se define contigo antes de construir nada.
+
+#### Quién ve y edita qué
+
+El acceso es con usuario y se controla por roles. Estos son roles de ejemplo; los definimos con tu equipo y se pueden ajustar.
+
+| Rol | Qué ve | Qué puede editar |
+| --- | --- | --- |
+| Dirección | Paneles e informes de toda la actividad | Configuración, usuarios y permisos |
+| Oficina / administración | Pedidos, clientes, facturación y entregas | Fichas de clientes, pedidos y estados |
+| Comercial | Sus clientes y sus pedidos | Sus presupuestos y las notas de seguimiento |
+| Almacén o técnico de campo | Solo las tareas, entregas o partes que tiene asignados | El estado de sus tareas y el parte de trabajo |
+
+#### Qué se puede construir
+
+- **Paneles.** Lo que importa hoy, en una pantalla y siempre al día.
+- **Fichas de clientes y pedidos.** Con su historial, documentos y estado.
+- **Partes de trabajo.** Que el equipo de campo rellena desde el móvil y llegan a la oficina sin pasar por el correo.
+- **Inventario.** Entradas, salidas y avisos cuando algo se acaba.
+- **Aprobaciones.** Solicitudes que pasan por quien debe validarlas, con registro.
+- **Informes.** Los datos de la herramienta, listos para revisar o descargar.
+
+#### Conectado con lo que ya usas
+
+No empezamos de cero ni te obligamos a abandonar tus programas. La herramienta puede leer o importar tus hojas de Excel o Google Sheets, enviar y recibir correos, y conectarse por API con tu ERP o tu CRM cuando lo permiten. Para los avisos y las tareas entre programas usamos [n8n y otras integraciones](https://banteq.com/automatizacion-n8n) y, si lo que necesitas es quitar trabajo repetitivo sin una aplicación nueva, la [automatización de procesos](https://banteq.com/automatizacion-procesos) puede ser suficiente.
+
+#### No es un SaaS público
+
+Es una herramienta de uso interno para tu empresa: no es un producto que vendamos a terceros ni una plataforma abierta. Se diseña para tus procesos y la usa tu equipo. Si lo que necesitas es una web pública para que te encuentren clientes, consulta el [desarrollo web a medida](https://banteq.com/desarrollo-web).
+
+#### Preguntas frecuentes
+
+**¿Cuánto cuesta el software a medida?**
+
+Depende del alcance: cuántos procesos cubre, cuántos usuarios y con qué programas se conecta. Lo presupuestamos después de entender tu proceso, y recomendamos empezar por una primera versión pequeña que se pueda probar. Si quieres ordenar las ideas antes, empezamos por un diagnóstico de tus procesos.
+
+**¿Qué alcance tiene una primera versión?**
+
+Un proceso concreto y bien delimitado, por ejemplo los pedidos de un departamento, con sus usuarios, sus permisos y los datos que ya tienes. Tu equipo la usa, vemos qué falta y se amplía después con lo que haya demostrado ser útil.
+
+**¿Se integra con nuestro Excel, ERP o CRM?**
+
+En general sí: se pueden importar hojas de Excel o Google Sheets y conectar con el ERP o el CRM por API, siempre que el programa ofrezca esa conexión. Lo revisamos al principio, antes de comprometer el alcance.
+
+**¿Quién puede ver los datos?**
+
+Solo quien tenga usuario. El acceso se controla por roles y permisos, de modo que cada persona ve y edita lo que corresponde a su función. Dónde se alojan los datos, quién puede acceder a ellos y cómo se entrega el código se acuerdan por escrito en la propuesta.
+
+**¿En qué se diferencia de contratar un programa estándar?**
+
+Un programa estándar se adapta a muchas empresas, y la tuya se adapta a él. Una herramienta a medida se construye a partir de tu proceso, con los campos, los pasos y los avisos que necesitas. La contrapartida es que requiere definirla bien y mantenerla; por eso, si un programa estándar ya cubre tu caso, no te propondremos construir otro.
+
+**¿Cuánto tarda?**
+
+Depende del alcance. Una primera versión pequeña se planifica por fases, y el plazo se fija en la propuesta, una vez entendido el proceso. No damos plazos antes de conocerlo.
+
+#### ¿Ordenamos tus Excel?
+
+Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Cuéntanos tu caso](https://banteq.com/#hablemos) y te proponemos un primer paso razonable, o [escríbenos por WhatsApp](https://banteq.com/whatsapp/software).
+
+También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [automatización con n8n](https://banteq.com/automatizacion-n8n) y [desarrollo web a medida](https://banteq.com/desarrollo-web).
 
 ### Inteligencia artificial para empresas
 
 URL: https://banteq.com/inteligencia-artificial
-Actualizado: 2026-11-24
+Actualizado: 2026-12-05
 Idioma: es
 
 Asistentes que atienden, clasifican y redactan dentro de tus herramientas, con tu equipo al mando.
@@ -203,12 +321,12 @@ Por un diagnóstico de procesos: analizamos cómo trabaja tu empresa y elegimos 
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Cuéntanos tu caso](https://banteq.com/#hablemos) y te proponemos un primer paso razonable.
 
-También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos) y [automatización con n8n](https://banteq.com/automatizacion-n8n).
+También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [automatización con n8n](https://banteq.com/automatizacion-n8n) y [software a medida de uso interno](https://banteq.com/software-a-medida).
 
 ### Consultor n8n: automatización e integración de herramientas
 
 URL: https://banteq.com/automatizacion-n8n
-Actualizado: 2026-11-26
+Actualizado: 2026-12-05
 Idioma: es
 
 Tus programas, conectados entre sí: la información pasa de uno a otro sin copiar y pegar.
@@ -312,15 +430,17 @@ Solo pasan por las herramientas que acordemos y se usan para el alcance pactado.
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Cuéntanos tu caso](https://banteq.com/#hablemos) y te proponemos un primer paso razonable.
 
-También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos) e [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial).
+También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial) y [software a medida de uso interno](https://banteq.com/software-a-medida).
 
-### Desarrollo web a medida para empresas
+### Diseño web a medida para pymes y renovación de webs
 
 URL: https://banteq.com/desarrollo-web
-Actualizado: 2026-11-26
+Actualizado: 2026-12-05
 Idioma: es
 
 Webs corporativas, rediseños y formularios conectados con tu equipo.
+
+En Banteq diseñamos y renovamos webs para pymes: webs corporativas, rediseños de webs antiguas, webs en varios idiomas y formularios conectados con tu equipo. Trabajamos con empresas de Barcelona, Badalona, el Vallès y toda España. Se empieza contándonos qué vendes y qué debería poder hacer un cliente en tu web, o enviándonos la dirección de la actual.
 
 Si buscas desarrollo web en Badalona, Sabadell, Terrassa o cualquier punto del Vallès, podemos preparar tu proyecto desde Santa Perpètua de Mogoda. Dinos qué vendes, qué debería poder hacer un cliente en tu web y quién recibe hoy las consultas.
 
@@ -355,9 +475,20 @@ Los ejemplos de cuota y lo que incluye están en [mantenimiento web para empresa
 
 Es el mismo trabajo que hacemos en [automatización de procesos](https://banteq.com/automatizacion-procesos), aplicado a tu web. Si das entrenamiento online, consulta nuestra [guía de aplicaciones para entrenadores](https://banteq.com/guias/aplicaciones-para-entrenadores-online) para decidir qué puedes resolver con tu plataforma y cuándo conviene conectar tu web.
 
+Si tus datos viven en varios Excel y necesitas algo más que una web, hacemos [software a medida de uso interno](https://banteq.com/software-a-medida).
+
 #### Rápida y bien construida
 
 Diseño adaptado a móvil, tablet y escritorio, buen rendimiento y una base técnica preparada para crecer contigo. Cuidamos también la estructura y el SEO de cada página, para que tus clientes te encuentren.
+
+#### Antes y después de renovar una web
+
+Dos ejemplos ilustrativos de situaciones habituales. No son clientes concretos: en tu caso se adaptan a tu negocio.
+
+- **Web antigua.** Antes: una web que no se ve bien en el móvil y se ha quedado atrás. Después: una web renovada, con nueva imagen, mejor estructura y un diseño pensado primero para el móvil.
+- **Formulario de contacto.** Antes: el formulario envía un correo que nadie mira y las consultas se pierden. Después: el formulario registra cada solicitud, confirma a quien escribe y avisa al equipo al momento.
+
+Casos reales: en [RentUp Capital](https://banteq.com/proyectos/rentup-capital) los formularios registran cada contacto y avisan al equipo, y [Margon](https://banteq.com/proyectos/margon) es una web corporativa en cinco idiomas.
 
 #### Proyectos reales
 
@@ -371,17 +502,29 @@ Diseño adaptado a móvil, tablet y escritorio, buen rendimiento y una base téc
 
 Entregamos una web informativa en menos de una semana desde que acordamos el alcance y recibimos los materiales. Para una tienda online o una web con integraciones, concretamos el plazo en la propuesta.
 
+**¿Cuánto cuesta una web?**
+
+Depende del alcance: las páginas, los idiomas, las funciones y las integraciones. Después de entender qué necesitas te damos un presupuesto por escrito. Si ya pagas el mantenimiento de tu web, la Fórmula Banteq permite remodelarla sin coste de desarrollo básico al contratar nuestro mantenimiento; las condiciones están en el aviso legal.
+
+**¿Qué incluye una primera fase del proyecto?**
+
+Una primera fase habitual es una web informativa con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace si lo aceptas.
+
 **¿Trabajáis con plantillas?**
 
-No. Cada web se diseña y se desarrolla para la empresa que la encarga: su contenido, su imagen y las funciones que necesita.
+Puedes elegir una plantilla visual de Lovable como punto de partida. Adaptamos el diseño, el contenido y las funciones a tu negocio.
 
 **¿Podéis rediseñar la web que ya tenemos?**
 
 Sí. Renovamos webs que se han quedado atrás: nueva imagen, mejor estructura y una experiencia pensada primero para el móvil.
 
-**¿La web puede conectarse con nuestro CRM o nuestro correo?**
+**¿La web puede conectarse con las herramientas que ya usamos?**
 
-Sí. Los formularios pueden guardar cada solicitud en tu CRM, enviar la confirmación a quien escribe y avisar a tu equipo al momento, sin trabajo manual.
+Sí. Los formularios pueden guardar cada solicitud en tu CRM, enviar la confirmación a quien escribe, avisar a tu equipo al momento y conectarse con tu correo, sin trabajo manual.
+
+**¿Cómo se tratan los datos que llegan por los formularios?**
+
+Se tratan conforme al RGPD y solo para el fin acordado. Quién accede a qué y a quién pertenece cada elemento del proyecto se acuerda por escrito en la propuesta.
 
 **¿Hacéis webs en varios idiomas?**
 
@@ -391,12 +534,14 @@ Sí. La web que hemos desarrollado para Margon, por ejemplo, está disponible en
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Contacta con nuestro equipo de desarrollo web](https://banteq.com/#hablemos) para contarnos si necesitas una web nueva o un rediseño y cuándo te gustaría publicarla. Revisamos tu solicitud y hablamos contigo del alcance antes de preparar el presupuesto.
 
+¿Prefieres WhatsApp? [Escríbenos por WhatsApp](https://banteq.com/whatsapp/web).
+
 También te puede interesar: [mantenimiento web para empresas](https://banteq.com/mantenimiento-web) y [automatización de procesos](https://banteq.com/automatizacion-procesos).
 
 ### Mantenimiento web para empresas
 
 URL: https://banteq.com/mantenimiento-web
-Actualizado: 2026-11-14
+Actualizado: 2026-12-05
 Idioma: es
 
 Con la Fórmula Banteq, tu web se renueva al contratar el mantenimiento y la cuota baja respecto a la que pagas hoy.
@@ -447,7 +592,7 @@ Las condiciones completas están en el [aviso legal](https://banteq.com/aviso-le
 
 #### Webs que hemos hecho
 
-Si quieres ver cómo trabajamos, estos son dos proyectos reales: [la web de Margon](https://banteq.com/proyectos/margon), en cinco idiomas, y [la web de RentUp Capital](https://banteq.com/proyectos/rentup-capital), con formularios automatizados. Y si necesitas algo más que una web informativa, mira [desarrollo web a medida](https://banteq.com/desarrollo-web).
+Si quieres ver cómo trabajamos, estos son dos proyectos reales: [la web de Margon](https://banteq.com/proyectos/margon), en cinco idiomas, y [la web de RentUp Capital](https://banteq.com/proyectos/rentup-capital), con formularios automatizados. Y si necesitas algo más que una web informativa, mira [diseño web para pymes](https://banteq.com/desarrollo-web).
 
 #### Preguntas frecuentes
 
@@ -480,7 +625,7 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 ### Margon: web corporativa para una empresa industrial
 
 URL: https://banteq.com/proyectos/margon
-Actualizado: 2026-11-26
+Actualizado: 2026-12-05
 Idioma: es
 
 Cliente: Margon. Sector: Industria: ferroviario, defensa y obra pública. Año: 2026. Servicios: Diseño y desarrollo web, experiencia interactiva, multiidioma y newsletter.
@@ -521,7 +666,7 @@ Cliente: Margon. Sector: Industria: ferroviario, defensa y obra pública. Año: 
 ### RentUp Capital: web y formularios automatizados
 
 URL: https://banteq.com/proyectos/rentup-capital
-Actualizado: 2026-11-26
+Actualizado: 2026-12-05
 Idioma: es
 
 Cliente: RentUp Capital. Sector: Inversión inmobiliaria. Año: 2026. Servicios: Diseño y desarrollo web, automatización de formularios e integración con Brevo y Resend.
@@ -691,10 +836,10 @@ Si una respuesta sale sin revisión humana, sí: el Reglamento europeo de inteli
 ### Cómo automatizar las facturas de proveedores paso a paso
 
 URL: https://banteq.com/guias/automatizar-facturas-de-proveedores
-Actualizado: 2026-11-24
+Actualizado: 2026-11-28
 Idioma: es
 
-Pol Carabante · Banteq Digital · Publicado el 20 de noviembre de 2026 · Actualizado el 24 de noviembre de 2026
+Pol Carabante · Banteq Digital · Publicado el 20 de noviembre de 2026 · Actualizado el 28 de noviembre de 2026
 
 Automatizar las facturas de proveedores consiste en cinco pasos: recibirlas en un único buzón, leer sus datos, comprobar que cuadran, registrarlas donde las necesitas y dejar a una persona solo las que no cuadran. Se puede hacer con las herramientas que ya usa tu empresa.
 
@@ -728,6 +873,8 @@ Aquí está la diferencia entre una automatización útil y una peligrosa. Antes
 - El importe está dentro de lo habitual para ese proveedor, o coincide con el pedido o el albarán si los tienes.
 
 Las facturas que pasan todas las reglas siguen solas. Las que fallan una van a una lista de revisión con el motivo: así la persona de administración solo mira las excepciones.
+
+En la demo de lectura y validación de facturas , elige primero «Factura correcta» y después «Factura con un error». Compara los campos que se han leído y revisa qué comprobación falla antes de registrar la segunda factura en el ERP de ejemplo.
 
 ##### 4. Registrar y archivar
 
@@ -897,10 +1044,10 @@ Rellénalo desde el móvil como un cliente y mira si llega la confirmación, qui
 ### Com triar una empresa per automatitzar processos
 
 URL: https://banteq.com/guias/com-triar-empresa-automatitzacio-processos
-Actualizado: 2026-11-26
+Actualizado: 2026-11-28
 Idioma: ca
 
-Banteq Digital · 23 de novembre de 2026
+Banteq Digital · 23 de novembre de 2026 · Actualitzada el 28 de novembre de 2026
 
 Per triar una empresa que t’ajudi a automatitzar processos, demana a cada proveïdor una proposta per a la mateixa tasca. Compara què passarà quan faltin dades, qui resoldrà les incidències i quantes hores haureu de dedicar a revisar la feina un cop el sistema estigui en marxa.
 
@@ -915,6 +1062,8 @@ Imagina un distribuïdor del Vallès que rep comandes per correu i les passa a u
 | El client reenvia el mateix correu | El sistema identifica la possible còpia o la deixa pendent de revisió. El magatzem rep una sola ordre de preparació. |
 
 Aquest exemple és una prova que pots adaptar. Si vens serveis, substitueix la comanda per una petició de pressupost i comprova qui en rep l’avís.
+
+Si vols veure com es revisa una excepció, obre la demo de factures de proveïdors . Tria la factura correcta i després la que conté un error. Compara què detecta el sistema i què ha de corregir la persona que la revisa. Pots fer tota la prova amb els documents d’exemple.
 
 #### Quatre preguntes per comparar pressupostos
 

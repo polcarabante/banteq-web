@@ -1,15 +1,15 @@
 {
  "https://banteq.com/": {
-  "firma": "8c4c3a61539f",
+  "firma": "aec579750648",
   "fecha": "2026-12-05"
  },
  "https://banteq.com/automatizacion-n8n": {
-  "firma": "f960cd52686c",
-  "fecha": "2026-11-26"
+  "firma": "3e0e550ea12c",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/automatizacion-procesos": {
-  "firma": "cfc17714ed24",
-  "fecha": "2026-11-26"
+  "firma": "1bd12a2f06dc",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/automatizaciones/asistente": {
   "firma": "965ad3931449",
@@ -36,20 +36,20 @@
   "fecha": "2026-11-25"
  },
  "https://banteq.com/aviso-legal": {
-  "firma": "7af2c989dddf",
-  "fecha": "2026-11-24"
+  "firma": "9a61efe424a7",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca": {
-  "firma": "eb7049bab78d",
-  "fecha": "2026-12-02"
+  "firma": "0007192ff5b1",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/automatitzacio-n8n": {
-  "firma": "32f15e5980c7",
-  "fecha": "2026-11-26"
+  "firma": "acca59d97c6b",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/automatitzacio-processos": {
-  "firma": "4f77b37ead64",
-  "fecha": "2026-11-30"
+  "firma": "89e6c0c7c5d2",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/automatitzacions/assistent": {
   "firma": "b2cfb6627fcf",
@@ -72,48 +72,52 @@
   "fecha": "2026-11-26"
  },
  "https://banteq.com/ca/avis-legal": {
-  "firma": "bb94159c49dc",
-  "fecha": "2026-11-24"
+  "firma": "ebde5c6ad453",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/desenvolupament-web": {
-  "firma": "2246304bea0e",
-  "fecha": "2026-12-02"
+  "firma": "42dcfedd0e8e",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/intelligencia-artificial": {
-  "firma": "5efdb0a85705",
-  "fecha": "2026-11-24"
+  "firma": "17c8a5b21432",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/manteniment-web": {
-  "firma": "2b4483e137ee",
-  "fecha": "2026-11-14"
+  "firma": "166dc2aa2387",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/privacitat": {
-  "firma": "22bcf24cd3a9",
-  "fecha": "2026-11-14"
+  "firma": "4a00d5044b7e",
+  "fecha": "2026-12-05"
+ },
+ "https://banteq.com/ca/programari-a-mida": {
+  "firma": "68e6de1d5df0",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/projectes": {
-  "firma": "7cb19a74a559",
-  "fecha": "2026-11-24"
+  "firma": "f7c5e4c4b8df",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/projectes/margon": {
-  "firma": "c3f1904fe343",
-  "fecha": "2026-11-26"
+  "firma": "c4686a6f2cd5",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/ca/projectes/rentup-capital": {
-  "firma": "63e26c4789a6",
-  "fecha": "2026-11-26"
+  "firma": "941c445c27c0",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/desarrollo-web": {
-  "firma": "829cae85c8b9",
-  "fecha": "2026-12-02"
+  "firma": "7b84a8d8a9f7",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en": {
-  "firma": "3635e1832d28",
-  "fecha": "2026-12-02"
+  "firma": "ec3be4d4ae99",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/artificial-intelligence": {
-  "firma": "f571b5870adf",
-  "fecha": "2026-11-24"
+  "firma": "1c369c795cdb",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/automations/assistant": {
   "firma": "4767b794f036",
@@ -135,41 +139,45 @@
   "firma": "cbade659570c",
   "fecha": "2026-11-26"
  },
+ "https://banteq.com/en/custom-software": {
+  "firma": "f5a85c6e35e7",
+  "fecha": "2026-12-05"
+ },
  "https://banteq.com/en/legal-notice": {
-  "firma": "1b2a479b9258",
-  "fecha": "2026-11-24"
+  "firma": "089f96f7830c",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/n8n-automation": {
-  "firma": "3146aa72ed50",
-  "fecha": "2026-11-18"
+  "firma": "d1c722dbd0e2",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/privacy": {
-  "firma": "121191c688d9",
-  "fecha": "2026-11-14"
+  "firma": "2284f78c14df",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/process-automation": {
-  "firma": "4db5475f128f",
-  "fecha": "2026-11-19"
+  "firma": "3d3d92c1be36",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/projects": {
-  "firma": "58e5d4b8e78c",
-  "fecha": "2026-11-24"
+  "firma": "8811fee69bb3",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/projects/margon": {
-  "firma": "8f425deb6219",
-  "fecha": "2026-11-26"
+  "firma": "c33cf0952e01",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/projects/rentup-capital": {
-  "firma": "56736f057ca5",
-  "fecha": "2026-11-26"
+  "firma": "95846046bc9f",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/web-development": {
-  "firma": "a4c3780e5766",
-  "fecha": "2026-12-02"
+  "firma": "20402d470bf9",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/en/web-maintenance": {
-  "firma": "3226c4e6912c",
-  "fecha": "2026-11-14"
+  "firma": "050c34f4aef7",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/guias": {
   "firma": "0c68a4a8efd7",
@@ -220,27 +228,31 @@
   "fecha": "2026-11-24"
  },
  "https://banteq.com/inteligencia-artificial": {
-  "firma": "600675f9112d",
-  "fecha": "2026-11-24"
+  "firma": "dab5eee1de65",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/mantenimiento-web": {
-  "firma": "2821bf84be7f",
-  "fecha": "2026-11-14"
+  "firma": "e6050cec0e27",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/privacidad": {
-  "firma": "5552b43c1c60",
-  "fecha": "2026-11-22"
+  "firma": "53e63256c3ae",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/proyectos": {
-  "firma": "5e870c754e57",
-  "fecha": "2026-11-24"
+  "firma": "f596381f8640",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/proyectos/margon": {
-  "firma": "2213b15fd698",
-  "fecha": "2026-11-26"
+  "firma": "e636ba4f3428",
+  "fecha": "2026-12-05"
  },
  "https://banteq.com/proyectos/rentup-capital": {
-  "firma": "0ffa0cb172c4",
-  "fecha": "2026-11-26"
+  "firma": "9027dd3a2605",
+  "fecha": "2026-12-05"
+ },
+ "https://banteq.com/software-a-medida": {
+  "firma": "f2022b88cc50",
+  "fecha": "2026-12-05"
  }
 }

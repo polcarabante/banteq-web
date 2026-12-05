@@ -14,6 +14,7 @@ SOFTWARE_ES = {
     "slug": "software-a-medida",
     "id": "bqSvSoft1",
     "menu": "Software a medida",
+    "principal": True,
     "nombre": "Software a medida de uso interno",
     "title": "Software a medida para pymes: herramienta interna | Banteq",
     "descripcion": (
