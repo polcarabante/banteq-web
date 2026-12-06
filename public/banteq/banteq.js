@@ -1811,16 +1811,37 @@
   // «Servicios» en la home) pero el menú seguía abierto encima: el router de Framer mantiene la
   // cabecera montada entre páginas. Se cierra como al pulsar «×» (el botón responde a onTap de
   // Framer: pointerdown + pointerup).
+  const MENU_ABIERTO = '.framer-KFp9B[data-framer-name="Open"]';
+  const pulsarMenu = (toggle) => {
+    const opts = { bubbles: true, cancelable: true, composed: true, isPrimary: true, pointerId: 1, pointerType: "mouse", button: 0 };
+    toggle.dispatchEvent(new PointerEvent("pointerdown", { ...opts, buttons: 1 }));
+    toggle.dispatchEvent(new PointerEvent("pointerup", { ...opts, buttons: 0 }));
+  };
   const closeMenuAfter = (link) => {
-    const nav = link.closest('.framer-KFp9B[data-framer-name="Open"]');
+    const nav = link.closest(MENU_ABIERTO);
     const toggle = nav && nav.querySelector('[data-highlight][data-framer-name="Open"]');
     if (!toggle) return;
-    requestAnimationFrame(() => {
-      const opts = { bubbles: true, cancelable: true, composed: true, isPrimary: true, pointerId: 1, pointerType: "mouse", button: 0 };
-      toggle.dispatchEvent(new PointerEvent("pointerdown", { ...opts, buttons: 1 }));
-      toggle.dispatchEvent(new PointerEvent("pointerup", { ...opts, buttons: 0 }));
-    });
+    requestAnimationFrame(() => pulsarMenu(toggle));
   };
+
+  // Escape cierra el menú de la cabecera y devuelve el foco al botón «Menú». Si hay un diálogo
+  // abierto (Fórmula Banteq, «Quiero mejorar»…) o el selector de idioma, Escape es de ellos.
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || event.defaultPrevented || event.isComposing) return;
+    if (document.querySelector("dialog[open], [aria-modal='true']") || document.querySelector(".bq-idioma-abierto")) return;
+    const nav = document.querySelector(MENU_ABIERTO);
+    const toggle = nav && nav.querySelector('[data-highlight][data-framer-name="Open"]');
+    if (!toggle) return;
+    pulsarMenu(toggle);
+    let intentos = 0;
+    const devolverFoco = () => {
+      // Framer vuelve a pintar el botón al cambiar de variante: se busca el de ahora.
+      const boton = document.querySelector('.framer-KFp9B:not([data-framer-name="Open"]) [data-highlight][data-framer-name="Close"]');
+      if (boton) boton.focus({ preventScroll: true });
+      else if (++intentos < 30) requestAnimationFrame(devolverFoco);
+    };
+    requestAnimationFrame(devolverFoco);
+  });
 
   // Enlaces a otras webs en pestaña nueva; los propios, en la misma.
   document.addEventListener(
