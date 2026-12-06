@@ -38,6 +38,7 @@ bloquea desde `file://`, y la página se queda en blanco. Siempre a través del 
 | `public/` | La web final que se sirve. **Se regenera entera**: no editar a mano. |
 | `api/leads.js` | Endpoint del formulario para el despliegue (Brevo). Variables en `.env.example`. |
 | `tools/servidor-local.mjs` | Servidor para revisar la web en local (`npm run dev`). No se despliega. |
+| `tools/whatsapp_clics.py` | Clics en los enlaces de WhatsApp por día y ruta, desde los registros de Vercel (ver «Clics en WhatsApp»). No se despliega. |
 | `vercel.json`, `.vercelignore` | Despliegue en Vercel como sitio estático (ver abajo). |
 
 Framer pinta la página con React a partir de sus módulos `.mjs`; el HTML exportado es solo la
@@ -565,7 +566,54 @@ ejemplos por sector que solo enlazan a páginas que existen.
   (`montarNecesidades` en banteq.js); sin JavaScript o con «reducir movimiento», estado final quieto.
 - WhatsApp: `/whatsapp`, `/whatsapp/automatizar`, `/whatsapp/software` y `/whatsapp/web` son
   redirecciones 302 de `vercel.json` a wa.me con el mensaje ya escrito (el número no va en el HTML).
-  El servidor local las sirve igual.
+  El servidor local las sirve igual. Cuántas veces se usan: «Clics en WhatsApp», justo debajo.
+
+### Clics en WhatsApp (medición sin rastreo)
+
+Los 12 enlaces de WhatsApp (`tools/whatsapp.py`: general, automatizar, software y web en es/ca/en)
+se miden con lo que Vercel ya registra, sin tocar la web: siguen siendo redirecciones 302 de
+`vercel.json` (mismo destino y mensaje, el teléfono solo allí) y no hay script, cookie, píxel ni
+servicio nuevo. Cada clic es una petición a `/whatsapp/…` que queda en los registros de peticiones
+del CDN de Vercel (`vercel logs requests`, Logs del panel). `tools/whatsapp_clics.py` (privada: tools/
+no se publica) los lee y los reduce a **clics por día (hora de Madrid) y ruta**; la ruta ya dice la
+necesidad y el idioma. Solo cuenta respuestas 302 a peticiones GET de producción; quita la consulta
+(`?utm…`) de la ruta.
+
+```bash
+# Últimas 12 h, solo mirar (usa la CLI de Vercel con la sesión ya iniciada; no cambia nada en Vercel):
+python3 tools/whatsapp_clics.py --vercel
+# Ir sumando a un archivo privado, sin contar dos veces (cada vez lee desde donde lo dejó la anterior):
+python3 tools/whatsapp_clics.py --vercel --acumulado ~/Documents/BANTEQ/whatsapp-clics.json
+# Ver lo acumulado (o en CSV para una hoja de cálculo):
+python3 tools/whatsapp_clics.py --acumulado ~/Documents/BANTEQ/whatsapp-clics.json [--csv]
+# Desde un export guardado (JSON Lines de «vercel logs requests --json» o JSON):
+vercel logs requests --scope <equipo> --project banteq-web --environment production \
+  --since 12h --query 'requestPath:/whatsapp*' --limit 10000 --json > export.jsonl
+python3 tools/whatsapp_clics.py export.jsonl
+```
+
+- **Retención real** (comprobada el 2026-12-06 con la CLI, plan Hobby del equipo del proyecto): los
+  registros de peticiones del CDN se pueden consultar **12 horas** (más atrás Vercel pide
+  Observability Plus, que es de pago y no existe en Hobby); los registros de ejecución de funciones,
+  **1 hora**. Por eso no se mide con una función que escriba en los registros: duraría menos y
+  añadiría un paso a la redirección. Para no perder días hay que ejecutar la orden con
+  `--acumulado` **al menos cada 12 horas** (a mano o con una tarea programada del Mac). Si pasan más,
+  el archivo apunta el tramo perdido en `huecos` y la herramienta avisa.
+- **Sin datos personales**: los registros de Vercel traen país, user-agent, región e ids de petición;
+  la herramienta los lee en memoria y los descarta, y nunca escribe los registros a disco. El
+  user-agent solo se usa para separar robots conocidos (buscadores, vistas previas, `curl`…), que van
+  en la columna `bots` y no suman como clics. No hay procedencia (el registro del CDN no la trae).
+  Guarda el acumulado fuera de `public/` (mejor fuera del repositorio).
+- **Por qué no pide consentimiento**: no se guarda ni se lee nada en el dispositivo (sin cookies ni
+  almacenamiento local, así que no aplica el art. 22.2 LSSI) y el resultado son recuentos anónimos
+  por día y ruta, que no son datos personales. Los registros de acceso los guarda Vercel igual que
+  para cualquier otra página; la política de privacidad ya menciona «datos de uso» (IP, navegador,
+  páginas visitadas) para mejorar la web.
+- Limitaciones: es un recuento de clics en el enlace, no de conversaciones (no sabe si luego se
+  envió el mensaje); las pruebas propias con navegador cuentan como clics; un robot que no se
+  identifique cuenta como persona.
+- Ejemplo ficticio para probarla: `tools/ejemplos/whatsapp-clics-ejemplo-{1,2,3}.jsonl` (el 2 se
+  solapa con el 1 y el 3 deja un hueco).
 
 ### «¿Por qué Banteq?» (retirada)
 

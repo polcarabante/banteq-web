@@ -10,6 +10,7 @@ página (el teléfono solo está allí, nunca en el HTML ni en el JS público). 
 - La portada (selector de necesidades) se genera una vez en castellano: en /ca y /en,
   banteq-i18n.js reescribe cada href con pares_ruta() (build.py lo añade a «enlaces») y build.py
   hace el mismo cambio en las instantáneas prerenderizadas.
+- Cuántas veces se usa cada enlace: tools/whatsapp_clics.py (registros del CDN de Vercel, sin rastreo).
 """
 
 # clave → idioma → ruta. «general» es el WhatsApp sin necesidad concreta.
