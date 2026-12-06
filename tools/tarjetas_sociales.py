@@ -175,6 +175,8 @@ def aplicar(h, idioma=None):
     bloque = f'<meta property="og:image" content="{tarjeta}">' + metas(idioma)
     if not n:
         bloque += '\n    <meta name="twitter:card" content="summary_large_image">'
+    if 'name="twitter:image"' not in h:  # guías, demos, calculadora: X/Slack/Discord la leen igual
+        bloque += f'\n    <meta name="twitter:image" content="{tarjeta}">'
     h = re.sub(rf'<meta property="og:image" content="(?:{SUSTITUIBLES})">', lambda _: bloque, h)
     return re.sub(rf'<meta (property="og:image:secure_url"|name="twitter:image") content="(?:{SUSTITUIBLES})">',
                   lambda m: f'<meta {m.group(1)} content="{tarjeta}">', h)

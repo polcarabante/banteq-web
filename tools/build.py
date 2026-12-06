@@ -2799,7 +2799,14 @@ def apply_seo():
         extra = (f'<meta property="og:site_name" content="{C.NOMBRE_SITIO}">'
                  f'<meta property="og:locale" content="{ID.LOCALE[idioma]}">')
         if pr:
-            extra = f'<meta property="og:image:alt" content="{html.escape(imagen_alt)}">' + extra
+            # Tarjeta del proyecto: no es 1200×630; se declaran sus medidas reales para que las redes
+            # no tengan que descargarla antes de pintar la vista previa.
+            from PIL import Image
+            with Image.open(OUT / "framerusercontent.com" / "images" / pr["tarjeta"]) as im:
+                ancho, alto, formato = im.width, im.height, im.format
+            extra = (f'<meta property="og:image:type" content="image/{"jpeg" if formato == "JPEG" else formato.lower()}">'
+                     f'<meta property="og:image:width" content="{ancho}"><meta property="og:image:height" content="{alto}">'
+                     f'<meta property="og:image:alt" content="{html.escape(imagen_alt)}">' + extra)
         else:
             og_image_tag = f'<meta property="og:image" content="{imagen}">'
             assert head.count(og_image_tag) == 1 and "og:image:alt" not in head, rel
