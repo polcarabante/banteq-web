@@ -24,7 +24,7 @@ Uso:
     python3 tools/whatsapp_clics.py … --csv                        # tabla en CSV por la salida estándar
 
 --vercel usa la CLI de Vercel ya iniciada en este ordenador (VERCEL_BIN, «vercel» o «npx vercel»)
-y solo LEE registros del proyecto banteq-web del equipo kairvia (--proyecto/--equipo para otros). No
+y solo LEE registros del proyecto banteq-web de su equipo de Vercel (--proyecto/--equipo para otros). No
 cambia nada en Vercel ni necesita «vercel link».
 
 --acumulado suma al archivo sin contar dos veces: guarda hasta qué momento ya está contado y salta
@@ -49,7 +49,20 @@ from whatsapp import RUTAS  # noqa: E402
 ZONA = ZoneInfo("Europe/Madrid")
 RETENCION_HORAS = 12  # registros de peticiones del CDN consultables sin Observability Plus (comprobado 2026-12-06)
 PROYECTO = "banteq-web"
-EQUIPO = "kairvia"  # equipo de Vercel del proyecto (slug); así funciona también fuera de la copia enlazada
+
+
+def equipo_por_defecto():
+    """Equipo de Vercel del proyecto: BANTEQ_VERCEL_EQUIPO o el orgId de la copia enlazada
+    (.vercel/project.json, aquí o en ../banteq-web). Así no se escribe en el repo."""
+    if os.environ.get("BANTEQ_VERCEL_EQUIPO"):
+        return os.environ["BANTEQ_VERCEL_EQUIPO"]
+    raiz = Path(__file__).resolve().parent.parent
+    for f in (raiz / ".vercel" / "project.json", raiz.parent / "banteq-web" / ".vercel" / "project.json"):
+        try:
+            return json.loads(f.read_text(encoding="utf-8"))["orgId"]
+        except (OSError, ValueError, KeyError):
+            continue
+    return None
 
 # ruta → (clave, idioma)
 RUTA_A_CLAVE = {r: (clave, idioma) for clave, por_idioma in RUTAS.items() for idioma, r in por_idioma.items()}
@@ -300,7 +313,7 @@ def main():
     p.add_argument("archivos", nargs="*", help="exports de registros (JSON Lines o JSON); «-» = entrada estándar")
     p.add_argument("--vercel", action="store_true", help=f"leer las últimas {RETENCION_HORAS} h con la CLI de Vercel (solo lectura)")
     p.add_argument("--proyecto", default=PROYECTO, help=f"proyecto de Vercel (por defecto {PROYECTO})")
-    p.add_argument("--equipo", default=EQUIPO, help=f"equipo de Vercel (por defecto {EQUIPO})")
+    p.add_argument("--equipo", default=None, help="equipo de Vercel (por defecto BANTEQ_VERCEL_EQUIPO o el de .vercel/project.json)")
     p.add_argument("--acumulado", type=Path, help="archivo JSON privado donde se van sumando los recuentos")
     p.add_argument("--todos-entornos", action="store_true", help="contar también Preview (por defecto, solo producción)")
     p.add_argument("--csv", action="store_true", help="tabla en CSV por la salida estándar")
@@ -316,7 +329,7 @@ def main():
         desde = max(cubierto_hasta, limite) if cubierto_hasta else limite
         if cubierto_hasta and cubierto_hasta < limite:
             print(f"Aviso: entre {iso(cubierto_hasta)} y {iso(limite)} Vercel ya no guarda registros; ese tramo queda sin contar.", file=sys.stderr)
-        lotes.append((f"Vercel ({iso(desde)} → {iso(ahora)})", desde_vercel(a.equipo, a.proyecto, desde, ahora)))
+        lotes.append((f"Vercel ({iso(desde)} → {iso(ahora)})", desde_vercel(a.equipo or equipo_por_defecto() or sys.exit("No sé el equipo de Vercel: usa --equipo o BANTEQ_VERCEL_EQUIPO."), a.proyecto, desde, ahora)))
     for archivo in a.archivos:
         lotes.append((archivo, leer_archivo(archivo)))
 

@@ -587,12 +587,12 @@ python3 tools/whatsapp_clics.py --vercel --acumulado ~/Documents/BANTEQ/whatsapp
 # Ver lo acumulado (o en CSV para una hoja de cálculo):
 python3 tools/whatsapp_clics.py --acumulado ~/Documents/BANTEQ/whatsapp-clics.json [--csv]
 # Desde un export guardado (JSON Lines de «vercel logs requests --json» o JSON):
-vercel logs requests --scope kairvia --project banteq-web --environment production \
+vercel logs requests --scope <equipo> --project banteq-web --environment production \
   --since 12h --query 'requestPath:/whatsapp*' --limit 10000 --json > export.jsonl
 python3 tools/whatsapp_clics.py export.jsonl
 ```
 
-- **Retención real** (comprobada el 2026-12-06 con la CLI, plan Hobby del equipo kairvia): los
+- **Retención real** (comprobada el 2026-12-06 con la CLI, plan Hobby del equipo del proyecto): los
   registros de peticiones del CDN se pueden consultar **12 horas** (más atrás Vercel pide
   Observability Plus, que es de pago y no existe en Hobby); los registros de ejecución de funciones,
   **1 hora**. Por eso no se mide con una función que escriba en los registros: duraría menos y
