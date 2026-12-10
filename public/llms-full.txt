@@ -435,7 +435,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Diseño web a medida para pymes y renovación de webs
 
 URL: https://banteq.com/desarrollo-web
-Actualizado: 2026-12-05
+Actualizado: 2026-12-10
 Idioma: es
 
 Webs corporativas, rediseños y formularios conectados con tu equipo.
@@ -444,9 +444,11 @@ En Banteq diseñamos y renovamos webs para pymes: webs corporativas, rediseños 
 
 Si buscas desarrollo web en Badalona, Sabadell, Terrassa o cualquier punto del Vallès, podemos preparar tu proyecto desde Santa Perpètua de Mogoda. Dinos qué vendes, qué debería poder hacer un cliente en tu web y quién recibe hoy las consultas.
 
-[Pedir presupuesto para mi web](https://banteq.com/#hablemos). Si ya tienes una, incluye la dirección y qué te gustaría mejorar. Para ver cómo resolvimos dos encargos distintos, visita [la web industrial de Margon](https://banteq.com/proyectos/margon) o [los formularios de captación de RentUp Capital](https://banteq.com/proyectos/rentup-capital).
+¿Ya tienes web? Te la rediseñamos gratis al contratar el mantenimiento, desde 35 €/mes + IVA: [ver mantenimiento web y Fórmula Banteq](https://banteq.com/mantenimiento-web). ¿Aún no tienes? Tu primera web informativa sencilla también es gratis con el mantenimiento: [rellena el cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestionario). ¿Necesitas una web a medida, con tienda, reservas o integraciones? [Pide presupuesto](https://banteq.com/#hablemos).
 
-Si vas a crear tu primera web, [rellena el cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestionario). Elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto.
+Para ver cómo resolvimos dos encargos distintos, visita [la web industrial de Margon](https://banteq.com/proyectos/margon) o [los formularios de captación de RentUp Capital](https://banteq.com/proyectos/rentup-capital).
+
+En el [cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestionario), elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto.
 
 #### Qué tipo de webs hacemos
 
@@ -458,9 +460,11 @@ Si vas a crear tu primera web, [rellena el cuestionario de desarrollo web](https
 
 Antes de pedir presupuesto, puedes usar nuestra [guía para pedir presupuesto de una web a medida](https://banteq.com/guias/como-pedir-presupuesto-web-a-medida): incluye una plantilla para explicar qué necesitas y las preguntas que conviene hacer para comparar dos ofertas.
 
-#### Fórmula Banteq: tu web, renovada al contratar el mantenimiento
+#### Fórmula Banteq: rediseño o primera web gratis con el mantenimiento
 
 Remodelamos tu web sin coste de desarrollo básico al contratar nuestro mantenimiento. Ahorra un 25 % de tu cuota actual, hasta 50 €/mes, con una cuota mínima de 35 €/mes.
+
+Si aún no tienes web, tu primera web informativa sencilla también es gratis al contratar el mantenimiento, desde 35 €/mes + IVA, sin factura previa ni proveedor anterior. El descuento comparativo solo se aplica si cambias de proveedor.
 
 La remodelación gratuita incluye una web informativa básica con formulario de contacto; las funcionalidades adicionales se presupuestan aparte. Importes sin IVA. [Condiciones completas](https://banteq.com/aviso-legal).
 
@@ -504,7 +508,7 @@ Entregamos una web informativa en menos de una semana desde que acordamos el alc
 
 **¿Cuánto cuesta una web?**
 
-Depende del alcance: las páginas, los idiomas, las funciones y las integraciones. Después de entender qué necesitas te damos un presupuesto por escrito. Si ya pagas el mantenimiento de tu web, la Fórmula Banteq permite remodelarla sin coste de desarrollo básico al contratar nuestro mantenimiento; las condiciones están en el aviso legal.
+Una web informativa sencilla es gratis al contratar nuestro mantenimiento, desde 35 €/mes + IVA, tanto si rediseñamos la que tienes como si es tu primera web; lo que vaya más allá se presupuesta aparte. Una web a medida, con tienda online, reservas, integraciones o funciones propias, depende de las páginas, los idiomas, las funciones y las integraciones, y te damos un presupuesto por escrito. Los detalles de la web gratuita están en nuestra página de mantenimiento web.
 
 **¿Qué incluye una primera fase del proyecto?**
 
@@ -538,30 +542,30 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 También te puede interesar: [mantenimiento web para empresas](https://banteq.com/mantenimiento-web) y [automatización de procesos](https://banteq.com/automatizacion-procesos).
 
-### Mantenimiento web para empresas
+### Mantenimiento web para pymes con primera web o rediseño gratis
 
 URL: https://banteq.com/mantenimiento-web
-Actualizado: 2026-12-05
+Actualizado: 2026-12-10
 Idioma: es
 
-Con la Fórmula Banteq, tu web se renueva al contratar el mantenimiento y la cuota baja respecto a la que pagas hoy.
+Si ya tienes web, la rediseñamos gratis; si aún no tienes, te hacemos la primera gratis. En los dos casos, una web informativa sencilla al contratar el mantenimiento, desde 35 €/mes + IVA.
+
+Con la Fórmula Banteq, al contratar el mantenimiento de tu web desde 35 €/mes + IVA, te hacemos gratis una web informativa sencilla, adaptada a móviles y con formulario de contacto: rediseñamos la que tienes o creamos tu primera web. Si vienes de otro proveedor, la cuota se calcula a partir de la que pagas hoy, con un 25 % menos (hasta 50 €/mes de descuento) y un mínimo de 35 €/mes + IVA. Las tiendas online, las reservas, las integraciones complejas y otros desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas.
 
 Muchas empresas pagan cada mes el mantenimiento de una web que lleva años sin cambiar. La cuota sigue; la web se queda atrás.
-
-La Fórmula Banteq junta las dos cosas: al contratar con nosotros el mantenimiento, rediseñamos tu web sin coste de desarrollo básico y la cuota se calcula a partir de la que pagas actualmente, con descuento.
 
 #### Cómo funciona la Fórmula Banteq
 
 Remodelamos tu web sin coste de desarrollo básico al contratar nuestro mantenimiento. Ahorra un 25 % de tu cuota actual, hasta 50 €/mes, con una cuota mínima de 35 €/mes.
 
-- Nos indicas cuánto pagas hoy por el mantenimiento de tu web
-- Revisamos tu web actual y sus necesidades técnicas
-- Recibes una propuesta con la cuota y, por escrito, lo que incluye la remodelación
-- Si la aceptas, remodelamos la web y pasamos a encargarnos del mantenimiento
+- Si ya tienes web y pagas mantenimiento, nos indicas cuánto; si no tienes web, rellenas el cuestionario de desarrollo web
+- Revisamos tu web actual, si la tienes, y sus necesidades técnicas
+- Recibes una propuesta con la cuota y, por escrito, lo que incluye la web
+- Si la aceptas, rediseñamos o creamos la web y pasamos a encargarnos del mantenimiento
 
 #### Cuánto pagarías
 
-El descuento es el menor de estos tres importes: el 25 % de tu cuota actual, 50 € al mes o la diferencia entre tu cuota y 35 €. La cuota con Banteq nunca baja de 35 € al mes. Algunos ejemplos, sin IVA:
+Si cambias de proveedor, el descuento es el menor de estos tres importes: el 25 % de tu cuota actual, 50 € al mes o la diferencia entre tu cuota y 35 €. La cuota con Banteq nunca baja de 35 € al mes. Algunos ejemplos, sin IVA:
 
 - Si pagas 40 €/mes, pasarías a pagar 35 €/mes: 5 € menos cada mes.
 - Si pagas 60 €/mes, pasarías a pagar 45 €/mes: 15 € menos cada mes.
@@ -570,7 +574,7 @@ El descuento es el menor de estos tres importes: el 25 % de tu cuota actual, 50 
 - Si pagas 200 €/mes, pasarías a pagar 150 €/mes: 50 € menos cada mes.
 - Si pagas 300 €/mes, pasarías a pagar 250 €/mes: 50 € menos cada mes.
 
-#### Qué incluye la remodelación gratuita
+#### Qué incluye la web gratuita
 
 Una web sencilla, de carácter informativo, con:
 
@@ -579,42 +583,43 @@ Una web sencilla, de carácter informativo, con:
 - Un formulario de contacto funcional
 - Estructura y navegación básicas
 
-Las tiendas online, los sistemas de reservas, las integraciones complejas, las animaciones personalizadas y otros desarrollos avanzados no forman parte de la remodelación gratuita: se presupuestan aparte y solo se hacen si los aceptas.
+Las tiendas online, los sistemas de reservas, las integraciones complejas, las animaciones personalizadas y otros desarrollos avanzados no forman parte de la web gratuita: se presupuestan aparte y solo se hacen si los aceptas.
 
 #### Condiciones claras
 
-- La cuota actual debe poder acreditarse con una factura o un documento equivalente
-- La remodelación gratuita está condicionada a contratar el mantenimiento con Banteq
+- Si cambias de proveedor, la cuota actual debe poder acreditarse con una factura o un documento equivalente
+- Para tu primera web no hace falta factura ni proveedor anterior
+- El rediseño o la primera web gratis están condicionados a contratar el mantenimiento con Banteq
 - Antes de empezar se especifica por escrito qué está incluido y qué tendría un coste adicional
 - No se realizan cargos adicionales sin tu autorización previa
 
 Las condiciones completas están en el [aviso legal](https://banteq.com/aviso-legal).
 
-#### Webs que hemos hecho
+#### ¿Primera web o algo más?
 
-Si quieres ver cómo trabajamos, estos son dos proyectos reales: [la web de Margon](https://banteq.com/proyectos/margon), en cinco idiomas, y [la web de RentUp Capital](https://banteq.com/proyectos/rentup-capital), con formularios automatizados. Y si necesitas algo más que una web informativa, mira [diseño web para pymes](https://banteq.com/desarrollo-web).
+Para pedir tu primera web, [rellena el cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestionario). Si necesitas más que una web informativa (una tienda online, reservas o integraciones con tus herramientas), lo presupuestamos aparte en [diseño web para pymes](https://banteq.com/desarrollo-web). Para ver cómo trabajamos, dos proyectos reales de diseño web: [la web de Margon](https://banteq.com/proyectos/margon), en cinco idiomas, y [la web de RentUp Capital](https://banteq.com/proyectos/rentup-capital), con formularios que registran cada contacto.
 
 #### Preguntas frecuentes
 
-**¿Cuánto cuesta el mantenimiento web con Banteq?**
+**¿Cuánto pago al mes por el mantenimiento web?**
 
-Se calcula a partir de lo que pagas hoy: un 25 % menos, con un ahorro máximo de 50 € al mes y una cuota mínima de 35 € al mes. Los importes son sin IVA.
+Desde 35 €/mes + IVA. Si cambias de proveedor, se calcula a partir de lo que pagas hoy: un 25 % menos, con un descuento máximo de 50 €/mes y una cuota mínima de 35 €/mes; por ejemplo, de 100 €/mes pasas a 75 €/mes, y de 300 €/mes a 250 €/mes. Si hoy pagas 35 € o menos, o si es tu primera web, no hay descuento. Los importes son sin IVA.
 
-**¿Y si ya pago 35 € al mes o menos?**
+**¿Qué incluye?**
 
-En ese caso no hay descuento: la cuota mínima con Banteq es de 35 € al mes.
+La web gratuita, sea un rediseño o tu primera web, es una web sencilla e informativa con diseño moderno adaptable a móviles, el contenido básico de tu empresa, tus servicios y tus datos de contacto, un formulario de contacto que funciona y una estructura y navegación básicas. Lo que incluye el mantenimiento se concreta por escrito en la propuesta. Las tiendas online, las reservas, las integraciones complejas, las animaciones personalizadas y los desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas.
 
-**¿El rediseño de la web es gratis de verdad?**
+**Ya tengo web: ¿cómo funciona?**
 
-Sí, para una web informativa sencilla con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace con tu aceptación.
+Si pagas el mantenimiento a otro proveedor, nos dices cuánto y lo acreditas con una factura o un documento equivalente. Revisamos tu web actual y te enviamos una propuesta con la cuota y, por escrito, lo que incluye el rediseño y lo que costaría aparte. Si la aceptas, rediseñamos la web y pasamos a encargarnos del mantenimiento; no hacemos cargos sin tu autorización.
 
-**¿Qué necesito para pedir la propuesta?**
+**No tengo web: ¿también es gratis?**
 
-Saber cuánto pagas ahora por el mantenimiento y poder acreditarlo con una factura. Con eso y una revisión de tu web actual preparamos la propuesta.
+Sí. Al contratar el mantenimiento, desde 35 €/mes + IVA, te hacemos gratis tu primera web, con el mismo alcance que el rediseño: una web informativa sencilla. No necesitas factura ni proveedor anterior, y el descuento no se aplica, porque es solo para quien cambia de proveedor. Se pide con el cuestionario de desarrollo web; si necesitas una web a medida que vaya más allá de lo informativo, te damos presupuesto.
 
-**¿Qué incluye el mantenimiento?**
+**¿Necesito una factura de mi proveedor actual?**
 
-El alcance se concreta en la propuesta, después de revisar tu web actual y sus necesidades técnicas, y queda por escrito antes de empezar.
+Solo si cambias de proveedor: la cuota que pagas hoy, que sirve para calcular el descuento, se acredita con una factura o un documento equivalente. Para tu primera web no hace falta factura ni proveedor anterior.
 
 #### ¿Hablamos de tu web?
 

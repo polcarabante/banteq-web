@@ -100,6 +100,12 @@ NECESIDADES = [
      "/whatsapp/web"),
 ]
 
+# Franja de la Fórmula Banteq bajo las tres tarjetas (2026-12-10, pedida por Pol): quien ya tiene web
+# ve la oferta vigente y llega a /mantenimiento-web (banteq-i18n la lleva a /ca/manteniment-web y
+# /en/web-maintenance). Condiciones en el aviso legal, apartado 5: no ampliarlas aquí.
+# (sello, texto, texto del enlace, destino)
+OFERTA = ("Fórmula Banteq", "Tengas web o no, te hacemos gratis una web informativa sencilla al contratar el mantenimiento, desde 35 €/mes + IVA: rediseñamos la tuya o creamos la primera.", "Ver precios del mantenimiento web", "/mantenimiento-web")
+
 # Ejemplos por sector: solo casos y páginas que ya existen (sin páginas nuevas ni clientes inventados).
 SECTORES = ("Ejemplos por sector:", [
     ("industria: web en cinco idiomas (Margon)", "/proyectos/margon"),
@@ -124,6 +130,17 @@ def tarjeta(clave, necesidad, solucion, maqueta, ejemplo, principal, secundario,
     )
 
 
+def oferta_html():
+    sello, texto, enlace, destino = OFERTA
+    return (
+        '<div class="bq-nc-oferta">'
+        f'<span class="bq-nc-oferta-sello">{esc(sello)}</span>'
+        f'<p class="bq-nc-oferta-texto">{esc(texto)}</p>'
+        f'<a class="bq-nc-oferta-enlace" href="{destino}">{esc(enlace)}{icono("flecha")}</a>'
+        '</div>'
+    )
+
+
 def seccion_html():
     """Contenido de la sección (va dentro de <section class="bq-nc">)."""
     rotulo, titulo, sub = TITULO
@@ -135,6 +152,7 @@ def seccion_html():
         f'<div class="bq-nc-cab"><p class="bq-nc-rotulo">{esc(rotulo)}</p>'
         f'<h2 id="bq-nc-titulo">{esc(titulo)}</h2><p class="bq-nc-sub">{esc(sub)}</p></div>'
         f'<ul class="bq-nc-rejilla">{tarjetas}</ul>'
+        f'{oferta_html()}'
         f'<p class="bq-nc-sectores">{esc(texto)} {sectores}</p>'
         '</div>'
     )

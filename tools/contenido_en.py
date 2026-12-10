@@ -74,7 +74,9 @@ INTERFAZ_EN = {
     "No hemos podido enviar tu solicitud. Inténtalo de nuevo en unos minutos.": "We couldn't send your request. Please try again in a few minutes.",
     "No hemos podido enviar tu solicitud. Revisa tu conexión e inténtalo de nuevo.": "We couldn't send your request. Check your connection and try again.",
     "Envío no confirmado": "Sending not confirmed",
-    "Tu web, renovada.": "Your website, renewed.",
+    "Tu web, nueva o renovada.": "Your website, new or renewed.",
+    "Si aún no tienes web, tu primera web informativa sencilla también es gratis al contratar el mantenimiento, desde 35 €/mes + IVA, sin factura previa. Una web a medida, con tienda, reservas o integraciones, tiene presupuesto propio.": "If you don't have a website yet, your first simple informational website is also free when you hire us for maintenance, from €35/month + VAT, with no previous invoice. A custom website, with a shop, bookings or integrations, has its own quote.",
+    "¿No tienes web? Pide tu primera web": "Don't have a website? Request your first one (in Spanish)",
     "Tú solo contratas su mantenimiento.": "You just hire its maintenance.",
     C.FORMULA_FRASE: FORMULA_FRASE,
     "de desarrollo en tu web informativa": "of development on your informational website",
@@ -385,7 +387,8 @@ SERVICIOS_EN = [
             "At Banteq we design and renew websites for SMEs: corporate websites, redesigns of outdated sites, multilingual websites and forms connected to your team. We work with businesses in Barcelona, Badalona, the Vallès and across Spain. You start by telling us what you sell and what a customer should be able to do on your website, or by sending us the address of your current one.",
             "Your website is often the first meeting with a customer. It has to explain clearly what you do, build trust and turn visits into enquiries.",
             "We design each website around your services and connect it to the tools your team uses to handle enquiries, such as email or a CRM.",
-            ["For a new website, ", ("a", "fill in the website questionnaire", "/desarrollo-web/cuestionario"), " (in Spanish). Choose a design reference, describe your services and tell us what visitors need to do, such as book an appointment or request a quote."],
+            ["Already have a website? We redesign it free of charge when you hire us for maintenance, from €35/month + VAT: ", ("a", "see web maintenance and the Banteq Formula", "/en/web-maintenance"), ". Don't have one yet? Your first simple informational website is also free with maintenance: ", ("a", "fill in the website questionnaire", "/desarrollo-web/cuestionario"), " (in Spanish). Need a custom website, with a shop, bookings or integrations? ", ("a", "Request a quote", "#hablemos"), "."],
+            ["In the questionnaire, choose a design reference, describe your services and tell us what visitors need to do, such as book an appointment or request a quote."],
         ],
         "secciones": [
             ("What kinds of websites we build", [
@@ -397,8 +400,9 @@ SERVICIOS_EN = [
                     [("b", "Custom features. "), "Newsletters, dedicated areas or whatever your business needs."],
                 ]),
             ]),
-            ("Banteq Formula: your website, renewed when you hire maintenance", [
+            ("Banteq Formula: a free redesign or first website with maintenance", [
                 ("p", FORMULA_FRASE),
+                ("p", "If you don't have a website yet, your first simple informational website is also free when you hire us for maintenance, from €35/month + VAT, with no previous invoice or provider. The comparative discount only applies if you are switching provider."),
                 ("p", [FORMULA_NOTA + " ", ("a", "Full terms", "/aviso-legal"), "."]),
                 ("p", ["Fee examples and what is included are in ", ("a", "web maintenance for businesses", "/en/web-maintenance"), "."]),
                 ("formula", "Find out how it works"),
@@ -431,7 +435,7 @@ SERVICIOS_EN = [
             ("Frequently asked questions", [
                 ("faq", [
                     ("How long does Banteq take to deliver an informational website?", "We deliver an informational website in under a week once we agree on the scope and receive the materials. For an online store or a website with integrations, we confirm the delivery date in the proposal."),
-                    ("How much does a website cost?", "It depends on the scope: the pages, languages, features and integrations. Once we understand what you need, we give you a written quote. If you already pay for your website's maintenance, the Banteq Formula lets us remodel it at no basic development cost when you hire our maintenance; the terms are in the legal notice."),
+                    ("How much does a website cost?", "A simple informational website is free when you hire us for maintenance, from €35/month + VAT, whether we redesign the one you have or it is your first website; anything beyond that is quoted separately. A custom website, with an online shop, bookings, integrations or custom features, depends on the pages, languages, features and integrations, and we give you a written quote. Details of the free website are on our web maintenance page."),
                     ("What does a first phase of the project include?", "A typical first phase is an informational website with a mobile-friendly design, the company's basic content and a contact form. Anything beyond that is quoted separately and only done if you accept it."),
                     ("Do you work with templates?", "You can choose a Lovable template as a visual starting point. We adapt the design, content and features to your business."),
                     ("Can you redesign the website we already have?", "Yes. We renew websites that have fallen behind: a new look, better structure and an experience designed mobile-first."),
@@ -452,33 +456,33 @@ SERVICIOS_EN = [
         "es": "mantenimiento-web",
         "id": "bqEnMant1",
         "nombre": "Web maintenance for businesses",
-        "title": "Web maintenance for businesses, 25% less | Banteq",
+        "title": "Web maintenance from €35/month with a free website | Banteq",
         "descripcion": (
-            "Already paying for web maintenance? With Banteq you pay 25% less (up to €50/month) and we remodel "
-            "your site at no basic development cost. Min. €35/month."
+            "Web maintenance for SMEs in Barcelona from €35/month + VAT, with a free website: we redesign yours or build your "
+            "first one, simple and informational."
         ),
-        "h1": "Web maintenance for businesses",
-        "subtitulo": "With the Banteq Formula, your website is renewed when you hire maintenance and the fee drops compared with what you pay today.",
+        "h1": "Web maintenance for SMEs with a free first website or redesign",
+        "subtitulo": "If you already have a website, we redesign it for free; if you don't, we build your first one for free. Either way, a simple informational website when you hire us for maintenance, from €35/month + VAT.",
         "intro": [
+            "With the Banteq Formula, when you hire us to maintain your website from €35/month + VAT, we build you a simple informational website free of charge, mobile-friendly and with a contact form: we redesign the one you have or create your first. If you are switching from another provider, the fee is based on what you pay today, 25% less (a discount of up to €50/month), with a minimum of €35/month + VAT. Online shops, booking systems, complex integrations and other advanced developments are quoted separately and only carried out if you accept them.",
             "Many businesses pay every month for the maintenance of a website that hasn't changed in years. The fee carries on; the website falls behind.",
-            "The Banteq Formula puts the two together: when you hire us for maintenance, we redesign your website at no basic development cost and the fee is calculated from the one you currently pay, with a discount.",
         ],
         "secciones": [
             ("How the Banteq Formula works", [
                 ("p", FORMULA_FRASE),
                 ("ul", [
-                    "You tell us how much you pay today to maintain your website",
-                    "We review your current website and its technical needs",
-                    "You receive a proposal with the fee and, in writing, what the remodel includes",
-                    "If you accept, we remodel the website and take over its maintenance",
+                    "If you already have a website and pay for maintenance, you tell us how much; if you don't have one, you fill in the website questionnaire",
+                    "We review your current website, if you have one, and its technical needs",
+                    "You receive a proposal with the fee and, in writing, what the website includes",
+                    "If you accept, we redesign or build the website and take over its maintenance",
                 ]),
                 ("formula", "Calculate my fee"),
             ]),
             ("What you would pay", [
-                ("p", "The discount is the lowest of these three amounts: 25% of your current fee, €50 per month, or the difference between your fee and €35. The fee with Banteq never falls below €35 per month. Some examples, excluding VAT:"),
+                ("p", "If you are switching provider, the discount is the lowest of these three amounts: 25% of your current fee, €50 per month, or the difference between your fee and €35. The fee with Banteq never falls below €35 per month. Some examples, excluding VAT:"),
                 ("ul", [f"If you pay €{a:g}/month, you would pay €{n:g}/month: €{h:g} less every month." for a, n, h in C.FORMULA_EJEMPLOS]),
             ]),
-            ("What the free remodel includes", [
+            ("What the free website includes", [
                 ("p", "A simple informational website with:"),
                 ("ul", [
                     "A modern, professional design that adapts to mobile devices",
@@ -486,27 +490,28 @@ SERVICIOS_EN = [
                     "A working contact form",
                     "Basic structure and navigation",
                 ]),
-                ("p", "Online shops, booking systems, complex integrations, custom animations and other advanced developments are not part of the free remodel: they are quoted separately and only carried out if you accept them."),
+                ("p", "Online shops, booking systems, complex integrations, custom animations and other advanced developments are not part of the free website: they are quoted separately and only carried out if you accept them."),
             ]),
             ("Clear terms", [
                 ("ul", [
-                    "Your current fee must be verifiable with an invoice or an equivalent document",
-                    "The free remodel is conditional on hiring maintenance with Banteq",
+                    "If you are switching provider, your current fee must be verifiable with an invoice or an equivalent document",
+                    "For your first website, no invoice or previous provider is needed",
+                    "The free redesign or first website is conditional on hiring maintenance with Banteq",
                     "Before starting, what is included and what would carry an extra cost is specified in writing",
                     "No additional charges are made without your prior authorisation",
                 ]),
                 ("p", ["The full terms are in the ", ("a", "legal notice", "/aviso-legal"), "."]),
             ]),
-            ("Websites we have built", [
-                ("p", ["If you want to see how we work, here are two real projects: ", ("a", "the Margon website", "/proyectos/margon"), ", in five languages, and ", ("a", "the RentUp Capital website", "/proyectos/rentup-capital"), ", with automated forms. And if you need more than an informational website, take a look at ", ("a", "web design for SMEs", "/en/web-development"), "."]),
+            ("First website, or something more?", [
+                ("p", ["To request your first website, ", ("a", "fill in the website questionnaire", "/desarrollo-web/cuestionario"), " (in Spanish). If you need more than an informational website (an online shop, bookings or integrations with your tools), we quote it separately under ", ("a", "web design for SMEs", "/desarrollo-web"), ". To see how we work, here are two real web design projects: ", ("a", "the Margon website", "/proyectos/margon"), ", in five languages, and ", ("a", "the RentUp Capital website", "/proyectos/rentup-capital"), ", with forms that record every contact."]),
             ]),
             ("Frequently asked questions", [
                 ("faq", [
-                    ("How much does web maintenance with Banteq cost?", "It is calculated from what you pay today: 25% less, with a maximum saving of €50 per month and a minimum fee of €35 per month. Amounts exclude VAT."),
-                    ("What if I already pay €35 per month or less?", "In that case there is no discount: the minimum fee with Banteq is €35 per month."),
-                    ("Is the website redesign really free?", "Yes, for a simple informational website with a mobile-friendly design, the company's basic content and a contact form. Anything beyond that is quoted separately and only done with your acceptance."),
-                    ("What do I need to request the proposal?", "To know how much you currently pay for maintenance and be able to show it with an invoice. With that and a review of your current website we prepare the proposal."),
-                    ("What does maintenance include?", "The scope is set out in the proposal, after reviewing your current website and its technical needs, and it is put in writing before we start."),
+                    ("How much do I pay per month for web maintenance?", "From €35/month + VAT. If you are switching provider, it is calculated from what you pay today: 25% less, with a maximum discount of €50/month and a minimum fee of €35/month; for example, €100/month becomes €75/month, and €300/month becomes €250/month. If you pay €35 or less today, or it is your first website, there is no discount. Amounts exclude VAT."),
+                    ("What is included?", "The free website, whether a redesign or your first site, is a simple informational website with a modern mobile-friendly design, basic content about your company, services and contact details, a working contact form, and basic structure and navigation. What maintenance includes is set out in writing in the proposal. Online shops, booking systems, complex integrations, custom animations and advanced developments are quoted separately and only carried out if you accept them."),
+                    ("I already have a website: how does it work?", "If you pay another provider for maintenance, you tell us how much and show it with an invoice or an equivalent document. We review your current website and send you a proposal with the fee and, in writing, what the redesign includes and what would cost extra. If you accept, we redesign the website and take over its maintenance; we make no charges without your authorisation."),
+                    ("I don't have a website: is it free too?", "Yes. When you hire us for maintenance, from €35/month + VAT, we build your first website free of charge, with the same scope as the redesign: a simple informational website. You need no invoice or previous provider, and the discount does not apply, as it is only for those switching provider. You request it through the website questionnaire; if you need a custom website that goes beyond an informational one, we give you a quote."),
+                    ("Do I need an invoice from my current provider?", "Only if you are switching provider: the fee you pay today, which is used to calculate the discount, is verified with an invoice or an equivalent document. For your first website, no invoice or previous provider is needed."),
                 ]),
             ]),
             ("Shall we talk about your website?", [

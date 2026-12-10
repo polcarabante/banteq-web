@@ -1027,6 +1027,9 @@ dialog.bq-fx.bq-fx-cerrando::backdrop {
   font-size: 15.5px;
   line-height: 1.55;
 }
+.bq-fx-intro + .bq-fx-intro {
+  margin-top: 10px;
+}
 .bq-fx-cifras {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -4390,6 +4393,104 @@ dialog.bq-fx.bq-fx-cerrando::backdrop {
   .bq-nc-sectores a:hover {
     color: var(--nc-tinta);
     text-decoration-color: currentColor;
+  }
+}
+
+/* Franja de la Fórmula Banteq bajo las tarjetas (necesidades.py, OFERTA): mismo blanco translúcido que
+   las tarjetas, el sello iris del botón de la Fórmula y un enlace oscuro como «Ver …». */
+.bq-nc-oferta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 16px;
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 14px 16px;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.64);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55), 0 1px 2px rgba(0, 0, 0, 0.04);
+  text-align: center;
+}
+.bq-nc-oferta-sello {
+  flex: none;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: var(--nc-iris);
+  color: var(--nc-tinta);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: -0.005em;
+  white-space: nowrap;
+}
+.bq-nc-oferta-texto {
+  flex: 1 1 320px;
+  max-width: 560px;
+  margin: 0;
+  color: var(--nc-texto);
+  font-size: 15.5px;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+.bq-nc-oferta-enlace {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 6px 6px 6px 18px;
+  border-radius: 999px;
+  background: radial-gradient(140% 220% at 12% 0%, #2c2c31 0%, #121215 55%, #070708 100%);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.bq-nc-oferta-enlace svg {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  padding: 9px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  fill: none;
+  stroke: #fff;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.bq-nc-oferta-enlace:focus-visible {
+  outline: 2px solid var(--nc-tinta);
+  outline-offset: 3px;
+}
+@media (max-width: 1099.98px) {
+  .bq-nc-oferta {
+    max-width: 560px;
+  }
+}
+@media (max-width: 809.98px) {
+  .bq-nc-oferta {
+    gap: 10px;
+    padding: 16px;
+    border-radius: 28px;
+  }
+  .bq-nc-oferta-texto {
+    flex-basis: 100%;
+    font-size: 15px;
+  }
+}
+/* Teléfonos estrechos: el enlace puede partirse en dos líneas en lugar de salirse de la franja. */
+@media (max-width: 479.98px) {
+  .bq-nc-oferta-enlace {
+    flex: 0 1 auto;
+    max-width: 100%;
+    white-space: normal;
+    text-align: left;
   }
 }
 

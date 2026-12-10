@@ -740,7 +740,7 @@
       link.dataset.webNueva = "true";
       link.className = "bq-formula-boton";
       link.style.cssText = "padding:12px 18px;white-space:normal;text-align:center";
-      link.textContent = "¿No tienes web? Rellena el cuestionario";
+      link.textContent = "¿No tienes web? Primera web gratis con mantenimiento";
       const note = document.createElement("span");
       note.textContent = "Tu web informativa en menos de una semana desde la aprobación del alcance y la recepción del material.";
       note.style.cssText = "font:15px/1.45 Geist,sans-serif;color:inherit;max-width:36em;text-align:center";
@@ -886,10 +886,10 @@
     '<div class="bq-fx-contenido">' +
     '<section class="bq-fx-oferta">' +
     '<p class="bq-fx-sello">Fórmula Banteq</p>' +
-    '<h2 class="bq-fx-titulo" id="bq-fx-titulo">Tu web, renovada. <span>Tú solo contratas su mantenimiento.</span></h2>' +
+    '<h2 class="bq-fx-titulo" id="bq-fx-titulo">Tu web, nueva o renovada. <span>Tú solo contratas su mantenimiento.</span></h2>' +
     '<p class="bq-fx-intro">Remodelamos tu web sin coste de desarrollo básico al contratar nuestro mantenimiento. Ahorra un 25 % de tu cuota actual, hasta 50 €/mes, con una cuota mínima de 35 €/mes.</p>' +
-    '<p class="bq-fx-intro">La Fórmula Banteq se aplica exclusivamente a la remodelación de una web existente. La creación desde cero tiene presupuesto propio.</p>' +
-    '<a href="/desarrollo-web/cuestionario" style="display:inline-block;align-self:start;border-radius:2em;background:#d5e2ff;color:#10141d;padding:10px 16px;text-decoration:none;font-weight:650">¿No tienes web? Nosotros te la hacemos</a>' +
+    '<p class="bq-fx-intro">Si aún no tienes web, tu primera web informativa sencilla también es gratis al contratar el mantenimiento, desde 35 €/mes + IVA, sin factura previa. Una web a medida, con tienda, reservas o integraciones, tiene presupuesto propio.</p>' +
+    '<a href="/desarrollo-web/cuestionario" style="display:inline-block;align-self:start;border-radius:2em;background:#d5e2ff;color:#10141d;padding:10px 16px;text-decoration:none;font-weight:650">¿No tienes web? Pide tu primera web</a>' +
     '<ul class="bq-fx-cifras">' +
     '<li><strong>0 €</strong><span>de desarrollo en tu web informativa</span></li>' +
     '<li><strong>25 %</strong><span>menos que tu cuota actual</span></li>' +

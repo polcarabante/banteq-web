@@ -586,8 +586,9 @@ PAGINA_404 = [
 
 LEGAL_ACTUALIZACION = "Última actualización: 1 de noviembre de 2026"
 # El aviso legal cambió el 8 de noviembre de 2026 (condiciones de la Fórmula Banteq), el 9 (garantía
-# de 60 días) y el 24 (cálculo del precio de la calculadora de ahorro); la privacidad, no.
-AVISO_ACTUALIZACION = "Última actualización: 24 de noviembre de 2026"
+# de 60 días), el 24 (cálculo del precio de la calculadora de ahorro) y el 10 de diciembre (primera web
+# gratuita para negocios sin web, autorizada por Pol); la privacidad, no.
+AVISO_ACTUALIZACION = "Última actualización: 10 de diciembre de 2026"
 LEGAL_TITULAR = "Titular: Pol Carabante Martin, profesional autónomo que opera bajo la marca Banteq. NIF: 54166747E. Domicilio profesional: C/Casal dels Mogoda, 08130 Santa Perpètua de Mogoda. Contacto: pol@banteq.org."
 LEGAL_CONTACTO = LEGAL_TITULAR
 
@@ -716,7 +717,7 @@ for _actual, _nuevo, _ahorro in FORMULA_EJEMPLOS:
 
 # Botón de la home: sello, texto y final del texto (se oculta en pantallas de menos de 360 px,
 # donde la frase entera ocuparía tres líneas).
-FORMULA_BOTON = ("Fórmula Banteq", "Renueva tu web", " sin coste de desarrollo")
+FORMULA_BOTON = ("Fórmula Banteq", "Estrena web", " gratis con el mantenimiento")
 
 # Frase comercial (la fijó Pol) y nota breve; se usan en /desarrollo-web y en la ventana (banteq.js).
 FORMULA_FRASE = (
@@ -733,8 +734,10 @@ FORMULA_NOTA = (
 CONDICIONES_FORMULA = ("5. Condiciones de la Fórmula Banteq", [
     ("p", "La Fórmula Banteq es una oferta para las empresas que contratan con Banteq el mantenimiento de su página web. "
           "Incluye una remodelación gratuita de la web y una reducción de la cuota de mantenimiento respecto a la que pagan actualmente."),
-    ("h", "Remodelación gratuita de la web"),
-    ("p", "La remodelación gratuita consiste en una web sencilla, de carácter informativo, que incluye:"),
+    ("p", "Los negocios que todavía no tienen web también pueden acogerse a la Fórmula Banteq: al contratar el mantenimiento, "
+          "Banteq crea gratuitamente su primera web, con el mismo alcance que la remodelación gratuita."),
+    ("h", "Remodelación gratuita o primera web gratuita"),
+    ("p", "La remodelación gratuita, y la primera web gratuita para quien aún no tiene web, consiste en una web sencilla, de carácter informativo, que incluye:"),
     ("ul", [
         "Diseño moderno, profesional y adaptable a móviles",
         "Contenido básico de la empresa, sus servicios y datos de contacto",
@@ -747,7 +750,7 @@ CONDICIONES_FORMULA = ("5. Condiciones de la Fórmula Banteq", [
     ("p", "Cualquier funcionalidad, personalización o desarrollo adicional se presupuesta y se contrata por separado, "
           "con la aceptación previa del cliente."),
     ("h", "Descuento en el mantenimiento"),
-    ("p", "La cuota de mantenimiento con Banteq se calcula a partir de la cuota mensual que el cliente paga actualmente "
+    ("p", "Cuando el cliente cambia de proveedor, la cuota de mantenimiento con Banteq se calcula a partir de la cuota mensual que el cliente paga actualmente "
           "por el mantenimiento de su web:"),
     ("ul", [
         "Descuento del 25 % sobre la cuota mensual actual de mantenimiento.",
@@ -757,6 +760,8 @@ CONDICIONES_FORMULA = ("5. Condiciones de la Fórmula Banteq", [
     ("p", "El descuento efectivo es el menor de estos tres importes: el 25 % de la cuota actual, 50 € al mes o la "
           "diferencia entre la cuota actual y 35 €. El precio resultante nunca es inferior a 35 € al mes y no se aplican "
           "descuentos negativos: si la cuota actual es de 35 € al mes o menos, no hay descuento."),
+    ("p", "Este descuento comparativo solo se aplica a quien cambia de proveedor. Para la primera web de un negocio que no tiene "
+          "web, la cuota de mantenimiento se indica en la propuesta y nunca es inferior a 35 € al mes."),
     ("p", "Todos los importes de la Fórmula Banteq, incluida la cuota actual del cliente que sirve de referencia, se "
           "expresan sin IVA. A las cuotas se les añade el IVA correspondiente."),
     ("p", "Ejemplos de cálculo (importes sin IVA):"),
@@ -764,9 +769,10 @@ CONDICIONES_FORMULA = ("5. Condiciones de la Fórmula Banteq", [
      [(f"{_euros(a)} €/mes", f"{_euros(n)} €/mes", f"{_euros(h)} €") for a, n, h in FORMULA_EJEMPLOS]),
     ("h", "Condiciones de contratación"),
     ("ul", [
-        "La cuota actual declarada por el cliente debe poder acreditarse mediante una factura o un documento equivalente.",
-        "La propuesta está sujeta a la revisión del mantenimiento actual y de las necesidades técnicas de la web.",
-        "La remodelación gratuita está condicionada a la contratación del mantenimiento con Banteq.",
+        "En un cambio de proveedor, la cuota actual declarada por el cliente debe poder acreditarse mediante una factura o un documento equivalente.",
+        "Para la primera web no se exige una factura previa ni haber tenido un proveedor anterior.",
+        "La propuesta está sujeta a la revisión del mantenimiento actual, si lo hay, y de las necesidades técnicas de la web.",
+        "La remodelación gratuita y la primera web gratuita están condicionadas a la contratación del mantenimiento con Banteq.",
         "Antes de comenzar el proyecto, se especifican por escrito las funcionalidades incluidas y las que tendrían un coste adicional.",
         "Banteq no realiza cargos adicionales sin la autorización previa del cliente.",
     ]),
@@ -1152,8 +1158,9 @@ SERVICIOS = [
         "intro": [
             "En Banteq diseñamos y renovamos webs para pymes: webs corporativas, rediseños de webs antiguas, webs en varios idiomas y formularios conectados con tu equipo. Trabajamos con empresas de Barcelona, Badalona, el Vallès y toda España. Se empieza contándonos qué vendes y qué debería poder hacer un cliente en tu web, o enviándonos la dirección de la actual.",
             "Si buscas desarrollo web en Badalona, Sabadell, Terrassa o cualquier punto del Vallès, podemos preparar tu proyecto desde Santa Perpètua de Mogoda. Dinos qué vendes, qué debería poder hacer un cliente en tu web y quién recibe hoy las consultas.",
-            [("a", "Pedir presupuesto para mi web", "#hablemos"), ". Si ya tienes una, incluye la dirección y qué te gustaría mejorar. Para ver cómo resolvimos dos encargos distintos, visita ", ("a", "la web industrial de Margon", "/proyectos/margon"), " o ", ("a", "los formularios de captación de RentUp Capital", "/proyectos/rentup-capital"), "."],
-            ["Si vas a crear tu primera web, ", ("a", "rellena el cuestionario de desarrollo web", "/desarrollo-web/cuestionario"), ". Elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto."],
+            ["¿Ya tienes web? Te la rediseñamos gratis al contratar el mantenimiento, desde 35 €/mes + IVA: ", ("a", "ver mantenimiento web y Fórmula Banteq", "/mantenimiento-web"), ". ¿Aún no tienes? Tu primera web informativa sencilla también es gratis con el mantenimiento: ", ("a", "rellena el cuestionario de desarrollo web", "/desarrollo-web/cuestionario"), ". ¿Necesitas una web a medida, con tienda, reservas o integraciones? ", ("a", "Pide presupuesto", "#hablemos"), "."],
+            ["Para ver cómo resolvimos dos encargos distintos, visita ", ("a", "la web industrial de Margon", "/proyectos/margon"), " o ", ("a", "los formularios de captación de RentUp Capital", "/proyectos/rentup-capital"), "."],
+            ["En el ", ("a", "cuestionario de desarrollo web", "/desarrollo-web/cuestionario"), ", elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto."],
         ],
         "secciones": [
             ("Qué tipo de webs hacemos", [
@@ -1166,8 +1173,9 @@ SERVICIOS = [
                 ]),
                 ("p", ["Antes de pedir presupuesto, puedes usar nuestra ", ("a", "guía para pedir presupuesto de una web a medida", "/guias/como-pedir-presupuesto-web-a-medida"), ": incluye una plantilla para explicar qué necesitas y las preguntas que conviene hacer para comparar dos ofertas."]),
             ]),
-            ("Fórmula Banteq: tu web, renovada al contratar el mantenimiento", [
+            ("Fórmula Banteq: rediseño o primera web gratis con el mantenimiento", [
                 ("p", FORMULA_FRASE),
+                ("p", "Si aún no tienes web, tu primera web informativa sencilla también es gratis al contratar el mantenimiento, desde 35 €/mes + IVA, sin factura previa ni proveedor anterior. El descuento comparativo solo se aplica si cambias de proveedor."),
                 ("p", [FORMULA_NOTA + " ", ("a", "Condiciones completas", "/aviso-legal"), "."]),
                 ("p", ["Los ejemplos de cuota y lo que incluye están en ", ("a", "mantenimiento web para empresas", "/mantenimiento-web"), "."]),
                 ("formula", "Descubre cómo funciona"),
@@ -1200,7 +1208,7 @@ SERVICIOS = [
             ("Preguntas frecuentes", [
                 ("faq", [
                     ("¿Cuánto tarda Banteq en entregar una web informativa?", "Entregamos una web informativa en menos de una semana desde que acordamos el alcance y recibimos los materiales. Para una tienda online o una web con integraciones, concretamos el plazo en la propuesta."),
-                    ("¿Cuánto cuesta una web?", "Depende del alcance: las páginas, los idiomas, las funciones y las integraciones. Después de entender qué necesitas te damos un presupuesto por escrito. Si ya pagas el mantenimiento de tu web, la Fórmula Banteq permite remodelarla sin coste de desarrollo básico al contratar nuestro mantenimiento; las condiciones están en el aviso legal."),
+                    ("¿Cuánto cuesta una web?", "Una web informativa sencilla es gratis al contratar nuestro mantenimiento, desde 35 €/mes + IVA, tanto si rediseñamos la que tienes como si es tu primera web; lo que vaya más allá se presupuesta aparte. Una web a medida, con tienda online, reservas, integraciones o funciones propias, depende de las páginas, los idiomas, las funciones y las integraciones, y te damos un presupuesto por escrito. Los detalles de la web gratuita están en nuestra página de mantenimiento web."),
                     ("¿Qué incluye una primera fase del proyecto?", "Una primera fase habitual es una web informativa con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace si lo aceptas."),
                     ("¿Trabajáis con plantillas?", "Puedes elegir una plantilla visual de Lovable como punto de partida. Adaptamos el diseño, el contenido y las funciones a tu negocio."),
                     ("¿Podéis rediseñar la web que ya tenemos?", "Sí. Renovamos webs que se han quedado atrás: nueva imagen, mejor estructura y una experiencia pensada primero para el móvil."),
@@ -1221,56 +1229,57 @@ SERVICIOS = [
         "id": "bqSvMant1",
         "menu": "Mantenimiento web",
         "nombre": "Mantenimiento web para empresas",
-        "title": "Mantenimiento web para empresas, un 25 % menos | Banteq",
+        "title": "Mantenimiento web desde 35 €/mes con web gratis | Banteq",
         "descripcion": (
-            "Si ya pagas el mantenimiento de tu web, con Banteq pagas un 25 % menos (hasta 50 €/mes) y la remodelamos "
-            "sin coste de desarrollo básico. Mínimo: 35 €/mes."
+            "Mantenimiento web para pymes de Barcelona desde 35 €/mes + IVA, con web gratis: rediseñamos la tuya o creamos tu "
+            "primera web, informativa y sencilla."
         ),
-        "h1": "Mantenimiento web para empresas",
-        "subtitulo": "Con la Fórmula Banteq, tu web se renueva al contratar el mantenimiento y la cuota baja respecto a la que pagas hoy.",
+        "h1": "Mantenimiento web para pymes con primera web o rediseño gratis",
+        "subtitulo": "Si ya tienes web, la rediseñamos gratis; si aún no tienes, te hacemos la primera gratis. En los dos casos, una web informativa sencilla al contratar el mantenimiento, desde 35 €/mes + IVA.",
         "intro": [
+            "Con la Fórmula Banteq, al contratar el mantenimiento de tu web desde 35 €/mes + IVA, te hacemos gratis una web informativa sencilla, adaptada a móviles y con formulario de contacto: rediseñamos la que tienes o creamos tu primera web. Si vienes de otro proveedor, la cuota se calcula a partir de la que pagas hoy, con un 25 % menos (hasta 50 €/mes de descuento) y un mínimo de 35 €/mes + IVA. Las tiendas online, las reservas, las integraciones complejas y otros desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas.",
             "Muchas empresas pagan cada mes el mantenimiento de una web que lleva años sin cambiar. La cuota sigue; la web se queda atrás.",
-            "La Fórmula Banteq junta las dos cosas: al contratar con nosotros el mantenimiento, rediseñamos tu web sin coste de desarrollo básico y la cuota se calcula a partir de la que pagas actualmente, con descuento.",
         ],
         "secciones": [
             ("Cómo funciona la Fórmula Banteq", [
                 ("p", FORMULA_FRASE),
                 ("ul", [
-                    "Nos indicas cuánto pagas hoy por el mantenimiento de tu web",
-                    "Revisamos tu web actual y sus necesidades técnicas",
-                    "Recibes una propuesta con la cuota y, por escrito, lo que incluye la remodelación",
-                    "Si la aceptas, remodelamos la web y pasamos a encargarnos del mantenimiento",
+                    "Si ya tienes web y pagas mantenimiento, nos indicas cuánto; si no tienes web, rellenas el cuestionario de desarrollo web",
+                    "Revisamos tu web actual, si la tienes, y sus necesidades técnicas",
+                    "Recibes una propuesta con la cuota y, por escrito, lo que incluye la web",
+                    "Si la aceptas, rediseñamos o creamos la web y pasamos a encargarnos del mantenimiento",
                 ]),
                 ("formula", "Calcular mi cuota"),
             ]),
             ("Cuánto pagarías", [
-                ("p", "El descuento es el menor de estos tres importes: el 25 % de tu cuota actual, 50 € al mes o la diferencia entre tu cuota y 35 €. La cuota con Banteq nunca baja de 35 € al mes. Algunos ejemplos, sin IVA:"),
+                ("p", "Si cambias de proveedor, el descuento es el menor de estos tres importes: el 25 % de tu cuota actual, 50 € al mes o la diferencia entre tu cuota y 35 €. La cuota con Banteq nunca baja de 35 € al mes. Algunos ejemplos, sin IVA:"),
                 ("ul", [f"Si pagas {_euros(a)} €/mes, pasarías a pagar {_euros(n)} €/mes: {_euros(h)} € menos cada mes." for a, n, h in FORMULA_EJEMPLOS]),
             ]),
-            ("Qué incluye la remodelación gratuita", [
+            ("Qué incluye la web gratuita", [
                 ("p", "Una web sencilla, de carácter informativo, con:"),
-                ("ul", list(CONDICIONES_FORMULA[1][3][1])),
-                ("p", "Las tiendas online, los sistemas de reservas, las integraciones complejas, las animaciones personalizadas y otros desarrollos avanzados no forman parte de la remodelación gratuita: se presupuestan aparte y solo se hacen si los aceptas."),
+                ("ul", list(next(b[1] for b in CONDICIONES_FORMULA[1] if b[0] == "ul"))),
+                ("p", "Las tiendas online, los sistemas de reservas, las integraciones complejas, las animaciones personalizadas y otros desarrollos avanzados no forman parte de la web gratuita: se presupuestan aparte y solo se hacen si los aceptas."),
             ]),
             ("Condiciones claras", [
                 ("ul", [
-                    "La cuota actual debe poder acreditarse con una factura o un documento equivalente",
-                    "La remodelación gratuita está condicionada a contratar el mantenimiento con Banteq",
+                    "Si cambias de proveedor, la cuota actual debe poder acreditarse con una factura o un documento equivalente",
+                    "Para tu primera web no hace falta factura ni proveedor anterior",
+                    "El rediseño o la primera web gratis están condicionados a contratar el mantenimiento con Banteq",
                     "Antes de empezar se especifica por escrito qué está incluido y qué tendría un coste adicional",
                     "No se realizan cargos adicionales sin tu autorización previa",
                 ]),
                 ("p", ["Las condiciones completas están en el ", ("a", "aviso legal", "/aviso-legal"), "."]),
             ]),
-            ("Webs que hemos hecho", [
-                ("p", ["Si quieres ver cómo trabajamos, estos son dos proyectos reales: ", ("a", "la web de Margon", "/proyectos/margon"), ", en cinco idiomas, y ", ("a", "la web de RentUp Capital", "/proyectos/rentup-capital"), ", con formularios automatizados. Y si necesitas algo más que una web informativa, mira ", ("a", "diseño web para pymes", "/desarrollo-web"), "."]),
+            ("¿Primera web o algo más?", [
+                ("p", ["Para pedir tu primera web, ", ("a", "rellena el cuestionario de desarrollo web", "/desarrollo-web/cuestionario"), ". Si necesitas más que una web informativa (una tienda online, reservas o integraciones con tus herramientas), lo presupuestamos aparte en ", ("a", "diseño web para pymes", "/desarrollo-web"), ". Para ver cómo trabajamos, dos proyectos reales de diseño web: ", ("a", "la web de Margon", "/proyectos/margon"), ", en cinco idiomas, y ", ("a", "la web de RentUp Capital", "/proyectos/rentup-capital"), ", con formularios que registran cada contacto."]),
             ]),
             ("Preguntas frecuentes", [
                 ("faq", [
-                    ("¿Cuánto cuesta el mantenimiento web con Banteq?", "Se calcula a partir de lo que pagas hoy: un 25 % menos, con un ahorro máximo de 50 € al mes y una cuota mínima de 35 € al mes. Los importes son sin IVA."),
-                    ("¿Y si ya pago 35 € al mes o menos?", "En ese caso no hay descuento: la cuota mínima con Banteq es de 35 € al mes."),
-                    ("¿El rediseño de la web es gratis de verdad?", "Sí, para una web informativa sencilla con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace con tu aceptación."),
-                    ("¿Qué necesito para pedir la propuesta?", "Saber cuánto pagas ahora por el mantenimiento y poder acreditarlo con una factura. Con eso y una revisión de tu web actual preparamos la propuesta."),
-                    ("¿Qué incluye el mantenimiento?", "El alcance se concreta en la propuesta, después de revisar tu web actual y sus necesidades técnicas, y queda por escrito antes de empezar."),
+                    ("¿Cuánto pago al mes por el mantenimiento web?", "Desde 35 €/mes + IVA. Si cambias de proveedor, se calcula a partir de lo que pagas hoy: un 25 % menos, con un descuento máximo de 50 €/mes y una cuota mínima de 35 €/mes; por ejemplo, de 100 €/mes pasas a 75 €/mes, y de 300 €/mes a 250 €/mes. Si hoy pagas 35 € o menos, o si es tu primera web, no hay descuento. Los importes son sin IVA."),
+                    ("¿Qué incluye?", "La web gratuita, sea un rediseño o tu primera web, es una web sencilla e informativa con diseño moderno adaptable a móviles, el contenido básico de tu empresa, tus servicios y tus datos de contacto, un formulario de contacto que funciona y una estructura y navegación básicas. Lo que incluye el mantenimiento se concreta por escrito en la propuesta. Las tiendas online, las reservas, las integraciones complejas, las animaciones personalizadas y los desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas."),
+                    ("Ya tengo web: ¿cómo funciona?", "Si pagas el mantenimiento a otro proveedor, nos dices cuánto y lo acreditas con una factura o un documento equivalente. Revisamos tu web actual y te enviamos una propuesta con la cuota y, por escrito, lo que incluye el rediseño y lo que costaría aparte. Si la aceptas, rediseñamos la web y pasamos a encargarnos del mantenimiento; no hacemos cargos sin tu autorización."),
+                    ("No tengo web: ¿también es gratis?", "Sí. Al contratar el mantenimiento, desde 35 €/mes + IVA, te hacemos gratis tu primera web, con el mismo alcance que el rediseño: una web informativa sencilla. No necesitas factura ni proveedor anterior, y el descuento no se aplica, porque es solo para quien cambia de proveedor. Se pide con el cuestionario de desarrollo web; si necesitas una web a medida que vaya más allá de lo informativo, te damos presupuesto."),
+                    ("¿Necesito una factura de mi proveedor actual?", "Solo si cambias de proveedor: la cuota que pagas hoy, que sirve para calcular el descuento, se acredita con una factura o un documento equivalente. Para tu primera web no hace falta factura ni proveedor anterior."),
                 ]),
             ]),
             ("¿Hablamos de tu web?", [
