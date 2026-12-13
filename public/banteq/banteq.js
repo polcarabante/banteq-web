@@ -792,9 +792,9 @@
       link.dataset.webNueva = "true";
       link.className = "bq-formula-boton";
       link.style.cssText = "padding:12px 18px;white-space:normal;text-align:center";
-      link.textContent = "¿No tienes web? Primera web gratis con mantenimiento";
+      link.textContent = "¿No tienes web? Pide tu primera web";
       const note = document.createElement("span");
-      note.textContent = "Tu web informativa en menos de una semana desde la aprobación del alcance y la recepción del material.";
+      note.textContent = "Desarrollo gratis si dos clientes que nos recomiendes contratan en 12 meses. Con uno, 100 €. Sin ninguno, 200 €. Mantenimiento desde 35 €/mes, mínimo 12 meses. Precios sin IVA.";
       note.style.cssText = "font:15px/1.45 Geist,sans-serif;color:inherit;max-width:36em;text-align:center";
       entry.style.flexWrap = "wrap";
       entry.style.alignItems = "center";
@@ -927,7 +927,7 @@
   // mensual actual y WhatsApp o correo). Se abre desde los botones «Fórmula Banteq» (enlaces a #formula-banteq, en
   // la sección Desarrollo web de la home y en /desarrollo-web) o con esa dirección. Se envía a
   // /api/leads como «Fórmula Banteq». Condiciones (contenido.py → FORMULA_*, y el apartado 5 del
-  // aviso legal): remodelación gratuita de una web informativa básica; cuota de mantenimiento con un
+  // aviso legal): creación o rediseño con descuento por recomendaciones; cuota de mantenimiento con un
   // 25 % de descuento sobre la actual, hasta 50 €/mes, y nunca por debajo de 35 €/mes. Sin IVA.
   // ---------------------------------------------------------------------------------------------
   const ICONO_CERRAR = '<svg viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M5 5l10 10M15 5 5 15"/></svg>';
@@ -938,27 +938,22 @@
     '<div class="bq-fx-contenido">' +
     '<section class="bq-fx-oferta">' +
     '<p class="bq-fx-sello">Fórmula Banteq</p>' +
-    '<h2 class="bq-fx-titulo" id="bq-fx-titulo">Tu web, nueva o renovada. <span>Tú solo contratas su mantenimiento.</span></h2>' +
-    '<p class="bq-fx-intro">Remodelamos tu web sin coste de desarrollo básico al contratar nuestro mantenimiento. Ahorra un 25 % de tu cuota actual, hasta 50 €/mes, con una cuota mínima de 35 €/mes.</p>' +
-    '<p class="bq-fx-intro">Si aún no tienes web, tu primera web informativa sencilla también es gratis al contratar el mantenimiento, desde 35 €/mes + IVA, sin factura previa. Una web a medida, con tienda, reservas o integraciones, tiene presupuesto propio.</p>' +
-    '<a href="/desarrollo-web/cuestionario" style="display:inline-block;align-self:start;border-radius:2em;background:#d5e2ff;color:#10141d;padding:10px 16px;text-decoration:none;font-weight:650">¿No tienes web? Pide tu primera web</a>' +
+    '<h2 class="bq-fx-titulo" id="bq-fx-titulo">Tu web, nueva o renovada. <span>Desarrollo gratis con dos clientes.</span></h2>' +
+    '<p class="bq-fx-intro">Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Mantenimiento desde 35 €/mes, mínimo 12 meses. Precios sin IVA.</p>' +
+    '<a href="/desarrollo-web/cuestionario" style="display:inline-block;margin-top:16px;align-self:start;border-radius:2em;background:#d5e2ff;color:#10141d;padding:10px 16px;text-decoration:none;font-weight:650">¿No tienes web? Pide tu primera web</a>' +
     '<ul class="bq-fx-cifras">' +
-    '<li><strong>0 €</strong><span>de desarrollo en tu web informativa</span></li>' +
-    '<li><strong>25 %</strong><span>menos que tu cuota actual</span></li>' +
+    '<li><strong>0 €</strong><span>con dos clientes que contraten en 12 meses</span></li>' +
+    '<li><strong><small>hasta</small> 25 %</strong><span>de descuento al cambiar de proveedor</span></li>' +
     '<li><strong><small>hasta</small> 50 €</strong><span>de ahorro al mes</span></li>' +
     "</ul>" +
-    '<button type="button" class="bq-fx-ir">Pedir mi propuesta</button>' +
-    '<ol class="bq-fx-pasos">' +
-    "<li><b>Nos dices cuánto pagas hoy</b> por el mantenimiento de tu web.</li>" +
-    "<li><b>En menos de 48 h</b> te enviamos la propuesta de tu web remodelada y la oferta de mantenimiento.</li>" +
-    "<li><b>Si te convence,</b> dejamos por escrito qué incluye y renovamos tu web.</li>" +
-    "</ol>" +
-    '<p class="bq-fx-letra">La remodelación gratuita incluye una web informativa básica con formulario de contacto; las funcionalidades adicionales se presupuestan aparte. Importes sin IVA. <a href="/aviso-legal">Condiciones completas</a></p>' +
+    '<button type="button" class="bq-fx-ir">Ya tengo web. Comparar cuotas</button>' +
+    '<p class="bq-fx-intro">Desde el tercer cliente que contrate por recomendación tuya, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Incluimos un formulario de contacto. Tiendas, reservas e integraciones se presupuestan aparte.</p>' +
+    '<p class="bq-fx-letra"> <a href="/aviso-legal">Condiciones completas</a></p>' +
     "</section>" +
     '<section class="bq-fx-pedir" aria-labelledby="bq-fx-pedir-titulo">' +
     '<div class="bq-fx-formulario">' +
-    '<h3 class="bq-fx-subtitulo" id="bq-fx-pedir-titulo">Pide tu propuesta</h3>' +
-    '<p class="bq-fx-nota">Cuatro datos y te respondemos en menos de 48 h.</p>' +
+    '<h3 class="bq-fx-subtitulo" id="bq-fx-pedir-titulo">¿Ya tienes web?</h3>' +
+    '<p class="bq-fx-nota">Compara tu cuota actual. Para tu primera web no necesitas factura previa.</p>' +
     '<form class="bq-fx-form" data-bq-propio="formula" novalidate>' +
     '<div class="bq-fx-campo"><label for="bq-fx-empresa">Empresa</label>' +
     '<input id="bq-fx-empresa" name="company" type="text" autocomplete="organization" maxlength="160" placeholder="Nombre de tu empresa"></div>' +

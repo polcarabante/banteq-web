@@ -6,15 +6,15 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 ## Servicios
 
-### Automatización de procesos para pymes: pedidos, citas y facturas
+### Automatización de procesos para pymes
 
 URL: https://banteq.com/automatizacion-procesos
-Actualizado: 2026-12-05
+Actualizado: 2026-12-13
 Idioma: es
 
-Conectamos el correo, las hojas de cálculo y el CRM que ya utiliza tu equipo.
+Conectamos WhatsApp Business con tu agenda y tu CRM para que cada cita quede registrada.
 
-En Banteq automatizamos los procesos repetitivos de las pymes, como registrar pedidos, gestionar citas o procesar facturas, conectando las herramientas que ya usas y con revisión humana donde importa. Trabajamos con pymes de Barcelona, el Vallès y toda España. Se empieza contándonos qué tarea repites: te proponemos un primer paso razonable.
+¿Cuántos mensajes intercambias para cerrar una cita? En Banteq te ayudamos a automatizar WhatsApp, registrar pedidos y procesar facturas con los programas que ya usas. Tú decides qué puede resolverse automáticamente y cuándo interviene tu equipo.
 
 ¿Tu equipo vuelve a teclear en Excel los pedidos que llegan por correo? Desde Santa Perpètua de Mogoda ayudamos a pymes de Barcelona y del Vallès, como las de Sabadell, Terrassa, Granollers o Mollet, a automatizar tareas como esta. El equipo sigue revisando los datos que faltan o no cuadran.
 
@@ -23,6 +23,14 @@ En [RentUp Capital](https://banteq.com/proyectos/rentup-capital) conectamos los 
 [Consultar si puedo automatizar una tarea](https://banteq.com/#hablemos). Cuéntanos qué haces a mano, con qué programas y cuántas veces al mes. Si necesitas un diagnóstico avanzado, te explicaremos su alcance y sus honorarios antes de contratarlo.
 
 [Consulta el servei d’automatització en català](https://banteq.com/ca/automatitzacio-processos).
+
+#### Chatbot para WhatsApp Business con reserva de citas
+
+Imagina que un cliente escribe a tu taller desde la web. «¿Puedo dejar el coche mañana por la tarde para cambiar el aceite?». El chatbot consulta la duración del servicio y la disponibilidad del taller. «Tengo sitio a las 16:00 o a las 18:30. ¿Qué hora prefieres?»
+
+Si elige las 16:00, el sistema vuelve a comprobar el hueco, registra la cita y envía la confirmación. Si el cliente quiere un recordatorio, lo recibe antes de la visita. Si pide presupuesto para una avería, la conversación pasa al taller con los mensajes anteriores.
+
+[Prueba la demo de reservas](https://banteq.com/automatizaciones/reservas). [Cuéntanos qué agenda utilizas](https://banteq.com/#hablemos).
 
 #### Qué procesos automatizamos
 
@@ -158,7 +166,7 @@ También te puede interesar: [inteligencia artificial para empresas](https://ban
 ### Software a medida de uso interno para pymes
 
 URL: https://banteq.com/software-a-medida
-Actualizado: 2026-12-05
+Actualizado: 2026-12-13
 Idioma: es
 
 Una herramienta privada, hecha para cómo trabaja tu equipo, que sustituye a los Excel dispersos y a los correos.
@@ -252,7 +260,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Inteligencia artificial para empresas
 
 URL: https://banteq.com/inteligencia-artificial
-Actualizado: 2026-12-05
+Actualizado: 2026-12-13
 Idioma: es
 
 Asistentes que atienden, clasifican y redactan dentro de tus herramientas, con tu equipo al mando.
@@ -326,7 +334,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Consultor n8n: automatización e integración de herramientas
 
 URL: https://banteq.com/automatizacion-n8n
-Actualizado: 2026-12-05
+Actualizado: 2026-12-13
 Idioma: es
 
 Tus programas, conectados entre sí: la información pasa de uno a otro sin copiar y pegar.
@@ -432,19 +440,19 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial) y [software a medida de uso interno](https://banteq.com/software-a-medida).
 
-### Diseño web a medida para pymes y renovación de webs
+### Tu web puede salirte gratis, nueva o rediseñada
 
 URL: https://banteq.com/desarrollo-web
-Actualizado: 2026-12-10
+Actualizado: 2026-12-13
 Idioma: es
 
-Webs corporativas, rediseños y formularios conectados con tu equipo.
+Creamos tu página web desde cero o renovamos la que tienes. El desarrollo de la web informativa te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses.
 
-En Banteq diseñamos y renovamos webs para pymes: webs corporativas, rediseños de webs antiguas, webs en varios idiomas y formularios conectados con tu equipo. Trabajamos con empresas de Barcelona, Badalona, el Vallès y toda España. Se empieza contándonos qué vendes y qué debería poder hacer un cliente en tu web, o enviándonos la dirección de la actual.
+El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Mantenimiento obligatorio desde 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.
 
-Si buscas desarrollo web en Badalona, Sabadell, Terrassa o cualquier punto del Vallès, podemos preparar tu proyecto desde Santa Perpètua de Mogoda. Dinos qué vendes, qué debería poder hacer un cliente en tu web y quién recibe hoy las consultas.
+Diseñamos webs para pymes de Barcelona, Badalona, el Vallès y toda España. Cuéntanos qué ofreces y qué quieres que haga quien entra en tu web. Si ya tienes una, envíanos el enlace.
 
-¿Ya tienes web? Te la rediseñamos gratis al contratar el mantenimiento, desde 35 €/mes + IVA: [ver mantenimiento web y Fórmula Banteq](https://banteq.com/mantenimiento-web). ¿Aún no tienes? Tu primera web informativa sencilla también es gratis con el mantenimiento: [rellena el cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestionario). ¿Necesitas una web a medida, con tienda, reservas o integraciones? [Pide presupuesto](https://banteq.com/#hablemos).
+[Ver las condiciones del mantenimiento](https://banteq.com/mantenimiento-web) o [pedir mi primera web](https://banteq.com/desarrollo-web/cuestionario). Para una tienda, reservas o integraciones, [pide presupuesto aparte](https://banteq.com/#hablemos).
 
 Para ver cómo resolvimos dos encargos distintos, visita [la web industrial de Margon](https://banteq.com/proyectos/margon) o [los formularios de captación de RentUp Capital](https://banteq.com/proyectos/rentup-capital).
 
@@ -460,17 +468,15 @@ En el [cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestio
 
 Antes de pedir presupuesto, puedes usar nuestra [guía para pedir presupuesto de una web a medida](https://banteq.com/guias/como-pedir-presupuesto-web-a-medida): incluye una plantilla para explicar qué necesitas y las preguntas que conviene hacer para comparar dos ofertas.
 
-#### Fórmula Banteq: rediseño o primera web gratis con el mantenimiento
+#### Cómo conseguir el desarrollo web gratis por recomendaciones
 
-Remodelamos tu web sin coste de desarrollo básico al contratar nuestro mantenimiento. Ahorra un 25 % de tu cuota actual, hasta 50 €/mes, con una cuota mínima de 35 €/mes.
+Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Mantenimiento desde 35 €/mes, mínimo 12 meses. Precios sin IVA.
 
-Si aún no tienes web, tu primera web informativa sencilla también es gratis al contratar el mantenimiento, desde 35 €/mes + IVA, sin factura previa ni proveedor anterior. El descuento comparativo solo se aplica si cambias de proveedor.
-
-La remodelación gratuita incluye una web informativa básica con formulario de contacto; las funcionalidades adicionales se presupuestan aparte. Importes sin IVA. [Condiciones completas](https://banteq.com/aviso-legal).
+Desde el tercer cliente que contrate por recomendación tuya, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Incluimos un formulario de contacto. Tiendas, reservas e integraciones se presupuestan aparte. [Condiciones completas](https://banteq.com/aviso-legal).
 
 Los ejemplos de cuota y lo que incluye están en [mantenimiento web para empresas](https://banteq.com/mantenimiento-web).
 
-#### Una web conectada, no un folleto
+#### Cómo automatizar las consultas de tu web
 
 - [Formularios que registran las solicitudes en tu CRM](https://banteq.com/guias/automatizar-solicitudes-formulario-web)
 - Confirmación automática a quien escribe
@@ -508,7 +514,7 @@ Entregamos una web informativa en menos de una semana desde que acordamos el alc
 
 **¿Cuánto cuesta una web?**
 
-Una web informativa sencilla es gratis al contratar nuestro mantenimiento, desde 35 €/mes + IVA, tanto si rediseñamos la que tienes como si es tu primera web; lo que vaya más allá se presupuesta aparte. Una web a medida, con tienda online, reservas, integraciones o funciones propias, depende de las páginas, los idiomas, las funciones y las integraciones, y te damos un presupuesto por escrito. Los detalles de la web gratuita están en nuestra página de mantenimiento web.
+Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. Mantenimiento desde 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte.
 
 **¿Qué incluye una primera fase del proyecto?**
 
@@ -542,21 +548,23 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 También te puede interesar: [mantenimiento web para empresas](https://banteq.com/mantenimiento-web) y [automatización de procesos](https://banteq.com/automatizacion-procesos).
 
-### Mantenimiento web para pymes con primera web o rediseño gratis
+### Mantenimiento web para pymes desde 35 €/mes + IVA
 
 URL: https://banteq.com/mantenimiento-web
-Actualizado: 2026-12-10
+Actualizado: 2026-12-13
 Idioma: es
 
-Si ya tienes web, la rediseñamos gratis; si aún no tienes, te hacemos la primera gratis. En los dos casos, una web informativa sencilla al contratar el mantenimiento, desde 35 €/mes + IVA.
+Con un mínimo de 12 meses de mantenimiento, el desarrollo de tu primera web informativa o su rediseño puede salirte gratis.
 
-Con la Fórmula Banteq, al contratar el mantenimiento de tu web desde 35 €/mes + IVA, te hacemos gratis una web informativa sencilla, adaptada a móviles y con formulario de contacto: rediseñamos la que tienes o creamos tu primera web. Si vienes de otro proveedor, la cuota se calcula a partir de la que pagas hoy, con un 25 % menos (hasta 50 €/mes de descuento) y un mínimo de 35 €/mes + IVA. Las tiendas online, las reservas, las integraciones complejas y otros desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas.
+Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA.
+
+Si vienes de otro proveedor, la cuota se calcula a partir de la que pagas hoy, con un 25 % menos (hasta 50 €/mes de descuento) y un mínimo de 35 €/mes + IVA. Las tiendas online, las reservas, las integraciones complejas y otros desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas.
 
 Muchas empresas pagan cada mes el mantenimiento de una web que lleva años sin cambiar. La cuota sigue; la web se queda atrás.
 
 #### Cómo funciona la Fórmula Banteq
 
-Remodelamos tu web sin coste de desarrollo básico al contratar nuestro mantenimiento. Ahorra un 25 % de tu cuota actual, hasta 50 €/mes, con una cuota mínima de 35 €/mes.
+A partir del tercer cliente que contrate por recomendación tuya, descontamos tres meses de mantenimiento por cada nuevo cliente que nos traigas, incluso después del primer año.
 
 - Si ya tienes web y pagas mantenimiento, nos indicas cuánto; si no tienes web, rellenas el cuestionario de desarrollo web
 - Revisamos tu web actual, si la tienes, y sus necesidades técnicas
@@ -574,7 +582,7 @@ Si cambias de proveedor, el descuento es el menor de estos tres importes: el 25 
 - Si pagas 200 €/mes, pasarías a pagar 150 €/mes: 50 € menos cada mes.
 - Si pagas 300 €/mes, pasarías a pagar 250 €/mes: 50 € menos cada mes.
 
-#### Qué incluye la web gratuita
+#### Qué incluye la web informativa
 
 Una web sencilla, de carácter informativo, con:
 
@@ -583,13 +591,13 @@ Una web sencilla, de carácter informativo, con:
 - Un formulario de contacto funcional
 - Estructura y navegación básicas
 
-Las tiendas online, los sistemas de reservas, las integraciones complejas, las animaciones personalizadas y otros desarrollos avanzados no forman parte de la web gratuita: se presupuestan aparte y solo se hacen si los aceptas.
+Las tiendas online, los sistemas de reservas, las integraciones complejas, las animaciones personalizadas y otros desarrollos avanzados no forman parte de la web informativa: se presupuestan aparte y solo se hacen si los aceptas.
 
 #### Condiciones claras
 
 - Si cambias de proveedor, la cuota actual debe poder acreditarse con una factura o un documento equivalente
 - Para tu primera web no hace falta factura ni proveedor anterior
-- El rediseño o la primera web gratis están condicionados a contratar el mantenimiento con Banteq
+- Mantenimiento desde 35 €/mes + IVA con una permanencia mínima de 12 meses
 - Antes de empezar se especifica por escrito qué está incluido y qué tendría un coste adicional
 - No se realizan cargos adicionales sin tu autorización previa
 
@@ -607,15 +615,15 @@ Desde 35 €/mes + IVA. Si cambias de proveedor, se calcula a partir de lo que p
 
 **¿Qué incluye?**
 
-La web gratuita, sea un rediseño o tu primera web, es una web sencilla e informativa con diseño moderno adaptable a móviles, el contenido básico de tu empresa, tus servicios y tus datos de contacto, un formulario de contacto que funciona y una estructura y navegación básicas. Lo que incluye el mantenimiento se concreta por escrito en la propuesta. Las tiendas online, las reservas, las integraciones complejas, las animaciones personalizadas y los desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas.
+La web informativa, sea un rediseño o tu primera web, es una web sencilla e informativa con diseño moderno adaptable a móviles, el contenido básico de tu empresa, tus servicios y tus datos de contacto, un formulario de contacto que funciona y una estructura y navegación básicas. Lo que incluye el mantenimiento se concreta por escrito en la propuesta. Las tiendas online, las reservas, las integraciones complejas, las animaciones personalizadas y los desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas.
 
 **Ya tengo web: ¿cómo funciona?**
 
 Si pagas el mantenimiento a otro proveedor, nos dices cuánto y lo acreditas con una factura o un documento equivalente. Revisamos tu web actual y te enviamos una propuesta con la cuota y, por escrito, lo que incluye el rediseño y lo que costaría aparte. Si la aceptas, rediseñamos la web y pasamos a encargarnos del mantenimiento; no hacemos cargos sin tu autorización.
 
-**No tengo web: ¿también es gratis?**
+**¿Puedo conseguir mi primera web gratis?**
 
-Sí. Al contratar el mantenimiento, desde 35 €/mes + IVA, te hacemos gratis tu primera web, con el mismo alcance que el rediseño: una web informativa sencilla. No necesitas factura ni proveedor anterior, y el descuento no se aplica, porque es solo para quien cambia de proveedor. Se pide con el cuestionario de desarrollo web; si necesitas una web a medida que vaya más allá de lo informativo, te damos presupuesto.
+Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. No necesitas factura previa. El mantenimiento se paga aparte desde 35 €/mes + IVA, con una permanencia mínima de 12 meses.
 
 **¿Necesito una factura de mi proveedor actual?**
 
@@ -630,7 +638,7 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 ### Margon: web corporativa para una empresa industrial
 
 URL: https://banteq.com/proyectos/margon
-Actualizado: 2026-12-05
+Actualizado: 2026-12-13
 Idioma: es
 
 Cliente: Margon. Sector: Industria: ferroviario, defensa y obra pública. Año: 2026. Servicios: Diseño y desarrollo web, experiencia interactiva, multiidioma y newsletter.
@@ -671,7 +679,7 @@ Cliente: Margon. Sector: Industria: ferroviario, defensa y obra pública. Año: 
 ### RentUp Capital: web y formularios automatizados
 
 URL: https://banteq.com/proyectos/rentup-capital
-Actualizado: 2026-12-05
+Actualizado: 2026-12-13
 Idioma: es
 
 Cliente: RentUp Capital. Sector: Inversión inmobiliaria. Año: 2026. Servicios: Diseño y desarrollo web, automatización de formularios e integración con Brevo y Resend.

@@ -435,13 +435,12 @@ def fix_links():
     assert n == 1, n
     # La imagen de "Quiénes somos" abría un vídeo de YouTube de la plantilla.
     replace(HOME_MOD, "WwoFhkv5M:`https://www.youtube.com/watch?v=8AHPXm9Y6mI`", "WwoFhkv5M:`/proyectos`")
-    # «Ver servicios» baja al selector de tres necesidades (#por-donde-empezar, apply_necesidades_home),
-    # que es donde se elige servicio. La sección #servicios sigue existiendo para enlaces de fuera.
-    set_links_before(HOME_MOD, "Ver servicios", "`#por-donde-empezar`")
+    # Acceso directo desde la portada a las dos vías de la Fórmula Banteq.
+    set_links_before(HOME_MOD, "Quiero mi web", "`#formula-banteq`")
     h = S[INDEX]
-    botones = [m for m in re.finditer(r'<a [^>]*>', h) if "Ver servicios" in h[m.end():h.find("</a>", m.end())]]
-    assert len(botones) == 1, f"«Ver servicios» en el HTML inicial: {len(botones)}"
-    etiqueta = re.sub(r'href="[^"]*"', 'href="#por-donde-empezar"', botones[0].group(0), count=1)
+    botones = [m for m in re.finditer(r'<a [^>]*>', h) if "Quiero mi web" in h[m.end():h.find("</a>", m.end())]]
+    assert len(botones) == 1, f"«Quiero mi web» en el HTML inicial: {len(botones)}"
+    etiqueta = re.sub(r'href="[^"]*"', 'href="#formula-banteq"', botones[0].group(0), count=1)
     S[INDEX] = h[:botones[0].start()] + etiqueta + h[botones[0].end():]
     replace(HOME_MOD, "href:`framer.com`", "href:{webPageId:`mow46yhcP`}")
     set_links_before(HOME_MOD, "Calcular mi crédito FUNDAE", "`https://simuladorcredito.fundae.es`")
@@ -1706,7 +1705,7 @@ PAGINAS = {
     "proyectos": ("Proyectos: webs y automatizaciones reales | Banteq",
                   "Casos reales de Banteq: la web corporativa en cinco idiomas de Margon y la web con formularios "
                   "automatizados de RentUp Capital. Qué necesitaban y qué hicimos."),
-    "aviso-legal": ("Aviso legal | Banteq", "Aviso legal y condiciones de uso de la web y de los servicios de Banteq."),
+    "aviso-legal": ("Aviso legal | Banteq", "Condiciones de la Fórmula Banteq, precios, recomendaciones, mantenimiento web y aviso legal de Banteq."),
     "privacidad": ("Política de privacidad | Banteq", "Qué datos personales trata Banteq, para qué los usa, cómo los protege y cómo ejercer tus derechos."),
     "404": ("Página no encontrada | Banteq", C.META_DESCRIPTION),
 }
@@ -2733,18 +2732,18 @@ def structured_data(rel, titulo="", descripcion=""):
 
 HOME_SHARE = {
     "index.html": (
-        "es", "Banteq Digital | Digitalización de pymes",
-        "Automatización de procesos, software a medida de uso interno y diseño web para pymes.",
+        "es", "Web gratis con recomendaciones y automatización | Banteq",
+        "Creamos tu web desde cero o la rediseñamos gratis si dos negocios recomendados contratan en un año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.",
         TS.TEXTOS["es"]["alt"],
     ),
     "ca/index.html": (
-        "ca", "Banteq Digital | Digitalització de pimes",
-        "Automatització de processos, programari a mida d'ús intern i disseny web per a pimes.",
+        "ca", "Web gratuït amb recomanacions i automatització | Banteq",
+        "Creem el teu web o el redissenyem de franc si dos negocis recomanats contracten en un any. Manteniment des de 35 €/mes + IVA, mínim 12 mesos.",
         TS.TEXTOS["ca"]["alt"],
     ),
     "en/index.html": (
-        "en", "Banteq Digital | SME digitalisation",
-        "Process automation, custom software for internal use and web design for SMEs.",
+        "en", "Free web design with referrals and SME automation | Banteq",
+        "Get a new website or redesign free if two businesses you refer hire us in year one. Maintenance from €35/month + VAT for at least 12 months.",
         TS.TEXTOS["en"]["alt"],
     ),
 }

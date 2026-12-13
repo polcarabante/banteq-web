@@ -16,10 +16,8 @@ ZONA_FRASE = ("Som a Santa Perpètua de Mogoda (Barcelona) i treballem amb empre
               "en remot, de la resta d'Espanya.")
 _TANCAMENT = [ZONA_FRASE + " ", ("a", "Explica'ns el teu cas", "#hablemos"), " i et proposem un primer pas raonable."]
 
-FORMULA_FRASE = ("Remodelem el teu web sense cost de desenvolupament bàsic en contractar el nostre manteniment. "
-                 "Estalvia un 25 % de la teva quota actual, fins a 50 €/mes, amb una quota mínima de 35 €/mes.")
-FORMULA_NOTA = ("La remodelació gratuïta inclou un web informatiu bàsic amb formulari de contacte; "
-                "les funcionalitats addicionals es pressuposten a part. Imports sense IVA.")
+FORMULA_FRASE = "Creem el teu web informatiu des de zero o redissenyem el que tens. El desenvolupament et surt de franc si dos clients nous contracten un servei per recomanació teva durant els primers 12 mesos. Amb un costa 100 € i sense cap, 200 €. Manteniment des de 35 €/mes, mínim 12 mesos. Preus sense IVA."
+FORMULA_NOTA = "Des del tercer client que contracti un servei per recomanació teva, descomptem tres mesos de manteniment per cadascun, fins i tot després del primer any. Incloem un formulari de contacte. Les botigues, les reserves i les integracions es pressuposten a part."
 
 GARANTIA = {
     "ref": ("Les automatitzacions que implantem amb garantia tenen 60 dies per demostrar que t'estalvien temps. "
@@ -38,20 +36,22 @@ SERVICIOS_CA = [
         "es": "automatizacion-procesos",
         "id": "bqCaAuto1",
         "nombre": "Automatització de processos",
-        "title": "Automatitzar comandes, cites i factures a pimes | Banteq",
-        "descripcion": (
-            "Automatitzem comandes, cites, factures i tasques repetitives de pimes connectant les eines que ja "
-            "fas servir. Barcelona, el Vallès i tot Espanya."
-        ),
-        "h1": "Automatització de processos per a pimes: comandes, cites i factures",
-        "subtitulo": "Connectem el correu, els fulls de càlcul i el CRM que ja fa servir el teu equip.",
+        "title": "Automatització de processos i WhatsApp per a pimes | Banteq",
+        "descripcion": "Automatitza les cites per WhatsApp Business, el seguiment al CRM i el registre de comandes i factures. Prova les demostracions de Banteq per a pimes.",
+        "h1": "Automatització de processos per a pimes",
+        "subtitulo": "Connectem WhatsApp Business amb l’agenda i el CRM perquè cada cita quedi registrada.",
         "intro": [
-            "A Banteq automatitzem els processos repetitius de les pimes, com ara registrar comandes, gestionar cites o processar factures, connectant les eines que ja fas servir i amb revisió humana allà on importa. Treballem amb pimes de Barcelona, el Vallès i tot Espanya. Es comença explicant-nos quina tasca repeteixes: et proposem un primer pas raonable.",
+            "Quants missatges intercanvies per concretar una cita? A Banteq t’ajudem a automatitzar WhatsApp, registrar comandes i processar factures amb els programes que ja fas servir. Tu decideixes què es pot resoldre automàticament i quan hi intervé el teu equip.",
             "Cada cop que arriba una comanda per correu, algú n’ha de copiar les dades a l’Excel? Des de Santa Perpètua de Mogoda ajudem pimes de Barcelona i del Vallès, com les de Sabadell, Terrassa, Granollers o Mollet, a automatitzar feines com aquesta. L’equip continua revisant les dades que falten o que no quadren.",
             ["A ", ("a", "RentUp Capital", "/proyectos/rentup-capital"), " vam connectar els formularis del web amb la seva llista de contactes. Quan algú hi deixa les dades, rep una confirmació i l’equip rep un avís per fer-ne el seguiment."],
             [("a", "Vull saber si puc automatitzar una tasca", "#hablemos"), ". Explica’ns què fas a mà, amb quins programes treballes i quantes vegades al mes ho repeteixes. Si et cal una diagnosi avançada, t’explicarem què inclou i quant costa abans de contractar-la."],
         ],
         "secciones": [
+            ("Xatbot per a WhatsApp Business amb reserva de cites", [
+                ("p", "Imagina que un client escriu al teu taller des del web. «Puc portar el cotxe demà a la tarda per fer un canvi d’oli?» El xatbot consulta la durada del servei i la disponibilitat del taller. «Tinc hora a les 16 h o a les 18.30 h. Quina et va millor?»"),
+                ("p", "Si tria les 16 h, el sistema torna a comprovar que l’hora estigui lliure, registra la cita i envia la confirmació. Si el client vol un recordatori, el rep abans de la visita. Si demana pressupost per a una avaria, el taller rep la conversa amb els missatges anteriors."),
+                ("p", [("a", "Prova la demostració de reserves", "/ca/automatitzacions/reserves"), ". ", ("a", "Explica’ns quina agenda fas servir", "#hablemos"), "."]),
+            ]),
             ("Quins processos automatitzem", [
                 ("ul", [
                     [("b", "Documents i factures. "), "Es reben, es classifiquen i es registren sense tornar-los a teclejar, amb una persona que valida el que ho necessita."],
@@ -303,16 +303,14 @@ SERVICIOS_CA = [
         "es": "desarrollo-web",
         "id": "bqCaWebM1",
         "nombre": "Desenvolupament web a mida",
-        "title": "Disseny web per a pimes a Barcelona i Badalona | Banteq",
-        "descripcion": (
-            "Disseny i renovació de webs per a pimes de Barcelona, Badalona i el Vallès. Mira Margon i RentUp Capital i demana pressupost per al teu web o redisseny."
-        ),
-        "h1": "Disseny web a mida per a pimes i renovació de webs",
-        "subtitulo": "Webs corporatius, redissenys i formularis connectats amb el teu equip.",
+        "title": "Web gratis per a pimes amb dues recomanacions | Banteq",
+        "descripcion": "Creem o redissenyem el teu web informatiu gratis si dos negocis recomanats contracten el primer any. Manteniment des de 35 €/mes + IVA, mínim 12 mesos.",
+        "h1": "El primer web o el redisseny et pot sortir de franc",
+        "subtitulo": "Creem la teva pàgina web des de zero o renovem la que tens. El desenvolupament del web informatiu et surt de franc si dos negocis que ens recomanis contracten un servei durant els teus primers 12 mesos.",
         "intro": [
-            "A Banteq dissenyem i renovem webs per a pimes: webs corporatius, redissenys de webs antics, webs en diversos idiomes i formularis connectats amb el teu equip. Treballem amb empreses de Barcelona, Badalona, el Vallès i tot Espanya. Es comença explicant-nos què vens i què hi hauria de poder fer un client al teu web, o enviant-nos l’adreça de l’actual.",
-            "Si busques algú que desenvolupi el web del teu negoci a Badalona, Sabadell, Terrassa o qualsevol punt del Vallès, podem preparar el projecte des de Santa Perpètua de Mogoda. Explica’ns què vens, què hi hauria de poder fer un client i qui s’encarrega avui de respondre les consultes.",
-            ["Ja tens web? Te’l redissenyem de franc si ens en contractes el manteniment, des de 35 €/mes + IVA: ", ("a", "veure el manteniment web i la Fórmula Banteq", "/mantenimiento-web"), ". Encara no en tens? El teu primer web informatiu senzill també és gratuït amb el manteniment: ", ("a", "omple el qüestionari de desenvolupament web", "/desarrollo-web/cuestionario"), " (en castellà). Necessites un web a mida, amb botiga, reserves o integracions? ", ("a", "Demana pressupost", "#hablemos"), "."],
+            "El desenvolupament costa 200 € sense contractacions, 100 € amb una i 0 € amb dues. Manteniment obligatori des de 35 €/mes durant un mínim de 12 mesos. Imports sense IVA.",
+            "Dissenyem webs per a pimes de Barcelona, Badalona, el Vallès i tot Espanya. Explica’ns què ofereixes i què vols que faci qui entra al teu web. Si ja en tens un, envia’ns l’enllaç.",
+            [("a", "Consulta les condicions del manteniment", "/ca/manteniment-web"), " o ", ("a", "demana el teu primer web", "/desarrollo-web/cuestionario"), " (en castellà). Per a una botiga, reserves o integracions, ", ("a", "demana pressupost a part", "#hablemos"), "."],
             ["Pots veure com vam resoldre dos encàrrecs diferents al ", ("a", "web industrial de Margon", "/proyectos/margon"), " i als ", ("a", "formularis de captació de RentUp Capital", "/proyectos/rentup-capital"), "."],
             ["Al ", ("a", "qüestionari de desenvolupament web", "/desarrollo-web/cuestionario"), " (en castellà), tria una referència visual, explica quins serveis ofereixes i què hi ha de poder fer el client, com ara demanar cita o sol·licitar un pressupost."],
         ],
@@ -326,9 +324,8 @@ SERVICIOS_CA = [
                     [("b", "Funcionalitats pròpies. "), "Newsletter, àrees específiques o el que el teu negoci necessiti."],
                 ]),
             ]),
-            ("Fórmula Banteq: redisseny o primer web gratuït amb el manteniment", [
+            ("Com aconseguir el desenvolupament web gratuït amb recomanacions", [
                 ("p", FORMULA_FRASE),
-                ("p", "Si encara no tens web, el teu primer web informatiu senzill també és gratuït si ens en contractes el manteniment, des de 35 €/mes + IVA, sense factura prèvia ni proveïdor anterior. El descompte comparatiu només s’aplica si canvies de proveïdor."),
                 ("p", [FORMULA_NOTA + " ", ("a", "Condicions completes", "/aviso-legal"), "."]),
                 ("p", ["Els exemples de quota i el que inclou són a ", ("a", "manteniment web per a empreses", "/ca/manteniment-web"), "."]),
                 ("formula", "Descobreix com funciona"),
@@ -361,7 +358,7 @@ SERVICIOS_CA = [
             ("Preguntes freqüents", [
                 ("faq", [
                     ("Quant triga Banteq a lliurar un web informatiu?", "Lliurem un web informatiu en menys d’una setmana des que acordem l’abast del projecte i rebem els materials. Si necessites una botiga en línia o integracions amb altres eines, concretem el termini a la proposta."),
-                    ("Quant costa un web?", "Un web informatiu senzill és gratuït si ens contractes el manteniment, des de 35 €/mes + IVA, tant si redissenyem el que tens com si és el teu primer web; el que vagi més enllà es pressuposta a part. Un web a mida, amb botiga en línia, reserves, integracions o funcions pròpies, depèn de les pàgines, els idiomes, les funcions i les integracions, i et donem un pressupost per escrit. Els detalls del web gratuït són a la nostra pàgina de manteniment web."),
+                    ("Quant costa un web?", "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA. Manteniment des de 35 €/mes + IVA amb una permanència mínima de 12 mesos. Les botigues en línia, les reserves i les integracions es pressuposten a part."),
                     ("Què inclou una primera fase del projecte?", "Una primera fase habitual és un web informatiu amb disseny adaptat a mòbils, el contingut bàsic de l’empresa i un formulari de contacte. El que ho excedeixi es pressuposta a part i només es fa si ho acceptes."),
                     ("Treballeu amb plantilles?", "Pots triar una plantilla visual de Lovable com a punt de partida. N’adaptem el disseny, els continguts i les funcions al teu negoci."),
                     ("Podeu redissenyar el web que ja tenim?", "Sí. Renovem webs que s'han quedat enrere: nova imatge, millor estructura i una experiència pensada primer per al mòbil."),
@@ -382,20 +379,18 @@ SERVICIOS_CA = [
         "es": "mantenimiento-web",
         "id": "bqCaMant1",
         "nombre": "Manteniment web per a empreses",
-        "title": "Manteniment web des de 35 €/mes amb web gratuït | Banteq",
-        "descripcion": (
-            "Manteniment web per a pimes de Barcelona des de 35 €/mes + IVA, amb web gratuït: redissenyem el teu o creem el teu "
-            "primer web, informatiu i senzill."
-        ),
-        "h1": "Manteniment web per a pimes amb primer web o redisseny gratuït",
-        "subtitulo": "Si ja tens web, el redissenyem de franc; si encara no en tens, et fem el primer de franc. En els dos casos, un web informatiu senzill si ens en contractes el manteniment, des de 35 €/mes + IVA.",
+        "title": "Manteniment web des de 35 €/mes + IVA per a pimes | Banteq",
+        "descripcion": "Manteniment web des de 35 €/mes + IVA, mínim 12 mesos. Desenvolupament o redisseny gratis si dos negocis que ens recomanis contracten el primer any.",
+        "h1": "Manteniment web per a pimes des de 35 €/mes + IVA",
+        "subtitulo": "Amb un mínim de 12 mesos de manteniment, el desenvolupament del teu primer web informatiu o el redisseny et pot sortir de franc.",
         "intro": [
-            "Amb la Fórmula Banteq, si ens contractes el manteniment del teu web des de 35 €/mes + IVA, et fem de franc un web informatiu senzill, adaptat a mòbils i amb formulari de contacte: redissenyem el que tens o en creem el primer. Si véns d’un altre proveïdor, la quota es calcula a partir de la que pagues avui, amb un 25 % menys (fins a 50 €/mes de descompte) i un mínim de 35 €/mes + IVA. Les botigues en línia, les reserves, les integracions complexes i altres desenvolupaments avançats es pressuposten a part i només es fan si els acceptes.",
+            "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA.",
+            "Si véns d’un altre proveïdor, la quota es calcula a partir de la que pagues avui, amb un 25 % menys (fins a 50 €/mes de descompte) i un mínim de 35 €/mes + IVA. Les botigues en línia, les reserves, les integracions complexes i altres desenvolupaments avançats es pressuposten a part i només es fan si els acceptes.",
             "Moltes empreses paguen cada mes el manteniment d'un web que fa anys que no canvia. La quota continua; el web es queda enrere.",
         ],
         "secciones": [
             ("Com funciona la Fórmula Banteq", [
-                ("p", FORMULA_FRASE),
+                ("p", "A partir del tercer client que contracti un servei per recomanació teva, et descomptem tres mesos de manteniment per cada client nou que ens portis, fins i tot després del primer any."),
                 ("ul", [
                     "Si ja tens web i pagues manteniment, ens indiques quant; si no tens web, omples el qüestionari de desenvolupament web",
                     "Revisem el teu web actual, si en tens, i les seves necessitats tècniques",
@@ -408,7 +403,7 @@ SERVICIOS_CA = [
                 ("p", "Si canvies de proveïdor, el descompte és el menor d'aquests tres imports: el 25 % de la teva quota actual, 50 € al mes o la diferència entre la teva quota i 35 €. La quota amb Banteq mai baixa de 35 € al mes. Alguns exemples, sense IVA:"),
                 ("ul", [f"Si pagues {C._euros(a)} €/mes, passaries a pagar {C._euros(n)} €/mes: {C._euros(h)} € menys cada mes." for a, n, h in C.FORMULA_EJEMPLOS]),
             ]),
-            ("Què inclou el web gratuït", [
+            ("Què inclou el web informatiu", [
                 ("p", "Un web senzill, de caràcter informatiu, amb:"),
                 ("ul", [
                     "Disseny modern, professional i adaptable a mòbils",
@@ -416,13 +411,13 @@ SERVICIOS_CA = [
                     "Un formulari de contacte funcional",
                     "Estructura i navegació bàsiques",
                 ]),
-                ("p", "Les botigues en línia, els sistemes de reserves, les integracions complexes, les animacions personalitzades i altres desenvolupaments avançats no formen part del web gratuït: es pressuposten a part i només es fan si els acceptes."),
+                ("p", "Les botigues en línia, els sistemes de reserves, les integracions complexes, les animacions personalitzades i altres desenvolupaments avançats no formen part del web informatiu: es pressuposten a part i només es fan si els acceptes."),
             ]),
             ("Condicions clares", [
                 ("ul", [
                     "Si canvies de proveïdor, la quota actual s’ha de poder acreditar amb una factura o un document equivalent",
                     "Per al teu primer web no cal factura ni proveïdor anterior",
-                    "El redisseny o el primer web gratuït estan condicionats a contractar el manteniment amb Banteq",
+                    "Manteniment des de 35 €/mes + IVA amb una permanència mínima de 12 mesos",
                     "Abans de començar s'especifica per escrit què està inclòs i què tindria un cost addicional",
                     "No es fan càrrecs addicionals sense la teva autorització prèvia",
                 ]),
@@ -434,9 +429,9 @@ SERVICIOS_CA = [
             ("Preguntes freqüents", [
                 ("faq", [
                     ("Quant pago al mes pel manteniment web?", "Des de 35 €/mes + IVA. Si canvies de proveïdor, es calcula a partir del que pagues avui: un 25 % menys, amb un descompte màxim de 50 €/mes i una quota mínima de 35 €/mes; per exemple, de 100 €/mes passes a 75 €/mes, i de 300 €/mes a 250 €/mes. Si avui pagues 35 € o menys, o si és el teu primer web, no hi ha descompte. Els imports són sense IVA."),
-                    ("Què inclou?", "El web gratuït, tant si és un redisseny com el teu primer web, és un web senzill i informatiu amb disseny modern adaptable a mòbils, el contingut bàsic de la teva empresa, els teus serveis i les dades de contacte, un formulari de contacte que funciona i una estructura i navegació bàsiques. El que inclou el manteniment es concreta per escrit a la proposta. Les botigues en línia, les reserves, les integracions complexes, les animacions personalitzades i els desenvolupaments avançats es pressuposten a part i només es fan si els acceptes."),
+                    ("Què inclou?", "El web informatiu, tant si és un redisseny com el teu primer web, és un web senzill i informatiu amb disseny modern adaptable a mòbils, el contingut bàsic de la teva empresa, els teus serveis i les dades de contacte, un formulari de contacte que funciona i una estructura i navegació bàsiques. El que inclou el manteniment es concreta per escrit a la proposta. Les botigues en línia, les reserves, les integracions complexes, les animacions personalitzades i els desenvolupaments avançats es pressuposten a part i només es fan si els acceptes."),
                     ("Ja tinc web: com funciona?", "Si pagues el manteniment a un altre proveïdor, ens dius quant i ho acredites amb una factura o un document equivalent. Revisem el teu web actual i t’enviem una proposta amb la quota i, per escrit, el que inclou el redisseny i el que costaria a part. Si l’acceptes, redissenyem el web i passem a encarregar-nos del manteniment; no fem cap càrrec sense la teva autorització."),
-                    ("No tinc web: també és gratuït?", "Sí. Si ens contractes el manteniment, des de 35 €/mes + IVA, et fem de franc el teu primer web, amb el mateix abast que el redisseny: un web informatiu senzill. No et cal cap factura ni proveïdor anterior, i el descompte no s’aplica, perquè només és per a qui canvia de proveïdor. Es demana amb el qüestionari de desenvolupament web; si necessites un web a mida que vagi més enllà de l’informatiu, et donem pressupost."),
+                    ("Puc aconseguir el primer web de franc?", "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA. No cal cap factura prèvia. El manteniment es paga a part des de 35 €/mes + IVA, amb una permanència mínima de 12 mesos."),
                     ("Necessito una factura del meu proveïdor actual?", "Només si canvies de proveïdor: la quota que pagues avui, que serveix per calcular el descompte, s’acredita amb una factura o un document equivalent. Per al teu primer web no cal factura ni proveïdor anterior."),
                 ]),
             ]),
@@ -502,25 +497,18 @@ INTERFAZ_CA = {
     "Envío no confirmado": "Enviament no confirmat",
     # Ventana de la Fórmula Banteq
     "Tu web, nueva o renovada.": "El teu web, nou o renovat.",
-    "Si aún no tienes web, tu primera web informativa sencilla también es gratis al contratar el mantenimiento, desde 35 €/mes + IVA, sin factura previa. Una web a medida, con tienda, reservas o integraciones, tiene presupuesto propio.": "Si encara no tens web, el teu primer web informatiu senzill també és gratuït si ens en contractes el manteniment, des de 35 €/mes + IVA, sense factura prèvia. Un web a mida, amb botiga, reserves o integracions, té pressupost propi.",
+    "Desarrollo gratis con dos clientes.": "Desenvolupament de franc amb dos clients.",
     "¿No tienes web? Pide tu primera web": "No tens web? Demana el teu primer web (en castellà)",
-    "Tú solo contratas su mantenimiento.": "Tu només en contractes el manteniment.",
-    C.FORMULA_FRASE: FORMULA_FRASE,
-    "de desarrollo en tu web informativa": "de desenvolupament al teu web informatiu",
-    "menos que tu cuota actual": "menys que la teva quota actual",
+    "con dos clientes que contraten en 12 meses": "amb dos clients que contractin en 12 mesos",
     "hasta": "fins a",
-    "de ahorro al mes": "d'estalvi al mes",
-    "Pedir mi propuesta": "Demanar la meva proposta",
-    "Nos dices cuánto pagas hoy": "Ens dius quant pagues avui",
-    "por el mantenimiento de tu web.": "pel manteniment del teu web.",
-    "En menos de 48 h": "En menys de 48 h",
-    "te enviamos la propuesta de tu web remodelada y la oferta de mantenimiento.": "t'enviem la proposta del teu web remodelat i l'oferta de manteniment.",
-    "Si te convence,": "Si et convenç,",
-    "dejamos por escrito qué incluye y renovamos tu web.": "deixem per escrit què inclou i renovem el teu web.",
+    "de descuento al cambiar de proveedor": "de descompte en canviar de proveïdor",
+    "de ahorro al mes": "d’estalvi al mes",
+    "Ya tengo web. Comparar cuotas": "Ja tinc web. Compara quotes",
+    "¿Ya tienes web?": "Ja tens web?",
+    "Compara tu cuota actual. Para tu primera web no necesitas factura previa.": "Compara la teva quota actual. Per al teu primer web no et cal cap factura prèvia.",
+    C.FORMULA_FRASE: FORMULA_FRASE,
     C.FORMULA_NOTA: FORMULA_NOTA,
     "Condiciones completas": "Condicions completes",
-    "Pide tu propuesta": "Demana la teva proposta",
-    "Cuatro datos y te respondemos en menos de 48 h.": "Quatre dades i et responem en menys de 48 h.",
     "Tu web actual": "El teu web actual",
     "¿Cuánto pagas al mes por el mantenimiento de tu web? (sin IVA)": "Quant pagues al mes pel manteniment del teu web? (sense IVA)",
     "¿Por dónde te enviamos la propuesta?": "Per on t'enviem la proposta?",

@@ -104,7 +104,7 @@ NECESIDADES = [
 # ve la oferta vigente y llega a /mantenimiento-web (banteq-i18n la lleva a /ca/manteniment-web y
 # /en/web-maintenance). Condiciones en el aviso legal, apartado 5: no ampliarlas aquí.
 # (sello, texto, texto del enlace, destino)
-OFERTA = ("Fórmula Banteq", "Tengas web o no, te hacemos gratis una web informativa sencilla al contratar el mantenimiento, desde 35 €/mes + IVA: rediseñamos la tuya o creamos la primera.", "Ver precios del mantenimiento web", "/mantenimiento-web")
+OFERTA = ("Fórmula Banteq", "Creamos o rediseñamos tu web informativa. Si en el primer año dos negocios que nos recomiendes contratan un servicio, el desarrollo es gratis. Con uno cuesta 100 € y sin ninguno, 200 €. Mantenimiento desde 35 €/mes, mínimo 12 meses. Precios sin IVA.", "Ver condiciones de la oferta", "/mantenimiento-web")
 
 # Ejemplos por sector: solo casos y páginas que ya existen (sin páginas nuevas ni clientes inventados).
 SECTORES = ("Ejemplos por sector:", [
