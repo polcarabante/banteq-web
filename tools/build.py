@@ -2330,28 +2330,6 @@ def apply_software_home():
     S[INDEX] = S[INDEX].replace(marker, section + marker)
 
 
-def apply_necesidades_home():
-    """Selector de necesidades (tools/necesidades.py) justo después del hero, como una sección más
-    entre el hero y «Quiénes somos». Mismo HTML en el módulo (dangerouslySetInnerHTML: React no lo
-    toca al hidratar) y en el HTML inicial, para que no cambie al hidratar. No toca el hero (la B ni
-    la tira de logos) ni «Quiénes somos». Va después de reorder_sections_* (que exigen que las
-    secciones de la plantilla sean hermanas contiguas)."""
-    import necesidades
-    seccion = necesidades.seccion_html()
-    atributos = 'class="bq-nc" id="por-donde-empezar" aria-labelledby="bq-nc-titulo"'
-    t = S[HOME_MOD]
-    i = t.find("h(`section`,{className:`framer-mpj3x2`,\"data-framer-name\":`About Section`")
-    assert i > 0 and t.count("\"data-framer-name\":`About Section`") == 1, "no se encuentra «Quiénes somos» en el módulo de la home"
-    assert t[i - 1] == ",", "«Quiénes somos» ya no es hermana del hero"
-    S[HOME_MOD] = (t[:i] + "g(`section`,{className:`bq-nc`,id:`por-donde-empezar`,\"aria-labelledby\":`bq-nc-titulo`,"
-                   "dangerouslySetInnerHTML:{__html:`" + seccion + "`}}),") + t[i:]
-    h = S[INDEX]
-    j = h.find('<section class="framer-mpj3x2" data-framer-name="About Section"')
-    assert j > 0 and h.count('data-framer-name="About Section"') == 1
-    assert h[:j].endswith("</section>"), "«Quiénes somos» ya no va justo después del hero en el HTML"
-    S[INDEX] = h[:j] + f"<section {atributos}>{seccion}</section>" + h[j:]
-
-
 CONTACTO_ID = "mow46yhcP"  # página /contacto de la plantilla
 
 
@@ -3222,7 +3200,6 @@ def main():
     apply_project_links()
     apply_formula_home()
     apply_demos_home()
-    apply_necesidades_home()
     apply_software_home()
     remove_contact_page()
     apply_alts()

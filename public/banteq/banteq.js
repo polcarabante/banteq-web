@@ -531,18 +531,6 @@
     io.observe(g);
   });
 
-  // Selector de necesidades de la portada (tools/necesidades.py): las maquetas de antes/después solo
-  // se animan mientras están en pantalla o cerca (clase bq-nc-vista; el movimiento es CSS de opacidad
-  // y desplazamiento). Sin JavaScript, sin IntersectionObserver o con «reducir movimiento» se queda
-  // el estado final, quieto.
-  const ioNecesidades = "IntersectionObserver" in window && new IntersectionObserver((entradas) => {
-    for (const e of entradas) e.target.classList.toggle("bq-nc-vista", e.isIntersecting && !reduceMotion.matches);
-  }, { rootMargin: "80px 0px" });
-  const montarNecesidades = () => document.querySelectorAll(".bq-nc-prueba:not([data-bq-listo])").forEach((p) => {
-    p.dataset.bqListo = "1";
-    if (ioNecesidades) ioNecesidades.observe(p);
-  });
-
   // ---------------------------------------------------------------------------------------------
   // Formulario de contacto: el cliente elige cómo prefiere que le contactemos, WhatsApp (por
   // defecto) o correo, y solo tiene que dar ese dato. El formulario es el de Framer; aquí se le
@@ -836,7 +824,6 @@
     let forms = false;
     let cards = false;
     let demos = false;
-    let necesidades = false;
     for (const mutation of mutations) {
       for (const node of mutation.addedNodes) {
         if (node.nodeType !== 1) continue;
@@ -846,10 +833,8 @@
         forms = forms || node.tagName === "FORM" || !!node.querySelector("form");
         cards = cards || (!!DEMO_IMG && (node.matches(DEMO_IMG) || !!node.querySelector(DEMO_IMG)));
         demos = demos || node.classList.contains("bq-demos") || !!node.querySelector(".bq-dm-video");
-        necesidades = necesidades || node.classList.contains("bq-nc") || !!node.querySelector(".bq-nc-prueba");
       }
     }
-    if (necesidades) montarNecesidades();
     if (forms) scanForms();
     if (cards) scanDemos();
     if (demos) {
@@ -861,7 +846,6 @@
   scanDemos();
   montarDemos();
   montarGarantia();
-  montarNecesidades();
 
   setInterval(scanTickers, 1500);
   window.addEventListener("load", scanTickers);
@@ -1673,20 +1657,11 @@
   document.addEventListener(
     "click",
     (event) => {
-      const link = event.target.closest && event.target.closest('a[href$="#formula-banteq"], a[href$="#hablemos"], a[href$="#por-donde-empezar"]');
+      const link = event.target.closest && event.target.closest('a[href$="#formula-banteq"], a[href$="#hablemos"]');
       if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const url = new URL(link.href, window.location.href);
       if (url.origin !== window.location.origin) return;
-      if (url.hash === "#por-donde-empezar") {
-        // «Ver servicios» de la portada: el selector de tres necesidades de la misma página. Framer
-        // escribe «./#por-donde-empezar», que en /ca y /en llevaría a la portada en castellano.
-        const selector = document.getElementById("por-donde-empezar");
-        if (!selector) return;
-        event.preventDefault();
-        event.stopPropagation();
-        selector.scrollIntoView({ behavior: reduceMotion.matches ? "auto" : "smooth", block: "start" });
-        history.replaceState(history.state, "", window.location.pathname + window.location.search + "#por-donde-empezar");
-      } else if (url.hash === "#formula-banteq") {
+      if (url.hash === "#formula-banteq") {
         event.preventDefault();
         event.stopPropagation();
         abrirFormula(link);

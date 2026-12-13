@@ -7,7 +7,7 @@ página (el teléfono solo está allí, nunca en el HTML ni en el JS público). 
 
 - Las páginas escritas a mano en catalán/inglés (contenido_ca.py, contenido_en.py,
   servicio_software.py) usan directamente la ruta de su idioma.
-- La portada (selector de necesidades) se genera una vez en castellano: en /ca y /en,
+- La portada se genera una vez en castellano: en /ca y /en,
   banteq-i18n.js reescribe cada href con pares_ruta() (build.py lo añade a «enlaces») y build.py
   hace el mismo cambio en las instantáneas prerenderizadas.
 - Cuántas veces se usa cada enlace: tools/whatsapp_clics.py (registros del CDN de Vercel, sin rastreo).
