@@ -377,3 +377,6 @@ TABLA = [
     ("Australia (+61)", "Austràlia (+61)", "Australia (+61)"),
     ("Nueva Zelanda (+64)", "Nova Zelanda (+64)", "New Zealand (+64)"),
 ]
+
+from software_home import TABLA as SOFTWARE_HOME
+TABLA.extend(SOFTWARE_HOME)

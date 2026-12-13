@@ -125,6 +125,8 @@ _ETIQUETAS = [
 def _numerar(etiquetas):
     out, n = [], 0
     for original, nombre, seccion in etiquetas:
+        if seccion == "Case Studies Section":
+            n += 1  # Software a medida, insertada después de desarrollo web.
         n += seccion not in SECCIONES_OCULTAS
         out.append((original, (f"{n:03d}", nombre)))
     return out

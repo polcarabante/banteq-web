@@ -2314,6 +2314,22 @@ def apply_demos_home():
     S[INDEX] = h[:s] + f'<div class="bq-demos">{contenido}</div>' + h[e:]
 
 
+def apply_software_home():
+    """Inserta el caso de software entre desarrollo y proyectos en HTML y React."""
+    from software_home import interior
+    content = interior()
+    assert "`" not in content and "$" not in content
+    marker = 'g(`section`,{className:`framer-r6pi1`,'
+    section = ('g(`section`,{className:`bqs`,id:`software-a-medida`,"aria-labelledby":`bqs-title`,'
+               'dangerouslySetInnerHTML:{__html:`' + content + '`}}),')
+    assert S[HOME_MOD].count(marker) == 1
+    S[HOME_MOD] = S[HOME_MOD].replace(marker, section + marker)
+    marker = '<section class="framer-r6pi1"'
+    assert S[INDEX].count(marker) == 1
+    section = '<section class="bqs" id="software-a-medida" aria-labelledby="bqs-title">' + content + '</section>'
+    S[INDEX] = S[INDEX].replace(marker, section + marker)
+
+
 def apply_necesidades_home():
     """Selector de necesidades (tools/necesidades.py) justo después del hero, como una sección más
     entre el hero y «Quiénes somos». Mismo HTML en el módulo (dangerouslySetInnerHTML: React no lo
@@ -3207,6 +3223,7 @@ def main():
     apply_formula_home()
     apply_demos_home()
     apply_necesidades_home()
+    apply_software_home()
     remove_contact_page()
     apply_alts()
     for rel in html_pages():
