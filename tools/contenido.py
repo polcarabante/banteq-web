@@ -30,7 +30,7 @@ MOSTRAR_POR_QUE_BANTEQ = False
 META_TITLE = "Web gratis con recomendaciones y automatización | Banteq"
 # Descripción para buscadores y redes (home y páginas sin una propia). Texto fijado por Banteq: no
 # menciona Copilot ni FUNDAE, que ya no se ofrecen (MOSTRAR_COPILOT_FUNDAE no la cambia).
-META_DESCRIPTION = "Creamos tu web desde cero o la rediseñamos gratis si dos negocios recomendados contratan en un año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses."
+META_DESCRIPTION = "Web nueva o rediseño gratis si dos negocios que recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia."
 
 # Identidad en buscadores (tools/build.py → apply_seo): dominio canónico, sin www ni barra final, y
 # nombre del sitio para Google (el que muestra encima de la URL en los resultados).
@@ -160,7 +160,7 @@ HOME = [
     ("\"Intelligent Automation for Modern Teams\"", "\"Tu web puede salirte gratis\""),
     (
         "We build AI-powered automation systems that eliminate manual work, reduce costs, and multiply your business performance.",
-        "La creamos desde cero o la rediseñamos. Desarrollo gratis si dos negocios que nos recomiendes contratan en un año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.",
+        "La creamos desde cero o la rediseñamos. Desarrollo gratis si dos negocios que nos recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
     ),
     ("Work with Us", "Quiero mi web"),
     # About: ticker
@@ -717,13 +717,13 @@ for _actual, _nuevo, _ahorro in FORMULA_EJEMPLOS:
 FORMULA_BOTON = ("Fórmula Banteq", "Ver oferta", " de web por recomendaciones")
 
 # Frase comercial (la fijó Pol) y nota breve; se usan en /desarrollo-web y en la ventana (banteq.js).
-FORMULA_FRASE = "Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Mantenimiento desde 35 €/mes, mínimo 12 meses. Precios sin IVA."
+FORMULA_FRASE = "Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA."
 FORMULA_NOTA = "Desde el tercer cliente que contrate por recomendación tuya, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Incluimos un formulario de contacto. Tiendas, reservas e integraciones se presupuestan aparte."
 
 # Aviso legal, apartado 5 (entre «4. Propiedad intelectual» y «6. Datos de contacto»).
 # Bloques: ("p", texto) · ("ul", [texto, …]) · ("h", subtítulo) · ("tabla", cabeceras, filas).
 CONDICIONES_FORMULA = ("5. Condiciones de la Fórmula Banteq", [
-    ("p", "La Fórmula Banteq permite a empresas y autónomos crear una web informativa desde cero o rediseñar la que ya tienen. Requiere contratar el mantenimiento con Banteq desde 35 € al mes más IVA, con una permanencia mínima de 12 meses."),
+    ("p", "La Fórmula Banteq permite a empresas y autónomos crear una web informativa desde cero o rediseñar la que ya tienen. Requiere contratar el mantenimiento con Banteq por una cuota mínima de 35 € al mes más IVA, con una permanencia mínima de 12 meses."),
     ("h", "Cómo conseguir el desarrollo web gratis"),
     ("p", "El precio inicial del desarrollo o rediseño es de 200 € más IVA. Descontamos 100 € por cada uno de los dos primeros clientes nuevos que contraten algún servicio de Banteq por recomendación tuya en los primeros 12 meses de tu contrato. Una presentación sin contratación no cuenta."),
     ("ul", [
@@ -1149,11 +1149,11 @@ SERVICIOS = [
         "principal": True,
         "nombre": "Desarrollo web a medida",
         "title": "Web gratis para pymes con dos recomendaciones | Banteq",
-        "descripcion": "Creamos o rediseñamos tu web informativa gratis si dos negocios recomendados contratan en el primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.",
+        "descripcion": "Web o rediseño gratis si dos negocios recomendados contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
         "h1": "Tu web puede salirte gratis, nueva o rediseñada",
         "subtitulo": "Creamos tu página web desde cero o renovamos la que tienes. El desarrollo de la web informativa te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses.",
         "intro": [
-            "El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Mantenimiento obligatorio desde 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.",
+            "El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Cuota mínima de mantenimiento de 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.",
             "Diseñamos webs para pymes de Barcelona, Badalona, el Vallès y toda España. Cuéntanos qué ofreces y qué quieres que haga quien entra en tu web. Si ya tienes una, envíanos el enlace.",
             [("a", "Ver las condiciones del mantenimiento", "/mantenimiento-web"), " o ", ("a", "pedir mi primera web", "/desarrollo-web/cuestionario"), ". Para una tienda, reservas o integraciones, ", ("a", "pide presupuesto aparte", "#hablemos"), "."],
             ["Para ver cómo resolvimos dos encargos distintos, visita ", ("a", "la web industrial de Margon", "/proyectos/margon"), " o ", ("a", "los formularios de captación de RentUp Capital", "/proyectos/rentup-capital"), "."],
@@ -1204,7 +1204,7 @@ SERVICIOS = [
             ("Preguntas frecuentes", [
                 ("faq", [
                     ("¿Cuánto tarda Banteq en entregar una web informativa?", "Entregamos una web informativa en menos de una semana desde que acordamos el alcance y recibimos los materiales. Para una tienda online o una web con integraciones, concretamos el plazo en la propuesta."),
-                    ("¿Cuánto cuesta una web?", "Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. Mantenimiento desde 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte."),
+                    ("¿Cuánto cuesta una web?", "Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. Cuota mínima de mantenimiento de 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte."),
                     ("¿Qué incluye una primera fase del proyecto?", "Una primera fase habitual es una web informativa con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace si lo aceptas."),
                     ("¿Trabajáis con plantillas?", "Puedes elegir una plantilla visual de Lovable como punto de partida. Adaptamos el diseño, el contenido y las funciones a tu negocio."),
                     ("¿Podéis rediseñar la web que ya tenemos?", "Sí. Renovamos webs que se han quedado atrás: nueva imagen, mejor estructura y una experiencia pensada primero para el móvil."),
@@ -1225,9 +1225,9 @@ SERVICIOS = [
         "id": "bqSvMant1",
         "menu": "Mantenimiento web",
         "nombre": "Mantenimiento web para empresas",
-        "title": "Mantenimiento web desde 35 €/mes + IVA para pymes | Banteq",
-        "descripcion": "Mantenimiento web desde 35 €/mes + IVA, mínimo 12 meses. Desarrollo o rediseño gratis si dos negocios que recomiendes contratan en el primer año.",
-        "h1": "Mantenimiento web para pymes desde 35 €/mes + IVA",
+        "title": "Mantenimiento web · Cuota mínima de 35 €/mes + IVA | Banteq",
+        "descripcion": "Mantenimiento web con cuota mínima de 35 €/mes + IVA y permanencia de 12 meses. Web o rediseño gratis si dos negocios recomendados contratan en un año.",
+        "h1": "Mantenimiento web para pymes con cuota mínima de 35 €/mes + IVA",
         "subtitulo": "Con un mínimo de 12 meses de mantenimiento, el desarrollo de tu primera web informativa o su rediseño puede salirte gratis.",
         "intro": [
             "Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA.",
@@ -1260,7 +1260,7 @@ SERVICIOS = [
                 ("ul", [
                     "Si cambias de proveedor, la cuota actual debe poder acreditarse con una factura o un documento equivalente",
                     "Para tu primera web no hace falta factura ni proveedor anterior",
-                    "Mantenimiento desde 35 €/mes + IVA con una permanencia mínima de 12 meses",
+                    "Cuota mínima de mantenimiento de 35 €/mes + IVA con una permanencia mínima de 12 meses",
                     "Antes de empezar se especifica por escrito qué está incluido y qué tendría un coste adicional",
                     "No se realizan cargos adicionales sin tu autorización previa",
                 ]),
@@ -1271,10 +1271,10 @@ SERVICIOS = [
             ]),
             ("Preguntas frecuentes", [
                 ("faq", [
-                    ("¿Cuánto pago al mes por el mantenimiento web?", "Desde 35 €/mes + IVA. Si cambias de proveedor, se calcula a partir de lo que pagas hoy: un 25 % menos, con un descuento máximo de 50 €/mes y una cuota mínima de 35 €/mes; por ejemplo, de 100 €/mes pasas a 75 €/mes, y de 300 €/mes a 250 €/mes. Si hoy pagas 35 € o menos, o si es tu primera web, no hay descuento. Los importes son sin IVA."),
+                    ("¿Cuánto pago al mes por el mantenimiento web?", "La cuota mínima es de 35 €/mes + IVA. Si cambias de proveedor, se calcula a partir de lo que pagas hoy: un 25 % menos, con un descuento máximo de 50 €/mes y una cuota mínima de 35 €/mes; por ejemplo, de 100 €/mes pasas a 75 €/mes, y de 300 €/mes a 250 €/mes. Si hoy pagas 35 € o menos, o si es tu primera web, no hay descuento. Los importes son sin IVA."),
                     ("¿Qué incluye?", "La web informativa, sea un rediseño o tu primera web, es una web sencilla e informativa con diseño moderno adaptable a móviles, el contenido básico de tu empresa, tus servicios y tus datos de contacto, un formulario de contacto que funciona y una estructura y navegación básicas. Lo que incluye el mantenimiento se concreta por escrito en la propuesta. Las tiendas online, las reservas, las integraciones complejas, las animaciones personalizadas y los desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas."),
                     ("Ya tengo web: ¿cómo funciona?", "Si pagas el mantenimiento a otro proveedor, nos dices cuánto y lo acreditas con una factura o un documento equivalente. Revisamos tu web actual y te enviamos una propuesta con la cuota y, por escrito, lo que incluye el rediseño y lo que costaría aparte. Si la aceptas, rediseñamos la web y pasamos a encargarnos del mantenimiento; no hacemos cargos sin tu autorización."),
-                    ("¿Puedo conseguir mi primera web gratis?", "Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. No necesitas factura previa. El mantenimiento se paga aparte desde 35 €/mes + IVA, con una permanencia mínima de 12 meses."),
+                    ("¿Puedo conseguir mi primera web gratis?", "Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. No necesitas factura previa. El mantenimiento se paga aparte, con una cuota mínima de 35 €/mes + IVA, con una permanencia mínima de 12 meses."),
                     ("¿Necesito una factura de mi proveedor actual?", "Solo si cambias de proveedor: la cuota que pagas hoy, que sirve para calcular el descuento, se acredita con una factura o un documento equivalente. Para tu primera web no hace falta factura ni proveedor anterior."),
                 ]),
             ]),

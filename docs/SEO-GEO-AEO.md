@@ -6,7 +6,7 @@ Edición del 13 de diciembre de 2026 para banteq.com. Actúa como responsable de
 
 Consigue solicitudes cualificadas de empresas y autónomos de España, con foco en Barcelona, el Vallès y Cataluña. Ofrece una primera web o un rediseño y detecta qué trabajo manual sigue haciendo el negocio después de recibir una consulta. Mide los contratos y el margen que deja cada canal. Mantén visibles el software a medida y las automatizaciones como servicios independientes.
 
-La promesa principal es «Tu web puede salirte gratis». Explica a continuación «Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses». Añade el mantenimiento desde 35 €/mes + IVA durante un mínimo de 12 meses. El CTA «Quiero mi web» debe ofrecer una vía para quien empieza sin web y otra para quien ya tiene proveedor. Ninguna factura anterior es necesaria para una primera web.
+La promesa principal es «Tu web puede salirte gratis». Explica a continuación «Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses». Añade una cuota mínima de mantenimiento de 35 €/mes + IVA durante un mínimo de 12 meses. El CTA «Quiero mi web» debe ofrecer una vía para quien empieza sin web y otra para quien ya tiene proveedor. Ninguna factura anterior es necesaria para una primera web.
 
 Presenta el desglose de forma secundaria y legible junto a la oferta, enlazando a las condiciones de la Fórmula Banteq en /aviso-legal. Aplica la misma información al formulario, simulador, preguntas frecuentes, títulos, descripciones, documentos para asistentes y páginas en ES, CA y EN.
 

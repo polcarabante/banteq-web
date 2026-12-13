@@ -16,7 +16,7 @@ ZONA_FRASE = ("Som a Santa Perpètua de Mogoda (Barcelona) i treballem amb empre
               "en remot, de la resta d'Espanya.")
 _TANCAMENT = [ZONA_FRASE + " ", ("a", "Explica'ns el teu cas", "#hablemos"), " i et proposem un primer pas raonable."]
 
-FORMULA_FRASE = "Creem el teu web informatiu des de zero o redissenyem el que tens. El desenvolupament et surt de franc si dos clients nous contracten un servei per recomanació teva durant els primers 12 mesos. Amb un costa 100 € i sense cap, 200 €. Manteniment des de 35 €/mes, mínim 12 mesos. Preus sense IVA."
+FORMULA_FRASE = "Creem el teu web informatiu des de zero o redissenyem el que tens. El desenvolupament et surt de franc si dos clients nous contracten un servei per recomanació teva durant els primers 12 mesos. Amb un costa 100 € i sense cap, 200 €. Quota mínima de manteniment de 35 €/mes amb 12 mesos de permanència. Preus sense IVA."
 FORMULA_NOTA = "Des del tercer client que contracti un servei per recomanació teva, descomptem tres mesos de manteniment per cadascun, fins i tot després del primer any. Incloem un formulari de contacte. Les botigues, les reserves i les integracions es pressuposten a part."
 
 GARANTIA = {
@@ -304,11 +304,11 @@ SERVICIOS_CA = [
         "id": "bqCaWebM1",
         "nombre": "Desenvolupament web a mida",
         "title": "Web gratis per a pimes amb dues recomanacions | Banteq",
-        "descripcion": "Creem o redissenyem el teu web informatiu gratis si dos negocis recomanats contracten el primer any. Manteniment des de 35 €/mes + IVA, mínim 12 mesos.",
+        "descripcion": "Web nou o redisseny gratis si dos negocis recomanats contracten en un any. Quota mínima de manteniment de 35 €/mes + IVA amb 12 mesos de permanència.",
         "h1": "El primer web o el redisseny et pot sortir de franc",
         "subtitulo": "Creem la teva pàgina web des de zero o renovem la que tens. El desenvolupament del web informatiu et surt de franc si dos negocis que ens recomanis contracten un servei durant els teus primers 12 mesos.",
         "intro": [
-            "El desenvolupament costa 200 € sense contractacions, 100 € amb una i 0 € amb dues. Manteniment obligatori des de 35 €/mes durant un mínim de 12 mesos. Imports sense IVA.",
+            "El desenvolupament costa 200 € sense contractacions, 100 € amb una i 0 € amb dues. Quota mínima de manteniment de 35 €/mes durant un mínim de 12 mesos. Imports sense IVA.",
             "Dissenyem webs per a pimes de Barcelona, Badalona, el Vallès i tot Espanya. Explica’ns què ofereixes i què vols que faci qui entra al teu web. Si ja en tens un, envia’ns l’enllaç.",
             [("a", "Consulta les condicions del manteniment", "/ca/manteniment-web"), " o ", ("a", "demana el teu primer web", "/desarrollo-web/cuestionario"), " (en castellà). Per a una botiga, reserves o integracions, ", ("a", "demana pressupost a part", "#hablemos"), "."],
             ["Pots veure com vam resoldre dos encàrrecs diferents al ", ("a", "web industrial de Margon", "/proyectos/margon"), " i als ", ("a", "formularis de captació de RentUp Capital", "/proyectos/rentup-capital"), "."],
@@ -358,7 +358,7 @@ SERVICIOS_CA = [
             ("Preguntes freqüents", [
                 ("faq", [
                     ("Quant triga Banteq a lliurar un web informatiu?", "Lliurem un web informatiu en menys d’una setmana des que acordem l’abast del projecte i rebem els materials. Si necessites una botiga en línia o integracions amb altres eines, concretem el termini a la proposta."),
-                    ("Quant costa un web?", "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA. Manteniment des de 35 €/mes + IVA amb una permanència mínima de 12 mesos. Les botigues en línia, les reserves i les integracions es pressuposten a part."),
+                    ("Quant costa un web?", "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA. Quota mínima de manteniment de 35 €/mes + IVA amb una permanència mínima de 12 mesos. Les botigues en línia, les reserves i les integracions es pressuposten a part."),
                     ("Què inclou una primera fase del projecte?", "Una primera fase habitual és un web informatiu amb disseny adaptat a mòbils, el contingut bàsic de l’empresa i un formulari de contacte. El que ho excedeixi es pressuposta a part i només es fa si ho acceptes."),
                     ("Treballeu amb plantilles?", "Pots triar una plantilla visual de Lovable com a punt de partida. N’adaptem el disseny, els continguts i les funcions al teu negoci."),
                     ("Podeu redissenyar el web que ja tenim?", "Sí. Renovem webs que s'han quedat enrere: nova imatge, millor estructura i una experiència pensada primer per al mòbil."),
@@ -379,9 +379,9 @@ SERVICIOS_CA = [
         "es": "mantenimiento-web",
         "id": "bqCaMant1",
         "nombre": "Manteniment web per a empreses",
-        "title": "Manteniment web des de 35 €/mes + IVA per a pimes | Banteq",
-        "descripcion": "Manteniment web des de 35 €/mes + IVA, mínim 12 mesos. Desenvolupament o redisseny gratis si dos negocis que ens recomanis contracten el primer any.",
-        "h1": "Manteniment web per a pimes des de 35 €/mes + IVA",
+        "title": "Manteniment web per a pimes · Mínim 35 €/mes + IVA | Banteq",
+        "descripcion": "Manteniment web amb quota mínima de 35 €/mes + IVA i permanència de 12 mesos. Web o redisseny gratis si dos negocis recomanats contracten el primer any.",
+        "h1": "Manteniment web per a pimes amb quota mínima de 35 €/mes + IVA",
         "subtitulo": "Amb un mínim de 12 mesos de manteniment, el desenvolupament del teu primer web informatiu o el redisseny et pot sortir de franc.",
         "intro": [
             "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA.",
@@ -417,7 +417,7 @@ SERVICIOS_CA = [
                 ("ul", [
                     "Si canvies de proveïdor, la quota actual s’ha de poder acreditar amb una factura o un document equivalent",
                     "Per al teu primer web no cal factura ni proveïdor anterior",
-                    "Manteniment des de 35 €/mes + IVA amb una permanència mínima de 12 mesos",
+                    "Quota mínima de manteniment de 35 €/mes + IVA amb una permanència mínima de 12 mesos",
                     "Abans de començar s'especifica per escrit què està inclòs i què tindria un cost addicional",
                     "No es fan càrrecs addicionals sense la teva autorització prèvia",
                 ]),
@@ -428,10 +428,10 @@ SERVICIOS_CA = [
             ]),
             ("Preguntes freqüents", [
                 ("faq", [
-                    ("Quant pago al mes pel manteniment web?", "Des de 35 €/mes + IVA. Si canvies de proveïdor, es calcula a partir del que pagues avui: un 25 % menys, amb un descompte màxim de 50 €/mes i una quota mínima de 35 €/mes; per exemple, de 100 €/mes passes a 75 €/mes, i de 300 €/mes a 250 €/mes. Si avui pagues 35 € o menys, o si és el teu primer web, no hi ha descompte. Els imports són sense IVA."),
+                    ("Quant pago al mes pel manteniment web?", "La quota mínima és de 35 €/mes + IVA. Si canvies de proveïdor, es calcula a partir del que pagues avui: un 25 % menys, amb un descompte màxim de 50 €/mes i una quota mínima de 35 €/mes; per exemple, de 100 €/mes passes a 75 €/mes, i de 300 €/mes a 250 €/mes. Si avui pagues 35 € o menys, o si és el teu primer web, no hi ha descompte. Els imports són sense IVA."),
                     ("Què inclou?", "El web informatiu, tant si és un redisseny com el teu primer web, és un web senzill i informatiu amb disseny modern adaptable a mòbils, el contingut bàsic de la teva empresa, els teus serveis i les dades de contacte, un formulari de contacte que funciona i una estructura i navegació bàsiques. El que inclou el manteniment es concreta per escrit a la proposta. Les botigues en línia, les reserves, les integracions complexes, les animacions personalitzades i els desenvolupaments avançats es pressuposten a part i només es fan si els acceptes."),
                     ("Ja tinc web: com funciona?", "Si pagues el manteniment a un altre proveïdor, ens dius quant i ho acredites amb una factura o un document equivalent. Revisem el teu web actual i t’enviem una proposta amb la quota i, per escrit, el que inclou el redisseny i el que costaria a part. Si l’acceptes, redissenyem el web i passem a encarregar-nos del manteniment; no fem cap càrrec sense la teva autorització."),
-                    ("Puc aconseguir el primer web de franc?", "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA. No cal cap factura prèvia. El manteniment es paga a part des de 35 €/mes + IVA, amb una permanència mínima de 12 mesos."),
+                    ("Puc aconseguir el primer web de franc?", "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA. No cal cap factura prèvia. El manteniment es paga a part, amb una quota mínima de 35 €/mes + IVA, amb una permanència mínima de 12 mesos."),
                     ("Necessito una factura del meu proveïdor actual?", "Només si canvies de proveïdor: la quota que pagues avui, que serveix per calcular el descompte, s’acredita amb una factura o un document equivalent. Per al teu primer web no cal factura ni proveïdor anterior."),
                 ]),
             ]),

@@ -448,7 +448,7 @@ Idioma: es
 
 Creamos tu página web desde cero o renovamos la que tienes. El desarrollo de la web informativa te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses.
 
-El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Mantenimiento obligatorio desde 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.
+El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Cuota mínima de mantenimiento de 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.
 
 Diseñamos webs para pymes de Barcelona, Badalona, el Vallès y toda España. Cuéntanos qué ofreces y qué quieres que haga quien entra en tu web. Si ya tienes una, envíanos el enlace.
 
@@ -470,7 +470,7 @@ Antes de pedir presupuesto, puedes usar nuestra [guía para pedir presupuesto de
 
 #### Cómo conseguir el desarrollo web gratis por recomendaciones
 
-Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Mantenimiento desde 35 €/mes, mínimo 12 meses. Precios sin IVA.
+Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA.
 
 Desde el tercer cliente que contrate por recomendación tuya, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Incluimos un formulario de contacto. Tiendas, reservas e integraciones se presupuestan aparte. [Condiciones completas](https://banteq.com/aviso-legal).
 
@@ -514,7 +514,7 @@ Entregamos una web informativa en menos de una semana desde que acordamos el alc
 
 **¿Cuánto cuesta una web?**
 
-Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. Mantenimiento desde 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte.
+Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. Cuota mínima de mantenimiento de 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte.
 
 **¿Qué incluye una primera fase del proyecto?**
 
@@ -548,7 +548,7 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 También te puede interesar: [mantenimiento web para empresas](https://banteq.com/mantenimiento-web) y [automatización de procesos](https://banteq.com/automatizacion-procesos).
 
-### Mantenimiento web para pymes desde 35 €/mes + IVA
+### Mantenimiento web para pymes con cuota mínima de 35 €/mes + IVA
 
 URL: https://banteq.com/mantenimiento-web
 Actualizado: 2026-12-13
@@ -597,7 +597,7 @@ Las tiendas online, los sistemas de reservas, las integraciones complejas, las a
 
 - Si cambias de proveedor, la cuota actual debe poder acreditarse con una factura o un documento equivalente
 - Para tu primera web no hace falta factura ni proveedor anterior
-- Mantenimiento desde 35 €/mes + IVA con una permanencia mínima de 12 meses
+- Cuota mínima de mantenimiento de 35 €/mes + IVA con una permanencia mínima de 12 meses
 - Antes de empezar se especifica por escrito qué está incluido y qué tendría un coste adicional
 - No se realizan cargos adicionales sin tu autorización previa
 
@@ -611,7 +611,7 @@ Para pedir tu primera web, [rellena el cuestionario de desarrollo web](https://b
 
 **¿Cuánto pago al mes por el mantenimiento web?**
 
-Desde 35 €/mes + IVA. Si cambias de proveedor, se calcula a partir de lo que pagas hoy: un 25 % menos, con un descuento máximo de 50 €/mes y una cuota mínima de 35 €/mes; por ejemplo, de 100 €/mes pasas a 75 €/mes, y de 300 €/mes a 250 €/mes. Si hoy pagas 35 € o menos, o si es tu primera web, no hay descuento. Los importes son sin IVA.
+La cuota mínima es de 35 €/mes + IVA. Si cambias de proveedor, se calcula a partir de lo que pagas hoy: un 25 % menos, con un descuento máximo de 50 €/mes y una cuota mínima de 35 €/mes; por ejemplo, de 100 €/mes pasas a 75 €/mes, y de 300 €/mes a 250 €/mes. Si hoy pagas 35 € o menos, o si es tu primera web, no hay descuento. Los importes son sin IVA.
 
 **¿Qué incluye?**
 
@@ -623,7 +623,7 @@ Si pagas el mantenimiento a otro proveedor, nos dices cuánto y lo acreditas con
 
 **¿Puedo conseguir mi primera web gratis?**
 
-Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. No necesitas factura previa. El mantenimiento se paga aparte desde 35 €/mes + IVA, con una permanencia mínima de 12 meses.
+Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. No necesitas factura previa. El mantenimiento se paga aparte, con una cuota mínima de 35 €/mes + IVA, con una permanencia mínima de 12 meses.
 
 **¿Necesito una factura de mi proveedor actual?**
 

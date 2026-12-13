@@ -16,7 +16,7 @@ ZONA_FRASE = ("We are based in Santa Perpètua de Mogoda (Barcelona) and work wi
               "remotely, the rest of Spain.")
 _TANCAMENT = [ZONA_FRASE + " ", ("a", "Tell us about your case", "#hablemos"), " and we'll suggest a sensible first step."]
 
-FORMULA_FRASE = "We build your first informational website or redesign your current one. Development is free if two new clients you refer buy a service within your first 12 months. It costs €100 with one such client and €200 with none. Maintenance starts at €35/month for a minimum of 12 months. Prices exclude VAT."
+FORMULA_FRASE = "We build your first informational website or redesign your current one. Development is free if two new clients you refer buy a service within your first 12 months. It costs €100 with one such client and €200 with none. Minimum maintenance fee of €35/month for a minimum of 12 months. Prices exclude VAT."
 FORMULA_NOTA = "From your third successful referral onwards, you get three months off maintenance for each new paying client, even after the first year. A contact form is included. Online shops, bookings and integrations are quoted separately."
 
 GARANTIA = {
@@ -370,11 +370,11 @@ SERVICIOS_EN = [
         "id": "bqEnWebM1",
         "nombre": "Custom web development",
         "title": "Free website design with two successful referrals | Banteq",
-        "descripcion": "Get a free business website or redesign if two businesses you refer buy a service in your first year. Maintenance from €35/month + VAT for at least 12 months.",
+        "descripcion": "Get a free business website or redesign if two businesses you refer hire us in year one. Minimum maintenance fee of €35/month + VAT for at least 12 months.",
         "h1": "Get a new website or redesign for free with two successful referrals",
         "subtitulo": "We build your first informational website from scratch or redesign your existing site. Development is free if two businesses you refer buy a service from us in your first 12 months.",
         "intro": [
-            "Development costs €200 with no successful referrals, €100 with one and €0 with two. Maintenance starts at €35/month with a 12-month minimum commitment. Prices exclude VAT.",
+            "Development costs €200 with no successful referrals, €100 with one and €0 with two. Minimum maintenance fee of €35/month with a 12-month minimum commitment. Prices exclude VAT.",
             "We design websites for small businesses in Barcelona, Badalona, the Vallès and across Spain. Tell us what you offer and what you want visitors to do. If you have a website, send us the link.",
             [("a", "See maintenance terms", "/en/web-maintenance"), " or ", ("a", "request your first website", "/desarrollo-web/cuestionario"), " (in Spanish). For a shop, bookings or integrations, ", ("a", "request a separate quote", "#hablemos"), "."],
             ["In the questionnaire, choose a design reference, describe your services and tell us what visitors need to do, such as book an appointment or request a quote."],
@@ -423,7 +423,7 @@ SERVICIOS_EN = [
             ("Frequently asked questions", [
                 ("faq", [
                     ("How long does Banteq take to deliver an informational website?", "We deliver an informational website in under a week once we agree on the scope and receive the materials. For an online store or a website with integrations, we confirm the delivery date in the proposal."),
-                    ("How much does a website cost?", "Development costs €0 if two businesses you refer buy a service in your first 12 months, €100 with one successful referral and €200 with none. Prices exclude VAT. Maintenance from €35/month + VAT with a 12-month minimum commitment. We quote separately for shops, booking systems and integrations."),
+                    ("How much does a website cost?", "Development costs €0 if two businesses you refer buy a service in your first 12 months, €100 with one successful referral and €200 with none. Prices exclude VAT. Minimum maintenance fee of €35/month + VAT with a 12-month minimum commitment. We quote separately for shops, booking systems and integrations."),
                     ("What does a first phase of the project include?", "A typical first phase is an informational website with a mobile-friendly design, the company's basic content and a contact form. Anything beyond that is quoted separately and only done if you accept it."),
                     ("Do you work with templates?", "You can choose a Lovable template as a visual starting point. We adapt the design, content and features to your business."),
                     ("Can you redesign the website we already have?", "Yes. We renew websites that have fallen behind: a new look, better structure and an experience designed mobile-first."),
@@ -444,9 +444,9 @@ SERVICIOS_EN = [
         "es": "mantenimiento-web",
         "id": "bqEnMant1",
         "nombre": "Web maintenance for businesses",
-        "title": "Website maintenance from €35/month + VAT | Banteq",
-        "descripcion": "Web maintenance from €35/month + VAT for at least 12 months. Free development or redesign if two businesses you refer buy a service in your first year.",
-        "h1": "Website maintenance for small businesses from €35/month + VAT",
+        "title": "Website maintenance · Minimum €35/month + VAT | Banteq",
+        "descripcion": "Minimum web maintenance fee of €35/month + VAT for at least 12 months. Free development or redesign if two businesses you refer hire us in year one.",
+        "h1": "Website maintenance for small businesses · Minimum €35/month + VAT",
         "subtitulo": "With a minimum of 12 months of maintenance, you can get your first informational site built or your existing site redesigned for free.",
         "intro": [
             "Development costs €0 if two businesses you refer buy a service in your first 12 months, €100 with one successful referral and €200 with none. Prices exclude VAT.",
@@ -482,7 +482,7 @@ SERVICIOS_EN = [
                 ("ul", [
                     "If you are switching provider, your current fee must be verifiable with an invoice or an equivalent document",
                     "For your first website, no invoice or previous provider is needed",
-                    "Maintenance from €35/month + VAT with a 12-month minimum commitment",
+                    "Minimum maintenance fee of €35/month + VAT with a 12-month minimum commitment",
                     "Before starting, what is included and what would carry an extra cost is specified in writing",
                     "No additional charges are made without your prior authorisation",
                 ]),
@@ -493,10 +493,10 @@ SERVICIOS_EN = [
             ]),
             ("Frequently asked questions", [
                 ("faq", [
-                    ("How much do I pay per month for web maintenance?", "From €35/month + VAT. If you are switching provider, it is calculated from what you pay today: 25% less, with a maximum discount of €50/month and a minimum fee of €35/month; for example, €100/month becomes €75/month, and €300/month becomes €250/month. If you pay €35 or less today, or it is your first website, there is no discount. Amounts exclude VAT."),
+                    ("How much do I pay per month for web maintenance?", "The minimum fee is €35/month + VAT. If you are switching provider, it is calculated from what you pay today: 25% less, with a maximum discount of €50/month and a minimum fee of €35/month; for example, €100/month becomes €75/month, and €300/month becomes €250/month. If you pay €35 or less today, or it is your first website, there is no discount. Amounts exclude VAT."),
                     ("What is included?", "The informational website, whether a redesign or your first site, is a simple informational website with a modern mobile-friendly design, basic content about your company, services and contact details, a working contact form, and basic structure and navigation. What maintenance includes is set out in writing in the proposal. Online shops, booking systems, complex integrations, custom animations and advanced developments are quoted separately and only carried out if you accept them."),
                     ("I already have a website: how does it work?", "If you pay another provider for maintenance, you tell us how much and show it with an invoice or an equivalent document. We review your current website and send you a proposal with the fee and, in writing, what the redesign includes and what would cost extra. If you accept, we redesign the website and take over its maintenance; we make no charges without your authorisation."),
-                    ("Can I get my first website for free?", "Development costs €0 if two businesses you refer buy a service in your first 12 months, €100 with one successful referral and €200 with none. Prices exclude VAT. You do not need a previous invoice. Maintenance is charged separately from €35/month + VAT with a 12-month minimum commitment."),
+                    ("Can I get my first website for free?", "Development costs €0 if two businesses you refer buy a service in your first 12 months, €100 with one successful referral and €200 with none. Prices exclude VAT. You do not need a previous invoice. Maintenance is charged separately at a minimum of €35/month + VAT with a 12-month minimum commitment."),
                     ("Do I need an invoice from my current provider?", "Only if you are switching provider: the fee you pay today, which is used to calculate the discount, is verified with an invoice or an equivalent document. For your first website, no invoice or previous provider is needed."),
                 ]),
             ]),

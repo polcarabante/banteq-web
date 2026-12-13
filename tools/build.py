@@ -2733,17 +2733,17 @@ def structured_data(rel, titulo="", descripcion=""):
 HOME_SHARE = {
     "index.html": (
         "es", "Web gratis con recomendaciones y automatización | Banteq",
-        "Creamos tu web desde cero o la rediseñamos gratis si dos negocios recomendados contratan en un año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.",
+        "Web nueva o rediseño gratis si dos negocios que recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
         TS.TEXTOS["es"]["alt"],
     ),
     "ca/index.html": (
         "ca", "Web gratuït amb recomanacions i automatització | Banteq",
-        "Creem el teu web o el redissenyem de franc si dos negocis recomanats contracten en un any. Manteniment des de 35 €/mes + IVA, mínim 12 mesos.",
+        "Web o redisseny de franc si dos negocis recomanats contracten en un any. Quota mínima de manteniment de 35 €/mes + IVA amb 12 mesos de permanència.",
         TS.TEXTOS["ca"]["alt"],
     ),
     "en/index.html": (
         "en", "Free web design with referrals and SME automation | Banteq",
-        "Get a new website or redesign free if two businesses you refer hire us in year one. Maintenance from €35/month + VAT for at least 12 months.",
+        "Get a new website or redesign free if two businesses you refer hire us in year one. Minimum maintenance fee of €35/month + VAT for at least 12 months.",
         TS.TEXTOS["en"]["alt"],
     ),
 }

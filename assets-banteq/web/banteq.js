@@ -742,7 +742,7 @@
       link.style.cssText = "padding:12px 18px;white-space:normal;text-align:center";
       link.textContent = "¿No tienes web? Pide tu primera web";
       const note = document.createElement("span");
-      note.textContent = "Desarrollo gratis si dos clientes que nos recomiendes contratan en 12 meses. Con uno, 100 €. Sin ninguno, 200 €. Mantenimiento desde 35 €/mes, mínimo 12 meses. Precios sin IVA.";
+      note.textContent = "Desarrollo gratis si dos clientes que nos recomiendes contratan en 12 meses. Con uno, 100 €. Sin ninguno, 200 €. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA.";
       note.style.cssText = "font:15px/1.45 Geist,sans-serif;color:inherit;max-width:36em;text-align:center";
       entry.style.flexWrap = "wrap";
       entry.style.alignItems = "center";
@@ -887,7 +887,7 @@
     '<section class="bq-fx-oferta">' +
     '<p class="bq-fx-sello">Fórmula Banteq</p>' +
     '<h2 class="bq-fx-titulo" id="bq-fx-titulo">Tu web, nueva o renovada. <span>Desarrollo gratis con dos clientes.</span></h2>' +
-    '<p class="bq-fx-intro">Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Mantenimiento desde 35 €/mes, mínimo 12 meses. Precios sin IVA.</p>' +
+    '<p class="bq-fx-intro">Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA.</p>' +
     '<a href="/desarrollo-web/cuestionario" style="display:inline-block;margin-top:16px;align-self:start;border-radius:2em;background:#d5e2ff;color:#10141d;padding:10px 16px;text-decoration:none;font-weight:650">¿No tienes web? Pide tu primera web</a>' +
     '<ul class="bq-fx-cifras">' +
     '<li><strong>0 €</strong><span>con dos clientes que contraten en 12 meses</span></li>' +
