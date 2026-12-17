@@ -263,7 +263,7 @@ def demo_reservas():
 
 DEMOS = [demo_facturas, demo_asistente, demo_crm, demo_informes, demo_seguimiento, demo_reservas]
 
-SUBTITULO = "No son ideas genéricas: así se ve una automatización trabajando en una empresa como la tuya."
+SUBTITULO = "Prueba cómo se confirma una reserva por WhatsApp, se guarda un contacto en el CRM o se registra una factura."
 NOTA = "Demostraciones con datos de ejemplo."
 
 

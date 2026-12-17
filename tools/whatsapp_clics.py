@@ -44,7 +44,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from whatsapp import RUTAS  # noqa: E402
+from whatsapp import RUTAS as RUTAS_COMUNES  # noqa: E402
+
+RUTAS = {**RUTAS_COMUNES, "chatbot": {"es": "/whatsapp/chatbot"}}
 
 ZONA = ZoneInfo("Europe/Madrid")
 RETENCION_HORAS = 12  # registros de peticiones del CDN consultables sin Observability Plus (comprobado 2026-12-06)

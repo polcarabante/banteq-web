@@ -91,3 +91,5 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 
 - [Aviso legal](https://banteq.com/aviso-legal): titular, condiciones de la Fórmula Banteq y garantía de 60 días
 - [Privacidad](https://banteq.com/privacidad): tratamiento de datos personales
+
+- [Chatbot y automatización de WhatsApp](https://banteq.com/chatbot-whatsapp) para citas, reservas y presupuestos con CRM.

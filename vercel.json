@@ -54,6 +54,11 @@
       "statusCode": 302
     },
     {
+      "source": "/whatsapp/chatbot",
+      "destination": "https://wa.me/34681366909?text=Hola%2C%20vengo%20de%20la%20demo%20de%20Banteq.%20Quiero%20un%20presupuesto%20para%20automatizar%20WhatsApp%20en%20mi%20negocio.",
+      "statusCode": 302
+    },
+    {
       "source": "/whatsapp/automatizar",
       "destination": "https://wa.me/34681366909?text=Hola%2C%20vengo%20de%20banteq.com.%20Repetimos%20las%20mismas%20tareas%20cada%20d%C3%ADa%20y%20queremos%20automatizar%20pedidos%20o%20citas.",
       "statusCode": 302

@@ -9,7 +9,7 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 ### Automatización de procesos para pymes
 
 URL: https://banteq.com/automatizacion-procesos
-Actualizado: 2026-12-13
+Actualizado: 2026-12-17
 Idioma: es
 
 Conectamos WhatsApp Business con tu agenda y tu CRM para que cada cita quede registrada.
@@ -30,7 +30,7 @@ Imagina que un cliente escribe a tu taller desde la web. «¿Puedo dejar el coch
 
 Si elige las 16:00, el sistema vuelve a comprobar el hueco, registra la cita y envía la confirmación. Si el cliente quiere un recordatorio, lo recibe antes de la visita. Si pide presupuesto para una avería, la conversación pasa al taller con los mensajes anteriores.
 
-[Prueba la demo de reservas](https://banteq.com/automatizaciones/reservas). [Cuéntanos qué agenda utilizas](https://banteq.com/#hablemos).
+[Prueba la demo de reservas](https://banteq.com/automatizaciones/reservas). [Ver ejemplos de automatización de WhatsApp para empresas](https://banteq.com/chatbot-whatsapp).
 
 #### Qué procesos automatizamos
 
@@ -334,7 +334,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Consultor n8n: automatización e integración de herramientas
 
 URL: https://banteq.com/automatizacion-n8n
-Actualizado: 2026-12-13
+Actualizado: 2026-12-17
 Idioma: es
 
 Tus programas, conectados entre sí: la información pasa de uno a otro sin copiar y pegar.
@@ -342,6 +342,12 @@ Tus programas, conectados entre sí: la información pasa de uno a otro sin copi
 La mayoría de las empresas ya tiene buenas herramientas. El problema es que no se hablan: el pedido está en un programa, el cliente en otro y la factura en un tercero, y alguien dedica parte del día a pasar datos de un sitio a otro.
 
 En Banteq conectamos esas herramientas con n8n, con Make o con integraciones a medida mediante sus API, según lo que convenga a cada caso.
+
+#### Cómo conectar WhatsApp con tu CRM con n8n
+
+Un cliente pide presupuesto por WhatsApp. Si ya existe en tu CRM, n8n añade la solicitud a su ficha. Si es nuevo, crea el contacto. El comercial recibe el mensaje y una tarea con fecha de seguimiento. Si llega dos veces el mismo evento, el identificador del mensaje evita duplicar la tarea.
+
+[Ver el ejemplo de un chatbot de WhatsApp para presupuestos](https://banteq.com/chatbot-whatsapp#presupuestos) o [probar la demo de gestión de contactos](https://banteq.com/automatizaciones/crm).
 
 #### Qué es n8n y para qué lo usamos
 
@@ -440,17 +446,17 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial) y [software a medida de uso interno](https://banteq.com/software-a-medida).
 
-### Tu web puede salirte gratis, nueva o rediseñada
+### Página web gratis para autónomos y pymes con dos recomendaciones
 
 URL: https://banteq.com/desarrollo-web
-Actualizado: 2026-12-13
+Actualizado: 2026-12-17
 Idioma: es
 
 Creamos tu página web desde cero o renovamos la que tienes. El desarrollo de la web informativa te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses.
 
 El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Cuota mínima de mantenimiento de 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.
 
-Diseñamos webs para pymes de Barcelona, Badalona, el Vallès y toda España. Cuéntanos qué ofreces y qué quieres que haga quien entra en tu web. Si ya tienes una, envíanos el enlace.
+¿Buscas desarrollo web en Badalona, Barcelona o el Vallès? Trabajamos también a distancia en toda España. Para un instalador, por ejemplo, podemos mostrar sus trabajos por municipio y añadir un formulario para pedir presupuesto. Para un restaurante, una carta que se lea en el móvil y un botón de WhatsApp.
 
 [Ver las condiciones del mantenimiento](https://banteq.com/mantenimiento-web) o [pedir mi primera web](https://banteq.com/desarrollo-web/cuestionario). Para una tienda, reservas o integraciones, [pide presupuesto aparte](https://banteq.com/#hablemos).
 
@@ -458,10 +464,10 @@ Para ver cómo resolvimos dos encargos distintos, visita [la web industrial de M
 
 En el [cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestionario), elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto.
 
-#### Qué tipo de webs hacemos
+#### Ejemplos de páginas web para negocios
 
-- **Webs corporativas.** Modernas y cuidadas al detalle, pensadas para explicar bien lo que haces.
-- **Rediseño de webs.** Nueva imagen, mejor estructura y una experiencia pensada primero para el móvil.
+- **Webs corporativas.** Una clínica puede presentar a sus profesionales, explicar cada tratamiento y recibir solicitudes de cita por formulario.
+- **Rediseño de webs.** Si tus clientes no encuentran el teléfono, ponemos el contacto y los servicios más solicitados en la primera pantalla del móvil.
 - **Experiencias interactivas.** Animaciones, 3D y recorridos que hacen que un producto se entienda de un vistazo.
 - **Webs en varios idiomas.** Con la terminología correcta en cada uno.
 - **Funcionalidades propias.** Newsletter, áreas específicas o lo que tu negocio necesite.
@@ -1701,3 +1707,5 @@ A 24 de noviembre de 2026 es una previsión que Hacienda anunció el 5 de octubr
 En Banteq conectamos tiendas online, CRM y hojas de cálculo con el programa de facturación de cada empresa, para que los datos lleguen solos y la factura la emita el programa que corresponde. Más en automatización con n8n e integración de herramientas .
 
 Cuéntanos cómo facturas hoy y con qué programas .
+
+- [Chatbot y automatización de WhatsApp](https://banteq.com/chatbot-whatsapp) para citas, reservas y presupuestos con CRM.

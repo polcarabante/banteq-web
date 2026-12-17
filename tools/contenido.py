@@ -27,7 +27,7 @@ MOSTRAR_POR_QUE_BANTEQ = False
 
 # Intención principal (2026-12-05): «digitalización de pymes». Banteq Digital tiene tres líneas:
 # automatización de procesos, software privado a medida de uso interno y diseño/renovación web.
-META_TITLE = "Web gratis con recomendaciones y automatización | Banteq"
+META_TITLE = "Hacemos webs gratis con dos recomendaciones | Banteq"
 # Descripción para buscadores y redes (home y páginas sin una propia). Texto fijado por Banteq: no
 # menciona Copilot ni FUNDAE, que ya no se ofrecen (MOSTRAR_COPILOT_FUNDAE no la cambia).
 META_DESCRIPTION = "Web nueva o rediseño gratis si dos negocios que recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia."
@@ -156,10 +156,10 @@ HOME = [
     # Hero
     ("Unicorn AI Partner", "Tecnología aplicada a empresas"),
     # Titular (2026-12-05): digitalización de pymes, sin promesas. El subtítulo nombra las tres líneas.
-    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Tu web puede `,g(`br`,{}),`salirte gratis`"),
-    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Tu web puede <br class=\"framer-text\">salirte gratis"),
-    ("`Intelligent Automation for Modern Teams`", "`Tu web puede salirte gratis`"),
-    ("\"Intelligent Automation for Modern Teams\"", "\"Tu web puede salirte gratis\""),
+    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Hacemos `,g(`br`,{}),`webs gratis`"),
+    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Hacemos <br class=\"framer-text\">webs gratis"),
+    ("`Intelligent Automation for Modern Teams`", "`Hacemos webs gratis`"),
+    ("\"Intelligent Automation for Modern Teams\"", "\"Hacemos webs gratis\""),
     (
         "We build AI-powered automation systems that eliminate manual work, reduce costs, and multiply your business performance.",
         "La creamos desde cero o la rediseñamos. Desarrollo gratis si dos negocios que nos recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
@@ -920,7 +920,7 @@ SERVICIOS = [
             ("Chatbot para WhatsApp Business con reserva de citas", [
                 ("p", "Imagina que un cliente escribe a tu taller desde la web. «¿Puedo dejar el coche mañana por la tarde para cambiar el aceite?». El chatbot consulta la duración del servicio y la disponibilidad del taller. «Tengo sitio a las 16:00 o a las 18:30. ¿Qué hora prefieres?»"),
                 ("p", "Si elige las 16:00, el sistema vuelve a comprobar el hueco, registra la cita y envía la confirmación. Si el cliente quiere un recordatorio, lo recibe antes de la visita. Si pide presupuesto para una avería, la conversación pasa al taller con los mensajes anteriores."),
-                ("p", [("a", "Prueba la demo de reservas", "/automatizaciones/reservas"), ". ", ("a", "Cuéntanos qué agenda utilizas", "#hablemos"), "."]),
+                ("p", [("a", "Prueba la demo de reservas", "/automatizaciones/reservas"), ". ", ("a", "Ver ejemplos de automatización de WhatsApp para empresas", "/chatbot-whatsapp"), "."]),
             ]),
             ("Qué procesos automatizamos", [
                 ("ul", [
@@ -1076,6 +1076,10 @@ SERVICIOS = [
             "En Banteq conectamos esas herramientas con n8n, con Make o con integraciones a medida mediante sus API, según lo que convenga a cada caso.",
         ],
         "secciones": [
+            ("Cómo conectar WhatsApp con tu CRM con n8n", [
+                ("p", "Un cliente pide presupuesto por WhatsApp. Si ya existe en tu CRM, n8n añade la solicitud a su ficha. Si es nuevo, crea el contacto. El comercial recibe el mensaje y una tarea con fecha de seguimiento. Si llega dos veces el mismo evento, el identificador del mensaje evita duplicar la tarea."),
+                ("p", [("a", "Ver el ejemplo de un chatbot de WhatsApp para presupuestos", "/chatbot-whatsapp#presupuestos"), " o ", ("a", "probar la demo de gestión de contactos", "/automatizaciones/crm"), "."]),
+            ]),
             ("Qué es n8n y para qué lo usamos", [
                 ("p", "n8n es una herramienta de automatización que conecta aplicaciones mediante flujos: cuando ocurre algo en un programa, se ejecutan una serie de pasos en otros. Puede usarse en la nube de n8n o instalarse en un servidor propio, y permite añadir lógica a medida e inteligencia artificial cuando el flujo lo necesita."),
                 ("p", "La usamos para los procesos que cruzan varias herramientas: recoger un dato, transformarlo, comprobarlo y dejarlo donde debe estar, con avisos si algo falla."),
@@ -1150,22 +1154,22 @@ SERVICIOS = [
         "menu": "Diseño web",
         "principal": True,
         "nombre": "Desarrollo web a medida",
-        "title": "Web gratis para pymes con dos recomendaciones | Banteq",
+        "title": "Página web gratis para autónomos y pymes | Banteq",
         "descripcion": "Web o rediseño gratis si dos negocios recomendados contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
-        "h1": "Tu web puede salirte gratis, nueva o rediseñada",
+        "h1": "Página web gratis para autónomos y pymes con dos recomendaciones",
         "subtitulo": "Creamos tu página web desde cero o renovamos la que tienes. El desarrollo de la web informativa te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses.",
         "intro": [
             "El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Cuota mínima de mantenimiento de 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.",
-            "Diseñamos webs para pymes de Barcelona, Badalona, el Vallès y toda España. Cuéntanos qué ofreces y qué quieres que haga quien entra en tu web. Si ya tienes una, envíanos el enlace.",
+            "¿Buscas desarrollo web en Badalona, Barcelona o el Vallès? Trabajamos también a distancia en toda España. Para un instalador, por ejemplo, podemos mostrar sus trabajos por municipio y añadir un formulario para pedir presupuesto. Para un restaurante, una carta que se lea en el móvil y un botón de WhatsApp.",
             [("a", "Ver las condiciones del mantenimiento", "/mantenimiento-web"), " o ", ("a", "pedir mi primera web", "/desarrollo-web/cuestionario"), ". Para una tienda, reservas o integraciones, ", ("a", "pide presupuesto aparte", "#hablemos"), "."],
             ["Para ver cómo resolvimos dos encargos distintos, visita ", ("a", "la web industrial de Margon", "/proyectos/margon"), " o ", ("a", "los formularios de captación de RentUp Capital", "/proyectos/rentup-capital"), "."],
             ["En el ", ("a", "cuestionario de desarrollo web", "/desarrollo-web/cuestionario"), ", elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto."],
         ],
         "secciones": [
-            ("Qué tipo de webs hacemos", [
+            ("Ejemplos de páginas web para negocios", [
                 ("ul", [
-                    [("b", "Webs corporativas. "), "Modernas y cuidadas al detalle, pensadas para explicar bien lo que haces."],
-                    [("b", "Rediseño de webs. "), "Nueva imagen, mejor estructura y una experiencia pensada primero para el móvil."],
+                    [("b", "Webs corporativas. "), "Una clínica puede presentar a sus profesionales, explicar cada tratamiento y recibir solicitudes de cita por formulario."],
+                    [("b", "Rediseño de webs. "), "Si tus clientes no encuentran el teléfono, ponemos el contacto y los servicios más solicitados en la primera pantalla del móvil."],
                     [("b", "Experiencias interactivas. "), "Animaciones, 3D y recorridos que hacen que un producto se entienda de un vistazo."],
                     [("b", "Webs en varios idiomas. "), "Con la terminología correcta en cada uno."],
                     [("b", "Funcionalidades propias. "), "Newsletter, áreas específicas o lo que tu negocio necesite."],

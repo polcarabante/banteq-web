@@ -1363,7 +1363,7 @@ def js_link(text, dest, scope, contador):
     """Enlace dentro de un texto: navega con el router de Framer (sin recargar) si es una página
     de la web; en pestaña nueva si es externa."""
     if dest in ("#hablemos", "/desarrollo-web/cuestionario") or dest.startswith(
-            ("/guias/", "/automatizaciones/", "/ca/automatitzacions/", "/en/automations/", "/whatsapp/",
+            ("/chatbot-whatsapp", "/guias/", "/automatizaciones/", "/ca/automatitzacions/", "/en/automations/", "/whatsapp/",
              "/ca/projectes/", "/en/projects/")):
         return f'o(`a`,{{className:`bq-enlace`,href:`{dest}`,children:`{js_template(text)}`}})'
     rutas, anclas = static_routes()
@@ -2299,7 +2299,7 @@ def apply_demos_home():
     banteq.css). Mismo HTML en el módulo (dangerouslySetInnerHTML: React no lo toca al hidratar ni
     al volver a pintar) y en el HTML inicial. La fila del diagnóstico de debajo no cambia."""
     import demos
-    contenido = demos.seccion_html() + servicios_home_html()
+    contenido = demos.seccion_html().replace('<div class="bq-demos-rejilla">', '<p class="bq-demos-servicios"><a href="/chatbot-whatsapp">Chatbot y automatización de WhatsApp para empresas</a> · <a href="/desarrollo-web">Web gratis con dos recomendaciones</a></p><div class="bq-demos-rejilla">') + servicios_home_html()
     t = S[HOME_MOD]
     i = t.find("className:`framer-1tg9hql`")
     assert i > 0 and t.count("className:`framer-1tg9hql`") == 1, "no se encuentran las tarjetas de la sección de servicios"
@@ -2726,7 +2726,7 @@ def structured_data(rel, titulo="", descripcion=""):
 
 HOME_SHARE = {
     "index.html": (
-        "es", "Web gratis con recomendaciones y automatización | Banteq",
+        "es", "Hacemos webs gratis con dos recomendaciones | Banteq",
         "Web nueva o rediseño gratis si dos negocios que recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
         TS.TEXTOS["es"]["alt"],
     ),
@@ -3227,6 +3227,16 @@ def main():
     from demos_interactivas import integrar as integrar_demos_interactivas
     integrar_demos_interactivas()
     TS.aplicar_publicadas(OUT)  # guías, calculadora y demos: tarjeta de su idioma para compartir
+    chatbot = OUT / "chatbot-whatsapp" / "index.html"
+    chatbot.parent.mkdir(exist_ok=True)
+    shutil.copyfile(ROOT / "assets-banteq/chatbot.html", chatbot)
+    url = "https://banteq.com/chatbot-whatsapp"
+    xml = OUT / "sitemap.xml"
+    entrada = f'  <url><loc>{url}</loc><lastmod>2026-12-17</lastmod></url>'
+    xml.write_text(xml.read_text().replace("</urlset>", entrada + "\n</urlset>"))
+    for nombre in ("llms.txt", "llms-full.txt"):
+        with (OUT / nombre).open("a") as doc:
+            doc.write(f"\n- [Chatbot y automatización de WhatsApp]({url}) para citas, reservas y presupuestos con CRM.\n")
     if not ST.informar(*ST.comprobar(ROOT, OUT)[:2]):
         sys.exit(1)
     if MISSES:
