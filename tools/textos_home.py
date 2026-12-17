@@ -25,8 +25,8 @@ TABLA = [
     ("© 2026 · Web desarrollada por Banteq", "© 2026 · Web desenvolupat per Banteq", "© 2026 · Website developed by Banteq"),
     # --- Portada: cabecera ---------------------------------------------------------------------
     ("Tecnología aplicada a empresas", "Tecnologia aplicada a empreses", "Technology for business"),
-    ("Hacemos", "El teu web pot", "Your website"),
-    ("webs gratis", "sortir-te de franc", "could be free"),
+    ("Hacemos", "Vols estrenar", "Your website"),
+    ("webs gratis", "un web gratis?", "could be free"),
     ("La creamos desde cero o la rediseñamos. Desarrollo gratis si dos negocios que nos recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
      "El creem de zero o el redissenyem. Desenvolupament gratuït si dos negocis que ens recomanis contracten en un any. Quota mínima de manteniment de 35 €/mes + IVA amb 12 mesos de permanència.",
      "We build or redesign your site. Development is free if two businesses you refer hire us in year one. Minimum maintenance fee of €35/month + VAT for at least 12 months."),
