@@ -8,7 +8,7 @@
   "fecha": "2026-12-17"
  },
  "https://banteq.com/automatizacion-procesos": {
-  "firma": "3fc37f95a01c",
+  "firma": "3c4d02de35b9",
   "fecha": "2026-12-17"
  },
  "https://banteq.com/automatizaciones/asistente": {
@@ -48,8 +48,8 @@
   "fecha": "2026-12-13"
  },
  "https://banteq.com/ca/automatitzacio-processos": {
-  "firma": "7af904b6ad33",
-  "fecha": "2026-12-13"
+  "firma": "466e7354d81b",
+  "fecha": "2026-12-17"
  },
  "https://banteq.com/ca/automatitzacions/assistent": {
   "firma": "b2cfb6627fcf",
@@ -76,8 +76,8 @@
   "fecha": "2026-12-13"
  },
  "https://banteq.com/ca/desenvolupament-web": {
-  "firma": "ca77aa739b56",
-  "fecha": "2026-12-13"
+  "firma": "680965b7f0f9",
+  "fecha": "2026-12-17"
  },
  "https://banteq.com/ca/intelligencia-artificial": {
   "firma": "511b236194eb",
@@ -92,8 +92,8 @@
   "fecha": "2026-12-13"
  },
  "https://banteq.com/ca/programari-a-mida": {
-  "firma": "b4c48913d927",
-  "fecha": "2026-12-13"
+  "firma": "651e8fed8b22",
+  "fecha": "2026-12-17"
  },
  "https://banteq.com/ca/projectes": {
   "firma": "d8744e4ebf88",
@@ -108,7 +108,7 @@
   "fecha": "2026-12-13"
  },
  "https://banteq.com/desarrollo-web": {
-  "firma": "df3d76438da3",
+  "firma": "136cc16e6f92",
   "fecha": "2026-12-17"
  },
  "https://banteq.com/en": {
@@ -140,8 +140,8 @@
   "fecha": "2026-11-26"
  },
  "https://banteq.com/en/custom-software": {
-  "firma": "c03ca2e89556",
-  "fecha": "2026-12-13"
+  "firma": "d89c299e6d0e",
+  "fecha": "2026-12-17"
  },
  "https://banteq.com/en/legal-notice": {
   "firma": "b82316c9efed",
@@ -156,8 +156,8 @@
   "fecha": "2026-12-13"
  },
  "https://banteq.com/en/process-automation": {
-  "firma": "a9f222cc572e",
-  "fecha": "2026-12-13"
+  "firma": "8b652e4f6f82",
+  "fecha": "2026-12-17"
  },
  "https://banteq.com/en/projects": {
   "firma": "c4b56581fddb",
@@ -172,8 +172,8 @@
   "fecha": "2026-12-13"
  },
  "https://banteq.com/en/web-development": {
-  "firma": "bf7f40058123",
-  "fecha": "2026-12-13"
+  "firma": "505956a56e19",
+  "fecha": "2026-12-17"
  },
  "https://banteq.com/en/web-maintenance": {
   "firma": "ae01300e6002",
@@ -252,7 +252,7 @@
   "fecha": "2026-12-13"
  },
  "https://banteq.com/software-a-medida": {
-  "firma": "70f1dc404d0e",
-  "fecha": "2026-12-13"
+  "firma": "65de2c465cfd",
+  "fecha": "2026-12-17"
  }
 }

@@ -89,7 +89,7 @@ SOFTWARE_ES = {
             ]),
         ]),
         ("¿Ordenamos tus Excel?", [
-            ("p", [_ZONA_ES + " ", ("a", "Cuéntanos tu caso", "#hablemos"), " y te proponemos un primer paso razonable, o ", ("a", "escríbenos por WhatsApp", "/whatsapp/software"), "."]),
+            ("p", [_ZONA_ES + " ", ("a", "Cuéntanos tu caso", "#hablemos"), " y te proponemos un primer paso razonable."]),
             ("p", ["También te puede interesar: ", ("a", "automatización de procesos", "/automatizacion-procesos"), ", ", ("a", "automatización con n8n", "/automatizacion-n8n"), " y ", ("a", "desarrollo web a medida", "/desarrollo-web"), "."]),
         ]),
     ],
@@ -177,7 +177,7 @@ SOFTWARE_CA = {
             ]),
         ]),
         ("Ordenem els teus Excel?", [
-            ("p", [_ZONA_CA + " ", ("a", "Explica’ns el teu cas", "#hablemos"), " i et proposem un primer pas raonable, o ", ("a", "escriu-nos per WhatsApp", "/whatsapp/ca/programari"), "."]),
+            ("p", [_ZONA_CA + " ", ("a", "Explica’ns el teu cas", "#hablemos"), " i et proposem un primer pas raonable."]),
             ("p", ["També et pot interessar: ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), ", ", ("a", "automatització amb n8n", "/ca/automatitzacio-n8n"), " i ", ("a", "desenvolupament web a mida", "/ca/desenvolupament-web"), "."]),
         ]),
     ],
@@ -265,7 +265,7 @@ SOFTWARE_EN = {
             ]),
         ]),
         ("Shall we sort out your spreadsheets?", [
-            ("p", [_ZONA_EN + " ", ("a", "Tell us about your case", "#hablemos"), " and we'll suggest a sensible first step, or ", ("a", "message us on WhatsApp", "/whatsapp/en/software"), "."]),
+            ("p", [_ZONA_EN + " ", ("a", "Tell us about your case", "#hablemos"), " and we'll suggest a sensible first step."]),
             ("p", ["You may also be interested in: ", ("a", "process automation", "/en/process-automation"), ", ", ("a", "n8n automation", "/en/n8n-automation"), " and ", ("a", "custom web development", "/en/web-development"), "."]),
         ]),
     ],

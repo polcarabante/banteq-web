@@ -991,7 +991,6 @@ SERVICIOS = [
             ]),
             ("¿Hablamos de tus procesos?", [
                 ("p", _CIERRE),
-                ("p", ["¿Prefieres WhatsApp? ", ("a", "Escríbenos por WhatsApp", "/whatsapp/automatizar"), "."]),
                 ("p", ["También te puede interesar: ", ("a", "inteligencia artificial para empresas", "/inteligencia-artificial"), ", ", ("a", "automatización con n8n", "/automatizacion-n8n"), ", ", ("a", "software a medida", "/software-a-medida"), " y ", ("a", "diseño web para pymes", "/desarrollo-web"), "."]),
             ]),
         ],
@@ -1221,7 +1220,6 @@ SERVICIOS = [
             ]),
             ("¿Hablamos de tu web?", [
                 ("p", _CIERRE),
-                ("p", ["¿Prefieres WhatsApp? ", ("a", "Escríbenos por WhatsApp", "/whatsapp/web"), "."]),
                 ("p", ["También te puede interesar: ", ("a", "mantenimiento web para empresas", "/mantenimiento-web"), " y ", ("a", "automatización de procesos", "/automatizacion-procesos"), "."]),
             ]),
         ],

@@ -159,14 +159,12 @@ Sí. El análisis, el desarrollo y la formación pueden hacerse en remoto, así 
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Cuéntanos tu caso](https://banteq.com/#hablemos) y te proponemos un primer paso razonable.
 
-¿Prefieres WhatsApp? [Escríbenos por WhatsApp](https://banteq.com/whatsapp/automatizar).
-
 También te puede interesar: [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial), [automatización con n8n](https://banteq.com/automatizacion-n8n), [software a medida](https://banteq.com/software-a-medida) y [diseño web para pymes](https://banteq.com/desarrollo-web).
 
 ### Software a medida de uso interno para pymes
 
 URL: https://banteq.com/software-a-medida
-Actualizado: 2026-12-13
+Actualizado: 2026-12-17
 Idioma: es
 
 Una herramienta privada, hecha para cómo trabaja tu equipo, que sustituye a los Excel dispersos y a los correos.
@@ -253,7 +251,7 @@ Depende del alcance. Una primera versión pequeña se planifica por fases, y el 
 
 #### ¿Ordenamos tus Excel?
 
-Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Cuéntanos tu caso](https://banteq.com/#hablemos) y te proponemos un primer paso razonable, o [escríbenos por WhatsApp](https://banteq.com/whatsapp/software).
+Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Cuéntanos tu caso](https://banteq.com/#hablemos) y te proponemos un primer paso razonable.
 
 También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [automatización con n8n](https://banteq.com/automatizacion-n8n) y [desarrollo web a medida](https://banteq.com/desarrollo-web).
 
@@ -549,8 +547,6 @@ Sí. La web que hemos desarrollado para Margon, por ejemplo, está disponible en
 #### ¿Cómo contactar con Banteq para una web a medida?
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Contacta con nuestro equipo de desarrollo web](https://banteq.com/#hablemos) para contarnos si necesitas una web nueva o un rediseño y cuándo te gustaría publicarla. Revisamos tu solicitud y hablamos contigo del alcance antes de preparar el presupuesto.
-
-¿Prefieres WhatsApp? [Escríbenos por WhatsApp](https://banteq.com/whatsapp/web).
 
 También te puede interesar: [mantenimiento web para empresas](https://banteq.com/mantenimiento-web) y [automatización de procesos](https://banteq.com/automatizacion-procesos).
 
