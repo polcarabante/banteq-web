@@ -1778,3 +1778,25 @@
     true,
   );
 })();
+
+
+// bq-hablemos-anchor: hace direccionable el formulario común desde los CTA #hablemos.
+(() => {
+  let desplazado = false;
+  const aplicar = () => {
+    const formulario = document.querySelector('form[data-bq-contacto="1"]');
+    if (!formulario) return false;
+    if (!document.getElementById("hablemos")) formulario.id = "hablemos";
+    if (!desplazado && window.location.hash === "#hablemos") {
+      desplazado = true;
+      requestAnimationFrame(() => formulario.scrollIntoView({ block: "start" }));
+    }
+    return true;
+  };
+  if (!aplicar()) {
+    const observador = new MutationObserver(() => {
+      if (aplicar()) observador.disconnect();
+    });
+    observador.observe(document.documentElement, { childList: true, subtree: true });
+  }
+})();
