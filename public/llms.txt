@@ -1,6 +1,6 @@
 # Banteq
 
-> Web nueva o rediseño gratis si dos negocios que recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.
+> Creamos o renovamos tu web. Desarrollo gratis si dos negocios que recomiendes contratan en tu primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. Contacto: pol@banteq.org o el formulario de https://banteq.com/#hablemos.
 
@@ -17,7 +17,7 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 - [Software a medida de uso interno](https://banteq.com/software-a-medida): Sustituimos Excel dispersos y correos por una herramienta privada a medida, solo para tu equipo, con usuarios y permisos. Para pymes de Barcelona y toda España.
 - [Inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial): Asistentes de IA para pymes de Barcelona y el Vallès: leen documentos, clasifican correos y preparan borradores. Tu equipo revisa y decide.
 - [Automatización con n8n e integración de herramientas](https://banteq.com/automatizacion-n8n): Implantamos n8n en empresas de Barcelona y el Vallès: conectamos correo, Excel, CRM, ERP y tu web, en la nube o en tu servidor, con avisos si algo falla.
-- [Desarrollo web a medida](https://banteq.com/desarrollo-web): Web o rediseño gratis si dos negocios recomendados contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.
+- [Desarrollo web a medida](https://banteq.com/desarrollo-web): Desarrollo web gratis si dos clientes nuevos contratan por recomendación tuya en el primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.
 - [Mantenimiento web para empresas](https://banteq.com/mantenimiento-web): Mantenimiento web con cuota mínima de 35 €/mes + IVA y permanencia de 12 meses. Web o rediseño gratis si dos negocios recomendados contratan en un año.
 - [Calculadora de ahorro: seguimiento de retrasos](https://banteq.com/automatizaciones/seguimiento/ahorro): Calcula las horas y los euros que libera automatizar los avisos de retraso a clientes y el seguimiento de quién no responde.
 - [Facturas al ERP · demostración](https://banteq.com/automatizaciones/facturas): Sube una factura en PDF, imagen o Facturae y mira cómo se leen sus datos, se validan y se registran en un ERP de prueba.

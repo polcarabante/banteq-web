@@ -444,25 +444,35 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial) y [software a medida de uso interno](https://banteq.com/software-a-medida).
 
-### Página web gratis para autónomos y pymes con dos recomendaciones
+### Desarrollo web GRATIS para autónomos y pymes
 
 URL: https://banteq.com/desarrollo-web
-Actualizado: 2026-12-17
+Actualizado: 2026-12-20
 Idioma: es
 
-Creamos tu página web desde cero o renovamos la que tienes. El desarrollo de la web informativa te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses.
+Creamos tu página web o rediseñamos la que tienes. El desarrollo cuesta 0 € si dos nuevos clientes contratan por recomendación tuya en tu primer año. Mantenimiento desde 35 €/mes + IVA durante al menos 12 meses.
 
-El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Cuota mínima de mantenimiento de 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.
+[Quiero mi primera web](https://banteq.com/desarrollo-web/cuestionario) · [Quiero renovar mi web](https://banteq.com/#hablemos)
 
-¿Buscas desarrollo web en Badalona, Barcelona o el Vallès? Trabajamos también a distancia en toda España. Para un instalador, por ejemplo, podemos mostrar sus trabajos por municipio y añadir un formulario para pedir presupuesto. Para un restaurante, una carta que se lea en el móvil y un botón de WhatsApp.
+Nos encargamos del diseño, los contenidos básicos y el formulario de contacto. Tu web se adaptará a móviles y ordenadores. Si necesitas tienda online, reservas o integraciones, te las presupuestamos aparte.
 
-[Ver las condiciones del mantenimiento](https://banteq.com/mantenimiento-web) o [pedir mi primera web](https://banteq.com/desarrollo-web/cuestionario). Para una tienda, reservas o integraciones, [pide presupuesto aparte](https://banteq.com/#hablemos).
+#### ¿Cómo consigo una página web gratis para mi negocio?
 
-Para ver cómo resolvimos dos encargos distintos, visita [la web industrial de Margon](https://banteq.com/proyectos/margon) o [los formularios de captación de RentUp Capital](https://banteq.com/proyectos/rentup-capital).
+El desarrollo de una web informativa parte de 200 € + IVA. Descontamos 100 € por cada uno de los dos primeros negocios nuevos que contraten un servicio de Banteq por recomendación tuya en los primeros 12 meses. Solo cuentan las recomendaciones que acaban en contrato.
 
-En el [cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestionario), elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto.
+¿Cuánto pagarás el primer año? Con la cuota mínima, el mantenimiento suma 420 € en 12 meses. Estos son los importes sin IVA, antes de otras bonificaciones.
+
+| Clientes nuevos | Desarrollo | Primer año |
+| --- | --- | --- |
+| 2 | 0 € | 420 € |
+| 1 | 100 € | 520 € |
+| 0 | 200 € | 620 € |
+
+Desde el tercer cliente que contrate, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Consulta [qué incluye el mantenimiento](https://banteq.com/mantenimiento-web) y las [condiciones de la Fórmula Banteq](https://banteq.com/aviso-legal).
 
 #### Ejemplos de páginas web para negocios
+
+¿Buscas desarrollo web en Badalona, Barcelona o el Vallès? Trabajamos también a distancia en toda España. Para un instalador podemos mostrar sus trabajos por municipio y añadir un formulario de presupuesto. Para un restaurante, una carta que se lea en el móvil y un mapa para llegar al local.
 
 - **Webs corporativas.** Una clínica puede presentar a sus profesionales, explicar cada tratamiento y recibir solicitudes de cita por formulario.
 - **Rediseño de webs.** Si tus clientes no encuentran el teléfono, ponemos el contacto y los servicios más solicitados en la primera pantalla del móvil.
@@ -471,14 +481,6 @@ En el [cuestionario de desarrollo web](https://banteq.com/desarrollo-web/cuestio
 - **Funcionalidades propias.** Newsletter, áreas específicas o lo que tu negocio necesite.
 
 Antes de pedir presupuesto, puedes usar nuestra [guía para pedir presupuesto de una web a medida](https://banteq.com/guias/como-pedir-presupuesto-web-a-medida): incluye una plantilla para explicar qué necesitas y las preguntas que conviene hacer para comparar dos ofertas.
-
-#### Cómo conseguir el desarrollo web gratis por recomendaciones
-
-Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA.
-
-Desde el tercer cliente que contrate por recomendación tuya, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Incluimos un formulario de contacto. Tiendas, reservas e integraciones se presupuestan aparte. [Condiciones completas](https://banteq.com/aviso-legal).
-
-Los ejemplos de cuota y lo que incluye están en [mantenimiento web para empresas](https://banteq.com/mantenimiento-web).
 
 #### Cómo automatizar las consultas de tu web
 
@@ -511,6 +513,14 @@ Casos reales: en [RentUp Capital](https://banteq.com/proyectos/rentup-capital) l
 **RentUp Capital.** Web de once páginas para una firma de inversión inmobiliaria, con formularios conectados que registran cada contacto y avisan al equipo. [Ver el proyecto de RentUp Capital](https://banteq.com/proyectos/rentup-capital)
 
 #### Preguntas frecuentes
+
+**¿Quién hace la web si el desarrollo es gratis?**
+
+En Banteq diseñamos y montamos tu web. Tú nos cuentas qué hace tu negocio y nos facilitas los materiales que tengas. Puedes empezar sin una web anterior y sin factura de otro proveedor.
+
+**¿Puedo conseguir la web gratis sin pagar mantenimiento?**
+
+La oferta cubre el desarrollo de una web informativa si dos nuevos clientes contratan por recomendación tuya en tus primeros 12 meses. El mantenimiento es obligatorio y se paga aparte desde 35 €/mes + IVA durante un mínimo de 12 meses.
 
 **¿Cuánto tarda Banteq en entregar una web informativa?**
 
@@ -1100,7 +1110,7 @@ Al servei d’automatització de processos per a pimes hi trobaràs exemples i c
 ### Cómo pedir presupuesto para una web a medida
 
 URL: https://banteq.com/guias/como-pedir-presupuesto-web-a-medida
-Actualizado: 2026-12-02
+Actualizado: 2026-12-20
 Idioma: es
 
 Banteq Digital · 23 de noviembre de 2026 · Actualizada el 2 de diciembre de 2026
@@ -1125,6 +1135,8 @@ Si vas a pedir tu primera web, puedes usar el cuestionario de Banteq para prepar
 | Coste y entrega | ¿Qué se paga una sola vez y qué se paga después? ¿Quién tendrá acceso al dominio, los contenidos y el alojamiento? |
 
 Para comparar el primer año, suma la implantación, doce cuotas mensuales si las hay y las licencias anuales que te correspondan. Comprueba que las dos ofertas usan la misma base de impuestos. Si una incluye redacción y otra presupone que la aportarás tú, anota ese trabajo por separado.
+
+Por ejemplo, con la oferta de desarrollo web gratis para autónomos y pymes de Banteq, el desarrollo de una web informativa pasa de 200 € a 0 € si dos nuevos clientes contratan por recomendación tuya en los primeros 12 meses. Con el mantenimiento mínimo de 35 € al mes durante 12 meses, el primer año pasa de 620 € a 420 € antes de otras bonificaciones. Importes sin IVA.
 
 #### Cómo comprobar que la web entregada sirve para vender
 

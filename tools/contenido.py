@@ -27,10 +27,10 @@ MOSTRAR_POR_QUE_BANTEQ = False
 
 # Intención principal (2026-12-05): «digitalización de pymes». Banteq Digital tiene tres líneas:
 # automatización de procesos, software privado a medida de uso interno y diseño/renovación web.
-META_TITLE = "Hacemos webs gratis con dos recomendaciones | Banteq"
+META_TITLE = "Web gratis para tu negocio con recomendaciones | Banteq"
 # Descripción para buscadores y redes (home y páginas sin una propia). Texto fijado por Banteq: no
 # menciona Copilot ni FUNDAE, que ya no se ofrecen (MOSTRAR_COPILOT_FUNDAE no la cambia).
-META_DESCRIPTION = "Web nueva o rediseño gratis si dos negocios que recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia."
+META_DESCRIPTION = "Creamos o renovamos tu web. Desarrollo gratis si dos negocios que recomiendes contratan en tu primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses."
 
 # Identidad en buscadores (tools/build.py → apply_seo): dominio canónico, sin www ni barra final, y
 # nombre del sitio para Google (el que muestra encima de la URL en los resultados).
@@ -154,15 +154,15 @@ REVEAL = (
 # Sustituciones de texto en la home (módulo de la página + HTML pre-renderizado).
 HOME = [
     # Hero
-    ("Unicorn AI Partner", "Tecnología aplicada a empresas"),
+    ("Unicorn AI Partner", "Diseño web para pymes y autónomos"),
     # Titular (2026-12-05): digitalización de pymes, sin promesas. El subtítulo nombra las tres líneas.
-    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Hacemos `,g(`br`,{}),`webs gratis`"),
-    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Hacemos <br class=\"framer-text\">webs gratis"),
-    ("`Intelligent Automation for Modern Teams`", "`Hacemos webs gratis`"),
-    ("\"Intelligent Automation for Modern Teams\"", "\"Hacemos webs gratis\""),
+    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Tu web `,g(`br`,{}),`GRATIS`"),
+    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Tu web <br class=\"framer-text\">GRATIS"),
+    ("`Intelligent Automation for Modern Teams`", "`Tu web GRATIS`"),
+    ("\"Intelligent Automation for Modern Teams\"", "\"Tu web GRATIS\""),
     (
         "We build AI-powered automation systems that eliminate manual work, reduce costs, and multiply your business performance.",
-        "La creamos desde cero o la rediseñamos. Desarrollo gratis si dos negocios que nos recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
+        "Diseñamos o renovamos tu web. El desarrollo cuesta 0 € si dos negocios que nos recomiendes contratan en los primeros 12 meses. Mantenimiento desde 35 €/mes + IVA durante al menos 12 meses.",
     ),
     ("Work with Us", "Quiero mi web"),
     # About: ticker
@@ -1153,19 +1153,26 @@ SERVICIOS = [
         "menu": "Diseño web",
         "principal": True,
         "nombre": "Desarrollo web a medida",
-        "title": "Página web gratis para autónomos y pymes | Banteq",
-        "descripcion": "Web o rediseño gratis si dos negocios recomendados contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
-        "h1": "Página web gratis para autónomos y pymes con dos recomendaciones",
-        "subtitulo": "Creamos tu página web desde cero o renovamos la que tienes. El desarrollo de la web informativa te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses.",
+        "title": "Desarrollo web gratis para autónomos y pymes | Banteq",
+        "descripcion": "Desarrollo web gratis si dos clientes nuevos contratan por recomendación tuya en el primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.",
+        "h1": "Desarrollo web GRATIS para autónomos y pymes",
+        "subtitulo": "Creamos tu página web o rediseñamos la que tienes. El desarrollo cuesta 0 € si dos nuevos clientes contratan por recomendación tuya en tu primer año. Mantenimiento desde 35 €/mes + IVA durante al menos 12 meses.",
         "intro": [
-            "El desarrollo cuesta 200 € sin contrataciones, 100 € con una y 0 € con dos. Cuota mínima de mantenimiento de 35 €/mes durante un mínimo de 12 meses. Importes sin IVA.",
-            "¿Buscas desarrollo web en Badalona, Barcelona o el Vallès? Trabajamos también a distancia en toda España. Para un instalador, por ejemplo, podemos mostrar sus trabajos por municipio y añadir un formulario para pedir presupuesto. Para un restaurante, una carta que se lea en el móvil y un botón de WhatsApp.",
-            [("a", "Ver las condiciones del mantenimiento", "/mantenimiento-web"), " o ", ("a", "pedir mi primera web", "/desarrollo-web/cuestionario"), ". Para una tienda, reservas o integraciones, ", ("a", "pide presupuesto aparte", "#hablemos"), "."],
-            ["Para ver cómo resolvimos dos encargos distintos, visita ", ("a", "la web industrial de Margon", "/proyectos/margon"), " o ", ("a", "los formularios de captación de RentUp Capital", "/proyectos/rentup-capital"), "."],
-            ["En el ", ("a", "cuestionario de desarrollo web", "/desarrollo-web/cuestionario"), ", elige una referencia visual, indica qué servicios ofreces y qué debería poder hacer quien te visite, como pedir cita o solicitar presupuesto."],
+            [("a", "Quiero mi primera web", "/desarrollo-web/cuestionario"), " · ", ("a", "Quiero renovar mi web", "#hablemos")],
+            "Nos encargamos del diseño, los contenidos básicos y el formulario de contacto. Tu web se adaptará a móviles y ordenadores. Si necesitas tienda online, reservas o integraciones, te las presupuestamos aparte.",
         ],
         "secciones": [
+            ("¿Cómo consigo una página web gratis para mi negocio?", [
+                ("p", "El desarrollo de una web informativa parte de 200 € + IVA. Descontamos 100 € por cada uno de los dos primeros negocios nuevos que contraten un servicio de Banteq por recomendación tuya en los primeros 12 meses. Solo cuentan las recomendaciones que acaban en contrato."),
+                ("p", "¿Cuánto pagarás el primer año? Con la cuota mínima, el mantenimiento suma 420 € en 12 meses. Estos son los importes sin IVA, antes de otras bonificaciones."),
+                ("tabla", (["Clientes nuevos", "Desarrollo", "Primer año"], [
+                    ["2", "0 €", "420 €"], ["1", "100 €", "520 €"], ["0", "200 €", "620 €"],
+                ])),
+                ("p", ["Desde el tercer cliente que contrate, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Consulta ", ("a", "qué incluye el mantenimiento", "/mantenimiento-web"), " y las ", ("a", "condiciones de la Fórmula Banteq", "/aviso-legal"), "."]),
+                ("formula", "Quiero mi web"),
+            ]),
             ("Ejemplos de páginas web para negocios", [
+                ("p", "¿Buscas desarrollo web en Badalona, Barcelona o el Vallès? Trabajamos también a distancia en toda España. Para un instalador podemos mostrar sus trabajos por municipio y añadir un formulario de presupuesto. Para un restaurante, una carta que se lea en el móvil y un mapa para llegar al local."),
                 ("ul", [
                     [("b", "Webs corporativas. "), "Una clínica puede presentar a sus profesionales, explicar cada tratamiento y recibir solicitudes de cita por formulario."],
                     [("b", "Rediseño de webs. "), "Si tus clientes no encuentran el teléfono, ponemos el contacto y los servicios más solicitados en la primera pantalla del móvil."],
@@ -1174,12 +1181,6 @@ SERVICIOS = [
                     [("b", "Funcionalidades propias. "), "Newsletter, áreas específicas o lo que tu negocio necesite."],
                 ]),
                 ("p", ["Antes de pedir presupuesto, puedes usar nuestra ", ("a", "guía para pedir presupuesto de una web a medida", "/guias/como-pedir-presupuesto-web-a-medida"), ": incluye una plantilla para explicar qué necesitas y las preguntas que conviene hacer para comparar dos ofertas."]),
-            ]),
-            ("Cómo conseguir el desarrollo web gratis por recomendaciones", [
-                ("p", FORMULA_FRASE),
-                ("p", [FORMULA_NOTA + " ", ("a", "Condiciones completas", "/aviso-legal"), "."]),
-                ("p", ["Los ejemplos de cuota y lo que incluye están en ", ("a", "mantenimiento web para empresas", "/mantenimiento-web"), "."]),
-                ("formula", "Descubre cómo funciona"),
             ]),
             ("Cómo automatizar las consultas de tu web", [
                 ("ul", [
@@ -1208,6 +1209,8 @@ SERVICIOS = [
             ]),
             ("Preguntas frecuentes", [
                 ("faq", [
+                    ("¿Quién hace la web si el desarrollo es gratis?", "En Banteq diseñamos y montamos tu web. Tú nos cuentas qué hace tu negocio y nos facilitas los materiales que tengas. Puedes empezar sin una web anterior y sin factura de otro proveedor."),
+                    ("¿Puedo conseguir la web gratis sin pagar mantenimiento?", "La oferta cubre el desarrollo de una web informativa si dos nuevos clientes contratan por recomendación tuya en tus primeros 12 meses. El mantenimiento es obligatorio y se paga aparte desde 35 €/mes + IVA durante un mínimo de 12 meses."),
                     ("¿Cuánto tarda Banteq en entregar una web informativa?", "Entregamos una web informativa en menos de una semana desde que acordamos el alcance y recibimos los materiales. Para una tienda online o una web con integraciones, concretamos el plazo en la propuesta."),
                     ("¿Cuánto cuesta una web?", "Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. Cuota mínima de mantenimiento de 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte."),
                     ("¿Qué incluye una primera fase del proyecto?", "Una primera fase habitual es una web informativa con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace si lo aceptas."),

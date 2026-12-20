@@ -1468,7 +1468,7 @@ def js_service_main(sv):
             elif tipo == "faq":
                 hijos.extend(js_faq(valor, scope, contador))
             elif tipo == "tabla":  # (cabeceras, filas): comparativa con un criterio por fila
-                hijos.append(js_tabla(*valor, cabecera_fila=True))
+                hijos.append(js_tabla(*valor, cabecera_fila=sv["slug"] != "desarrollo-web"))
             elif tipo == "formula":
                 hijos.append(formula_boton("o", "a", valor))
             elif tipo == "garantia":
@@ -1564,6 +1564,9 @@ def build_service_pages():
         t = t[:k] + cuerpo + t[jsx.match_bracket(t, k):]
         assert "H6u27ToU_" in t
         t = t.replace("H6u27ToU_", sv["id"]).replace("BQ_ID_AVISO_LEGAL", "H6u27ToU_")
+        # Los CTA de desarrollo web apuntan al formulario de la portada.
+        if sv["slug"] == "desarrollo-web":
+            t = t.replace("`#hablemos`", "`/#hablemos`")
         S[service_mod(sv)] = LINK_IMPORT + t
         PAGINAS[sv["slug"]] = (sv["title"], sv["descripcion"])
     # Rutas nuevas: junto a la del aviso legal, y con la misma plantilla de página (cabecera y pie).
@@ -1990,6 +1993,8 @@ def make_shells():
                     data["html"], count=1, flags=re.S,
                 )
                 assert n == 1, f"{path}: la instantánea no contiene un único h1"
+            if path == "desarrollo-web":
+                data["html"] = data["html"].replace('href="#hablemos"', 'href="/#hablemos"')
             vacio = re.findall(r'<div id="main"[^>]*></div>', page)
             assert len(vacio) == 1, (path, vacio)
             # Imagen principal de las páginas de proyecto en el teléfono (la tarjeta del proyecto; en
@@ -2295,7 +2300,7 @@ def apply_demos_home():
     banteq.css). Mismo HTML en el módulo (dangerouslySetInnerHTML: React no lo toca al hidratar ni
     al volver a pintar) y en el HTML inicial. La fila del diagnóstico de debajo no cambia."""
     import demos
-    contenido = demos.seccion_html().replace('<div class="bq-demos-rejilla">', '<p class="bq-demos-servicios"><a href="/chatbot-whatsapp">Chatbot y automatización de WhatsApp para empresas</a> · <a href="/desarrollo-web">Web gratis con dos recomendaciones</a></p><div class="bq-demos-rejilla">') + servicios_home_html()
+    contenido = demos.seccion_html().replace('<div class="bq-demos-rejilla">', '<p class="bq-demos-servicios"><a href="/chatbot-whatsapp">Chatbot y automatización de WhatsApp para empresas</a> · <a href="/desarrollo-web">Desarrollo web gratis para tu negocio</a></p><div class="bq-demos-rejilla">') + servicios_home_html()
     t = S[HOME_MOD]
     i = t.find("className:`framer-1tg9hql`")
     assert i > 0 and t.count("className:`framer-1tg9hql`") == 1, "no se encuentran las tarjetas de la sección de servicios"
@@ -2722,8 +2727,8 @@ def structured_data(rel, titulo="", descripcion=""):
 
 HOME_SHARE = {
     "index.html": (
-        "es", "Hacemos webs gratis con dos recomendaciones | Banteq",
-        "Web nueva o rediseño gratis si dos negocios que recomiendes contratan en un año. Cuota mínima de mantenimiento de 35 €/mes + IVA con 12 meses de permanencia.",
+        "es", "Web gratis para tu negocio con recomendaciones | Banteq",
+        "Creamos o renovamos tu web. Desarrollo gratis si dos negocios que recomiendes contratan en tu primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.",
         TS.TEXTOS["es"]["alt"],
     ),
     "ca/index.html": (
