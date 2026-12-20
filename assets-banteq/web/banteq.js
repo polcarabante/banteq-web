@@ -1771,7 +1771,7 @@
         link.target = "_blank";
         link.rel = "noopener noreferrer";
       } else {
-        if (link.target === "_blank") link.removeAttribute("target");
+        if (link.target === "_blank" && !link.closest(".bqc")) link.removeAttribute("target");
         closeMenuAfter(link);
       }
     },
@@ -1799,4 +1799,224 @@
     });
     observador.observe(document.documentElement, { childList: true, subtree: true });
   }
+})();
+
+
+// Carrusel en abanico de «Desarrollo web» (tools/carrusel_web.py; aspecto en banteq.css, .bqc).
+// Una posición continua (pos) que persigue a su destino: se puede interrumpir, arrastrar y dar la vuelta.
+(() => {
+  const quieto = matchMedia("(prefers-reduced-motion: reduce)");
+  const estrecho = matchMedia("(max-width: 809.98px)");
+  // Distancia al centro → desplazamiento (en anchos de tarjeta), giro y escala.
+  const ANCHO = { x: [0, 0.57, 0.93, 1.12], g: [0, 30, 34, 36], e: [1, 0.82, 0.7, 0.6] };
+  const MOVIL = { x: [0, 0.31, 0.43, 0.46], g: [0, 34, 38, 40], e: [1, 0.86, 0.74, 0.64] };
+  const tramo = (v, a) => {
+    const k = Math.min(2, Math.floor(a));
+    return v[k] + (v[k + 1] - v[k]) * Math.min(1, a - k);
+  };
+  const montados = new WeakSet();
+
+  const montar = (raiz) => {
+    if (montados.has(raiz)) return;
+    montados.add(raiz);
+    const escena = raiz.querySelector(".bqc-escena");
+    const tarjetas = [...escena.children];
+    const barra = raiz.querySelector(".bqc-nav");
+    const enlaceBarra = barra.querySelector("a");
+    const voz = raiz.querySelector(".bqc-voz");
+    const n = tarjetas.length;
+    const modulo = (i) => ((i % n) + n) % n;
+    let pos = 0;
+    let destino = 0;
+    let activa = 0;
+    let cuadro = 0;
+    let antes = 0;
+    let visible = false;
+
+    const idioma = document.documentElement.lang.slice(0, 2);
+    for (const t of tarjetas) {
+      const a = t.firstElementChild;
+      if (a.dataset[idioma]) a.href = a.dataset[idioma];
+    }
+
+    const pintar = () => {
+      const m = estrecho.matches ? MOVIL : ANCHO;
+      tarjetas.forEach((t, i) => {
+        let d = modulo(i - pos);
+        if (d > n / 2) d -= n;
+        const a = Math.min(3, Math.abs(d));
+        const s = Math.sign(d);
+        const st = t.style;
+        st.visibility = a > 2.7 ? "hidden" : "visible";
+        st.zIndex = String(100 - Math.round(a * 10));
+        st.opacity = String(Math.max(0, Math.min(1, (2.7 - a) / 0.7)));
+        st.transform = a < 0.001 ? "none" : `translateX(${(s * tramo(m.x, a) * 100).toFixed(2)}%) perspective(1500px) rotateY(${(-s * tramo(m.g, a)).toFixed(2)}deg) scale(${tramo(m.e, a).toFixed(4)})`;
+        st.setProperty("--lejos", Math.min(1, a).toFixed(3));
+        t.classList.toggle("bqc-der", d > 0);
+      });
+    };
+
+    const videos = () => {
+      tarjetas.forEach((t, i) => {
+        const v = t.querySelector("video");
+        if (!v) return;
+        if (visible && i === activa && !quieto.matches && !document.hidden) {
+          if (!v.src) {
+            v.addEventListener("playing", () => v.classList.add("bqc-listo"), { once: true });
+            v.src = v.dataset.src;
+          }
+          v.muted = true;
+          const p = v.play();
+          if (p) p.catch(() => {});
+        } else if (!v.paused) v.pause();
+      });
+    };
+
+    const marcar = (anunciar) => {
+      tarjetas.forEach((t, i) => {
+        const on = i === activa;
+        t.classList.toggle("bqc-on", on);
+        t.toggleAttribute("aria-hidden", !on);
+        if (!on) t.setAttribute("aria-hidden", "true");
+        if (on) t.firstElementChild.removeAttribute("tabindex");
+        else t.firstElementChild.tabIndex = -1;
+      });
+      const a = tarjetas[activa].firstElementChild;
+      const url = new URL(a.href);
+      const propia = url.origin === location.origin;
+      enlaceBarra.href = a.href;
+      enlaceBarra.querySelector("b").textContent = a.dataset.proyecto;
+      barra.querySelector(".bqc-url > span").textContent = ((propia ? "banteq.com" : url.host.replace(/^www\./, "")) + url.pathname + url.hash).replace(/\/$/, "");
+      barra.classList.toggle("bqc-sin-https", !propia && url.protocol !== "https:");
+      if (anunciar) voz.textContent = `${activa + 1} / ${n}: ${a.querySelector("strong").textContent}`;
+      videos();
+    };
+
+    const paso = (ahora) => {
+      const dt = Math.min(48, ahora - antes);
+      antes = ahora;
+      pos += (destino - pos) * (1 - Math.exp(-dt / 115));
+      if (Math.abs(destino - pos) < 0.002) pos = destino;
+      pintar();
+      cuadro = pos === destino ? 0 : requestAnimationFrame(paso);
+    };
+    const ir = (nuevo) => {
+      destino = nuevo;
+      const i = modulo(Math.round(destino));
+      if (i !== activa) {
+        const conFoco = escena.contains(document.activeElement);
+        activa = i;
+        marcar(true);
+        if (conFoco) tarjetas[activa].firstElementChild.focus({ preventScroll: true });
+      }
+      if (quieto.matches) {
+        pos = destino;
+        pintar();
+      } else if (!cuadro) {
+        antes = performance.now();
+        cuadro = requestAnimationFrame(paso);
+      }
+    };
+    const mover = (k) => ir(Math.round(destino) + k);
+
+    raiz.querySelectorAll("[data-bqc-paso]").forEach((b) => b.addEventListener("click", () => mover(Number(b.dataset.bqcPaso))));
+
+    // Arrastre con el dedo o el ratón. El gesto vertical sigue siendo scroll (touch-action: pan-y).
+    let toque = null;
+    let arrastrado = false;
+    escena.addEventListener("dragstart", (e) => e.preventDefault());
+    escena.addEventListener("pointerdown", (e) => {
+      arrastrado = false;
+      if (e.button === 0 && e.isPrimary) toque = { id: e.pointerId, x: e.clientX, ux: e.clientX, ut: e.timeStamp, v: 0, p: pos, mueve: false };
+    });
+    escena.addEventListener("pointermove", (e) => {
+      if (!toque || e.pointerId !== toque.id) return;
+      const dx = e.clientX - toque.x;
+      if (!toque.mueve) {
+        if (Math.abs(dx) < 7) return;
+        toque.mueve = arrastrado = true;
+        escena.setPointerCapture(e.pointerId);
+        cancelAnimationFrame(cuadro);
+        cuadro = 0;
+        toque.p = pos;
+        toque.x = e.clientX;
+        return;
+      }
+      const dt = e.timeStamp - toque.ut;
+      if (dt > 0) toque.v = 0.6 * toque.v + 0.4 * ((e.clientX - toque.ux) / dt);
+      toque.ux = e.clientX;
+      toque.ut = e.timeStamp;
+      pos = toque.p - dx / (tarjetas[0].offsetWidth * 0.7);
+      pintar();
+    });
+    const soltar = (e) => {
+      if (!toque || e.pointerId !== toque.id) return;
+      const { mueve, v, p } = toque;
+      toque = null;
+      if (!mueve) return;
+      const avance = pos - p;
+      const rapido = Math.abs(v) > 0.35 && Math.sign(v) === -Math.sign(avance);
+      ir(rapido || Math.abs(avance) > 0.18 ? (avance > 0 ? Math.max(Math.round(pos), Math.round(p) + 1) : Math.min(Math.round(pos), Math.round(p) - 1)) : Math.round(p));
+    };
+    escena.addEventListener("pointerup", soltar);
+    escena.addEventListener("pointercancel", soltar);
+
+    // La central abre su web; una lateral, la primera vez, pasa al centro.
+    escena.addEventListener("click", (e) => {
+      if (arrastrado) {
+        arrastrado = false;
+        e.preventDefault();
+        return;
+      }
+      const i = tarjetas.indexOf(e.target.closest(".bqc-tarjeta"));
+      if (i < 0 || i === activa) return;
+      e.preventDefault();
+      let d = modulo(i - Math.round(destino));
+      if (d > n / 2) d -= n;
+      mover(d);
+    });
+
+    // Gesto horizontal del trackpad: un paso por gesto.
+    let rueda = 0;
+    let ultima = 0;
+    escena.addEventListener("wheel", (e) => {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      e.preventDefault();
+      if (e.timeStamp - ultima > 140) rueda = 0;
+      ultima = e.timeStamp;
+      if (rueda === null) return;
+      rueda += e.deltaX;
+      if (Math.abs(rueda) > 40) {
+        mover(Math.sign(rueda));
+        rueda = null;
+      }
+    }, { passive: false });
+
+    // Flechas del teclado: con el foco dentro, o sin foco en otra parte cuando el carrusel se ve.
+    document.addEventListener("keydown", (e) => {
+      if (!raiz.isConnected || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      const foco = document.activeElement;
+      if (!raiz.contains(foco) && (!visible || (foco && foco !== document.body) || document.querySelector("dialog[open]"))) return;
+      e.preventDefault();
+      mover(e.key === "ArrowLeft" ? -1 : 1);
+    });
+
+    new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting;
+      videos();
+    }, { threshold: 0.35 }).observe(escena);
+    document.addEventListener("visibilitychange", videos);
+    quieto.addEventListener("change", videos);
+    estrecho.addEventListener("change", pintar);
+    pintar();
+    marcar(false);
+  };
+
+  const buscar = () => document.querySelectorAll(".bqc").forEach(montar);
+  buscar();
+  // Framer puede volver a montar la sección al hidratar o al cambiar de página.
+  new MutationObserver((cambios) => {
+    for (const c of cambios) for (const x of c.addedNodes) if (x.nodeType === 1 && (x.classList.contains("bqc") || x.querySelector(".bqc"))) return buscar();
+  }).observe(document.documentElement, { childList: true, subtree: true });
 })();

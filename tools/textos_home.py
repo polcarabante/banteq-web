@@ -322,3 +322,5 @@ TABLA = [
 
 from software_home import TABLA as SOFTWARE_HOME
 TABLA.extend(SOFTWARE_HOME)
+from carrusel_web import TABLA as CARRUSEL_WEB
+TABLA.extend(CARRUSEL_WEB)

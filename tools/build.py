@@ -2315,6 +2315,30 @@ def apply_demos_home():
     S[INDEX] = h[:s] + f'<div class="bq-demos">{contenido}</div>' + h[e:]
 
 
+def apply_carrusel_web():
+    """Sección «Desarrollo web»: la cuadrícula de tarjetas de la plantilla se sustituye por el carrusel
+    en abanico (tools/carrusel_web.py). Mismo HTML en el módulo y en el HTML inicial. El título, la
+    Fórmula Banteq y el resto de la sección no cambian."""
+    import carrusel_web as CW
+    contenido = CW.interior()
+    assert "`" not in contenido and "$" not in contenido and "\\" not in contenido
+    t = S[HOME_MOD]
+    marca = "className:`framer-g2q30q`"
+    assert t.count(marca) == 1, "no se encuentra la cuadrícula de la sección Desarrollo web"
+    a, b = jsx.call_containing(t, t.find(marca))
+    props = ",".join(f'"{"className" if k == "class" else k}":`{v}`' for k, v in CW.ATRIBUTOS.items())
+    # Envuelto en otro <div>: el efecto de entrada de Framer clona este nodo y le quita el id.
+    S[HOME_MOD] = (t[:a] + "g(`div`,{className:`bqc-marco`,children:g(`div`,{" + props + ",dangerouslySetInnerHTML:{__html:`"
+                   + contenido + "`}})})" + t[b:])
+    h = S[INDEX]
+    marca = '<div class="framer-g2q30q"'
+    assert h.count(marca) == 1
+    i = h.find(marca)
+    j = html_element_extent(h, i, "div")
+    attrs = " ".join(f'{k}="{html.escape(v)}"' for k, v in CW.ATRIBUTOS.items())
+    S[INDEX] = h[:i] + f'<div class="bqc-marco"><div {attrs}>{contenido}</div></div>' + h[j:]
+
+
 def apply_software_home():
     """Inserta el caso de software entre desarrollo y proyectos en HTML y React."""
     from software_home import interior
@@ -3201,6 +3225,7 @@ def main():
     apply_project_links()
     apply_formula_home()
     apply_demos_home()
+    apply_carrusel_web()
     apply_software_home()
     remove_contact_page()
     apply_alts()
