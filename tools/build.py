@@ -2339,6 +2339,30 @@ def apply_carrusel_web():
     S[INDEX] = h[:i] + f'<div class="bqc-marco"><div {attrs}>{contenido}</div></div>' + h[j:]
 
 
+def apply_galeria_proyectos():
+    """Sección «Proyectos» de la portada: el carrusel de la plantilla se sustituye por la pila de portadas
+    (tools/galeria_proyectos.py). Mismo HTML en el módulo y en el HTML inicial. El título, «Ver todos los
+    proyectos», /proyectos y las fichas no cambian."""
+    import galeria_proyectos as GP
+    contenido = GP.interior()
+    assert "`" not in contenido and "$" not in contenido and "\\" not in contenido
+    for pr in C.PROYECTOS:
+        for w in GP.ANCHOS:
+            assert (OUT / "banteq" / "proyectos" / f"{pr['slug']}-{w}.webp").exists(), f"falta la portada de {pr['slug']} (galeria_proyectos.PORTADAS)"
+    t = S[HOME_MOD]
+    marca = "className:`framer-b762eb`,children:"
+    assert t.count(marca) == 1, "no se encuentra el carrusel de la sección Proyectos"
+    a = t.find(marca) + len(marca)
+    assert t.startswith("g(", a)
+    b = jsx.match_bracket(t, a + 1)
+    S[HOME_MOD] = t[:a] + "g(`div`,{className:`bqp-marco`,dangerouslySetInnerHTML:{__html:`" + contenido + "`}})" + t[b:]
+    h = S[INDEX]
+    assert h.count('<div class="framer-b762eb"') == 1
+    i = h.find('<div class="framer-b762eb"')
+    j = html_element_extent(h, i, "div")
+    S[INDEX] = h[:h.find(">", i) + 1] + f'<div class="bqp-marco">{contenido}</div></div>' + h[j:]
+
+
 def apply_software_home():
     """Inserta el caso de software entre desarrollo y proyectos en HTML y React."""
     from software_home import interior
@@ -3226,6 +3250,7 @@ def main():
     apply_formula_home()
     apply_demos_home()
     apply_carrusel_web()
+    apply_galeria_proyectos()
     apply_software_home()
     remove_contact_page()
     apply_alts()

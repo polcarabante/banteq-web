@@ -2072,3 +2072,120 @@
     for (const c of cambios) for (const x of c.addedNodes) if (x.nodeType === 1 && (x.classList.contains("bqc") || x.querySelector(".bqc"))) return buscar();
   }).observe(document.documentElement, { childList: true, subtree: true });
 })();
+
+
+// Pila de proyectos de la portada (tools/galeria_proyectos.py; geometría y movimiento en banteq.css, .bqp).
+// Aquí solo se decide cuál está abierta. El scroll no se toca.
+(() => {
+  const montados = new WeakSet();
+
+  const montar = (raiz) => {
+    if (montados.has(raiz)) return;
+    montados.add(raiz);
+    const pila = raiz.querySelector(".bqp-pila");
+    const proyectos = [...pila.children];
+    const zonas = proyectos.map((p) => p.querySelector(".bqp-zona"));
+    let abierta = -1;
+    let cierre = 0;
+    let entrada = null; // [arriba, abajo] de la franja por la que entró el cursor, en la escena
+    let reposo = []; // [arriba, abajo] de cada franja con la pila cerrada
+    let tactil = false;
+    let abiertaAlTocar = -1;
+
+    const soltarEntrada = () => {
+      entrada = null;
+      proyectos.forEach((p) => p.classList.remove("bqp-entrada"));
+    };
+    const medir = (z) => [z.offsetTop, z.offsetTop + z.offsetHeight];
+    const abrir = (i, conCursor) => {
+      clearTimeout(cierre);
+      if (i === abierta) return;
+      soltarEntrada();
+      if (abierta < 0) reposo = zonas.map(medir);
+      if (conCursor && i >= 0) {
+        // Se mide antes de cambiar: la franja se aparta, pero su sitio sigue activo bajo el cursor.
+        entrada = medir(zonas[i]);
+      }
+      abierta = i;
+      proyectos.forEach((p, k) => {
+        p.style.setProperty("--d", String(Math.abs(k - i)));
+        p.classList.toggle("bqp-antes", i >= 0 && k < i);
+        p.classList.toggle("bqp-abierta", k === i);
+        p.classList.toggle("bqp-despues", i >= 0 && k > i);
+        if (i >= 0) p.classList.toggle("bqp-actual", k === i);
+      });
+      if (entrada) {
+        // Hasta la captura abierta, para que entre ambas no quede un hueco que la cerraría.
+        const [arriba, abajo] = medir(zonas[i]);
+        entrada = [Math.min(entrada[0], arriba), Math.max(entrada[1], abajo)];
+        proyectos[i].style.setProperty("--ea", `${entrada[0]}px`);
+        proyectos[i].style.setProperty("--eh", `${entrada[1] - entrada[0]}px`);
+        proyectos[i].classList.add("bqp-entrada");
+      }
+    };
+    const cerrarPronto = () => {
+      clearTimeout(cierre);
+      cierre = setTimeout(() => {
+        // Con el foco del teclado dentro de la pila, se vuelve a la enfocada.
+        abrir(zonas.findIndex((z) => z.matches(":focus-visible")));
+      }, 90);
+    };
+
+    pila.addEventListener("pointerover", (e) => {
+      if (e.pointerType === "touch") return;
+      let i = zonas.indexOf(e.target);
+      if (i < 0 && abierta >= 0) {
+        // Con muchas franjas, al salir de una se puede caer donde había otra en reposo: se pasa a ella
+        // en vez de cerrar la pila y volver a abrirla.
+        const caja = pila.getBoundingClientRect();
+        const y = e.clientY - caja.top;
+        const x = Math.abs(e.clientX - caja.left - caja.width / 2);
+        if (x < zonas[abierta].offsetWidth / 2) i = reposo.findIndex(([a, b]) => y >= a && y < b);
+      }
+      if (i < 0) cerrarPronto();
+      else abrir(i, true);
+    });
+    pila.addEventListener("pointermove", (e) => {
+      if (!entrada || e.pointerType === "touch") return;
+      const y = e.clientY - pila.getBoundingClientRect().top;
+      if (y < entrada[0] || y > entrada[1]) soltarEntrada();
+    });
+    pila.addEventListener("pointerleave", (e) => {
+      if (e.pointerType !== "touch") cerrarPronto();
+    });
+
+    pila.addEventListener("focusin", (e) => {
+      const i = zonas.indexOf(e.target);
+      if (i >= 0 && e.target.matches(":focus-visible")) abrir(i);
+    });
+    pila.addEventListener("focusout", (e) => {
+      if (!pila.contains(e.relatedTarget) && !tactil) cerrarPronto();
+    });
+    pila.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") abrir(-1);
+    });
+
+    // Táctil: el primer toque despliega y el segundo abre; tocar fuera recoge la pila. En window y en
+    // captura, para adelantarse a la navegación de las páginas traducidas (banteq-i18n.js).
+    window.addEventListener("pointerdown", (e) => {
+      tactil = e.pointerType === "touch";
+      abiertaAlTocar = abierta;
+    }, true);
+    window.addEventListener("click", (e) => {
+      if (!tactil || !raiz.isConnected) return;
+      const i = zonas.indexOf(e.target);
+      if (i >= 0 && i !== abiertaAlTocar && e.detail !== 0) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        abrir(i);
+      } else if (!raiz.contains(e.target) || e.target === pila) abrir(-1);
+    }, true);
+  };
+
+  const buscar = () => document.querySelectorAll(".bqp").forEach(montar);
+  buscar();
+  // Framer puede volver a montar la sección al hidratar o al cambiar de página.
+  new MutationObserver((cambios) => {
+    for (const c of cambios) for (const x of c.addedNodes) if (x.nodeType === 1 && (x.classList.contains("bqp") || x.querySelector(".bqp"))) return buscar();
+  }).observe(document.documentElement, { childList: true, subtree: true });
+})();

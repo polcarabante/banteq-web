@@ -509,9 +509,18 @@ cuadrado opaco con el logotipo de Banteq; el carrusel pasa por detrás. Su conte
 
 El aspecto (tamaño, esquinas, fondo, sombra) está en `assets-banteq/web/banteq.css`.
 
+### Pila de proyectos (home)
+
+La sección «Proyectos» de la portada muestra las portadas reales de los clientes en una pila vertical
+en perspectiva; al señalar, enfocar o tocar una, se endereza y se ve entera. HTML en
+`tools/galeria_proyectos.py`, geometría y movimiento en `banteq.css` (`.bqp`) y estado en `banteq.js`.
+Los proyectos, enlaces y el total salen de `PROYECTOS` y `WEB_PROYECTO` (`tools/contenido.py`). Para
+añadir uno: su captura de 1440×900 en `assets-banteq/capturas/`, su línea en `PORTADAS`,
+`python3 tools/galeria_proyectos.py` (genera los WebP) y `npm run prerender`.
+
 ## Demo de la tarjeta de Margon
 
-En el carrusel de proyectos (y en `/proyectos`), la tarjeta de Margon enseña una grabación real de
+En `/proyectos`, la tarjeta de Margon enseña una grabación real de
 su web encima de la imagen fija: el cursor va hasta «¿Qué hace Margon dentro de un tren?», hace
 clic y corre la animación de la propia web hasta el interior del coche.
 
