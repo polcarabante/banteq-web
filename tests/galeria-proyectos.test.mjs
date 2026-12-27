@@ -14,6 +14,11 @@ for (const [pagina, base] of [["index.html", "/proyectos/"], ["ca/index.html", "
     const pila = html.slice(html.indexOf('class="bqp-pila"'), html.indexOf("</b></p>", html.indexOf('class="bqp-total"')));
     assert.deepEqual([...pila.matchAll(/class="bqp-zona" href="([^"]+)"/g)].map((m) => m[1]), slugs.map((s) => base + s));
     assert.ok(pila.endsWith(`<b>${slugs.length}`));
+    // Las vistas interiores son capas de su proyecto: ni enlaces nuevos ni capturas repetidas.
+    const capturas = [...pila.matchAll(/<img src="([^"]+)"/g)].map((m) => m[1]);
+    assert.ok(capturas.length > slugs.length);
+    assert.equal(new Set(capturas).size, capturas.length);
+    assert.equal(pila.split('class="bqp-capa"').length - 1, capturas.length);
     for (const web of ["https://margon-web.vercel.app/", "https://rentupcapital.com"]) assert.ok(pila.includes(`href="${web}"`), web);
     for (const [f] of pila.matchAll(/\/banteq\/proyectos\/[a-z-]+-\d+\.webp/g)) assert.ok(existsSync(new URL("." + f, raiz)), f);
     for (const s of slugs) assert.ok(existsSync(new URL(`.${base}${s}/index.html`, raiz)), s);

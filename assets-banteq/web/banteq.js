@@ -2032,17 +2032,20 @@
     montados.add(raiz);
     const pila = raiz.querySelector(".bqp-pila");
     const proyectos = [...pila.children];
-    const zonas = proyectos.map((p) => p.querySelector(".bqp-zona"));
+    // Las capas de todos los proyectos, de la más lejana a la más cercana (la portada y otras páginas).
+    const capas = [...pila.querySelectorAll(".bqp-capa")];
+    const zonas = capas.map((c) => c.querySelector(".bqp-zona"));
     let abierta = -1;
     let cierre = 0;
     let entrada = null; // [arriba, abajo] de la franja por la que entró el cursor, en la escena
     let reposo = []; // [arriba, abajo] de cada franja con la pila cerrada
     let tactil = false;
     let abiertaAlTocar = -1;
+    let toque = [0, 0];
 
     const soltarEntrada = () => {
       entrada = null;
-      proyectos.forEach((p) => p.classList.remove("bqp-entrada"));
+      capas.forEach((c) => c.classList.remove("bqp-entrada"));
     };
     const medir = (z) => [z.offsetTop, z.offsetTop + z.offsetHeight];
     const abrir = (i, conCursor) => {
@@ -2055,20 +2058,21 @@
         entrada = medir(zonas[i]);
       }
       abierta = i;
-      proyectos.forEach((p, k) => {
-        p.style.setProperty("--d", String(Math.abs(k - i)));
-        p.classList.toggle("bqp-antes", i >= 0 && k < i);
-        p.classList.toggle("bqp-abierta", k === i);
-        p.classList.toggle("bqp-despues", i >= 0 && k > i);
-        if (i >= 0) p.classList.toggle("bqp-actual", k === i);
+      capas.forEach((c, k) => {
+        c.style.setProperty("--d", String(Math.abs(k - i)));
+        c.style.setProperty("--k", String(Math.max(1, k < i ? i : capas.length - 1 - i)));
+        c.classList.toggle("bqp-antes", i >= 0 && k < i);
+        c.classList.toggle("bqp-abierta", k === i);
+        c.classList.toggle("bqp-despues", i >= 0 && k > i);
       });
+      if (i >= 0) proyectos.forEach((p) => p.classList.toggle("bqp-actual", p.contains(capas[i])));
       if (entrada) {
         // Hasta la captura abierta, para que entre ambas no quede un hueco que la cerraría.
         const [arriba, abajo] = medir(zonas[i]);
         entrada = [Math.min(entrada[0], arriba), Math.max(entrada[1], abajo)];
-        proyectos[i].style.setProperty("--ea", `${entrada[0]}px`);
-        proyectos[i].style.setProperty("--eh", `${entrada[1] - entrada[0]}px`);
-        proyectos[i].classList.add("bqp-entrada");
+        capas[i].style.setProperty("--ea", `${entrada[0]}px`);
+        capas[i].style.setProperty("--eh", `${entrada[1] - entrada[0]}px`);
+        capas[i].classList.add("bqp-entrada");
       }
     };
     const cerrarPronto = () => {
@@ -2102,6 +2106,15 @@
       if (e.pointerType !== "touch") cerrarPronto();
     });
 
+    // Las capas secundarias abren la ficha con el enlace de su proyecto (y las teclas de pestaña nueva).
+    pila.addEventListener("click", (e) => {
+      const i = zonas.indexOf(e.target);
+      if (i < 0 || e.target.tagName === "A") return;
+      const { ctrlKey, metaKey, shiftKey } = e;
+      capas[i].closest(".bqp-proyecto").querySelector("a.bqp-zona")
+        .dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true, view: window, ctrlKey, metaKey, shiftKey }));
+    });
+
     pila.addEventListener("focusin", (e) => {
       const i = zonas.indexOf(e.target);
       if (i >= 0 && e.target.matches(":focus-visible")) abrir(i);
@@ -2118,10 +2131,20 @@
     window.addEventListener("pointerdown", (e) => {
       tactil = e.pointerType === "touch";
       abiertaAlTocar = abierta;
+      toque = [e.clientX, e.clientY];
     }, true);
     window.addEventListener("click", (e) => {
       if (!tactil || !raiz.isConnected) return;
-      const i = zonas.indexOf(e.target);
+      // En franjas estrechas el navegador puede dar el toque a la vecina: cuenta dónde cayó el dedo.
+      const [x, y] = toque;
+      let i = zonas.indexOf(e.target);
+      if (i >= 0) {
+        const real = zonas.findIndex((z) => {
+          const c = z.getBoundingClientRect();
+          return x >= c.left && x < c.right && y >= c.top && y < c.bottom;
+        });
+        if (real >= 0) i = real;
+      }
       if (i >= 0 && i !== abiertaAlTocar && e.detail !== 0) {
         e.preventDefault();
         e.stopImmediatePropagation();

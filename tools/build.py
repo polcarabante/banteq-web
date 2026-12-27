@@ -2347,8 +2347,9 @@ def apply_galeria_proyectos():
     contenido = GP.interior()
     assert "`" not in contenido and "$" not in contenido and "\\" not in contenido
     for pr in C.PROYECTOS:
-        for w in GP.ANCHOS:
-            assert (OUT / "banteq" / "proyectos" / f"{pr['slug']}-{w}.webp").exists(), f"falta la portada de {pr['slug']} (galeria_proyectos.PORTADAS)"
+        for nombre, _, _ in GP.CAPTURAS[pr["slug"]]:
+            for w in GP.ANCHOS:
+                assert (OUT / "banteq" / "proyectos" / f"{pr['slug']}-{nombre}-{w}.webp").exists(), f"falta la captura {nombre} de {pr['slug']}: python3 tools/galeria_proyectos.py"
     t = S[HOME_MOD]
     marca = "className:`framer-b762eb`,children:"
     assert t.count(marca) == 1, "no se encuentra el carrusel de la sección Proyectos"
