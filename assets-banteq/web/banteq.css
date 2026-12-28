@@ -4261,6 +4261,73 @@ dialog.bq-fx.bq-fx-cerrando::backdrop {
  .bqs-app {font-size:12.5px}
 }
 
+/* Panel «Nara by Banteq», delante del de Atik (tools/software_nara.py, 2026-12-28) */
+.bqn-panel {--bqn-serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;grid-template-columns:minmax(0,1.9fr) minmax(0,.86fr);background:radial-gradient(ellipse at 0% 100%,#dfe9dc,transparent 58%),linear-gradient(110deg,#f3ecdc,#f1ebe0 50%,#e6ece0)}
+.bqn-panel+.bqs-panel {margin-top:clamp(20px,2.4vw,32px)}
+.bqn-panel .bqs-side-l {padding:0 clamp(0px,1.5vw,24px) 0 0}
+.bqs h3.bqn-title {margin-bottom:26px;font-size:clamp(24px,2.1vw,31px);font-weight:500;line-height:1.12;letter-spacing:-.045em}
+.bqn-panel .bqs-features li {border-color:#1f473322;padding:18px 0;gap:18px}
+.bqn-panel .bqs-features li>svg {width:30px;height:30px;padding-right:18px;border-color:#1f473322;color:#1f4733}
+.bqn-panel .bqs-features h4 {font-size:clamp(17px,1.4vw,20px);line-height:1.2;letter-spacing:-.035em}
+.bqn-panel .bqs-features p {color:#3c4038}
+.bqn-app {background:#f7f2e7;color:#1f2a24}
+.bqn-body {display:grid;grid-template-columns:.62fr 1.25fr 1.25fr;min-height:420px}
+.bqn-nav {padding:20px 12px;background:#143224;color:#f7f2e7}
+.bqn-logo {display:flex;flex-wrap:wrap;align-items:center;gap:0 7px;padding:0 8px 20px}
+.bqn-logo svg {width:24px;height:24px}
+.bqn-logo b {font:500 23px/1.1 var(--bqn-serif);letter-spacing:-.01em}
+.bqn-logo small {width:100%;padding-left:31px;font-size:11px;color:#cfdacd}
+.bqn-nav ul {display:grid;gap:3px}
+.bqn-nav li {display:flex;align-items:center;gap:10px;padding:10px;border-radius:9px;color:#dfe8da}
+.bqn-nav li.on {background:#f7f2e7;color:#143224;font-weight:600}
+.bqn-nav li svg {width:16px;height:16px}
+.bqs .bqn-day>h4,.bqs .bqn-share>h4 {font:500 23px/1.2 var(--bqn-serif);letter-spacing:-.015em}
+.bqn-day {display:flex;flex-direction:column;padding:24px 20px}
+.bqn-day ul {margin-top:12px}
+.bqn-day li {display:flex;align-items:center;gap:14px;padding:13px 10px;border-top:1px solid #1f473320}
+.bqn-day li.on {margin:0 -2px;padding-inline:12px;border-color:transparent;border-radius:12px;background:#1f4733;color:#fffdf7}
+.bqn-day li.on+li {border-color:transparent}
+.bqn-day li>b {font-weight:500;font-size:13px;font-variant-numeric:tabular-nums}
+.bqn-day li>div {flex:1;min-width:0}
+.bqn-day strong,.bqn-day small {display:block}
+.bqn-day li strong {font:500 17px/1.25 var(--bqn-serif)}
+.bqn-day small {font-size:11.5px;color:#545e55}
+.bqn-day li.on small {color:#d9e3d6}
+.bqn-day li svg {width:17px;height:17px;color:#1f4733}
+.bqn-pack {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding:14px 10px 0;border-top:1px solid #1f473340;font-size:13px}
+.bqn-pack strong {font-weight:600}
+.bqn-pack>span,.bqn-part>span {padding:4px 10px;border-radius:99px;background:#f3e6c8;color:#6a4b0d;font-size:11.5px;font-weight:600;white-space:nowrap}
+.bqn-share {align-self:center;margin:18px 18px 18px 0;padding:20px;border-radius:16px;background:#fffdf7;box-shadow:0 10px 30px #1432241a}
+.bqn-share .bqs-cap {margin-bottom:14px;color:#4c584f}
+.bqn-share .bqs-cap:before {background:#1f4733}
+.bqn-part {display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;border-bottom:1px solid #1f473320;font-size:13.5px}
+.bqn-share>h4 {margin-bottom:8px}
+.bqn-part strong {font-weight:500}
+.bqn-part>.yes {background:#e0e8dc;color:#1f4733}
+.bqn-part>.no {background:#efe9dc;color:#545e55}
+.bqn-share p {min-height:40px;margin:14px 0;font-size:13px;line-height:1.5;color:#3c4a41}
+.bqn-share label {display:flex;align-items:center;justify-content:center;min-height:44px;padding:10px;border-radius:9px;background:#1f4733;color:#fffdf7;font-size:13px;font-weight:500;text-align:center;cursor:pointer}
+.bqn-share label:hover {background:#143224}
+@media(max-width:1180px){
+ .bqn-panel {grid-template-columns:minmax(0,1fr)}
+ .bqn-panel .bqs-side-l {order:-1}
+ .bqn-panel .bqs-features li {padding:0}
+ .bqn-panel .bqs-features li>svg {padding:0;border:0}
+}
+@media(max-width:900px){
+ .bqn-body {grid-template-columns:1fr 1fr;min-height:0}
+ .bqn-nav {grid-column:1/-1;padding:14px 16px}
+ .bqn-nav ul {display:none}
+ .bqn-logo {padding:0}
+ .bqn-logo small {width:auto;padding:0}
+}
+@media(max-width:620px){
+ .bqn-panel .bqs-side-l {padding:0}
+ .bqn-body {grid-template-columns:minmax(0,1fr)}
+ .bqn-share {margin:0 12px 12px}
+ .bqn-pack {margin-top:6px}
+}
+
 /* Carrusel en abanico de «Desarrollo web» (tools/carrusel_web.py; movimiento en banteq.js) */
 .bqc-marco {width:100%}
 .bqc,.bqc * {box-sizing:border-box}

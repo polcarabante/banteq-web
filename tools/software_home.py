@@ -1,5 +1,7 @@
-"""Caso interactivo de software interno para la portada (panel «Atik by Banteq», 2026-12-17)."""
+"""Software de la portada: primero Nara (software_nara.py) y después Atik (2026-12-17)."""
 from html import escape
+
+from software_nara import panel as panel_nara
 
 DEMO = "https://demo-banteq-inmobiliario.vercel.app/#demo"
 TABLA = [
@@ -136,6 +138,7 @@ def interior(lang=0):
 <div class="bqs-head-l"><div class="bqs-tag"><span>004</span>{t[0]}</div><h2 id="bqs-title">{t[1]}</h2></div>
 <div class="bqs-head-r"><p>{t[2]}</p><a class="bqs-primary" href="#hablemos">{t[3]}<span aria-hidden="true">↗</span></a></div>
 </div>
+{panel_nara(lang)}
 <div class="bqs-panel">
 <div class="bqs-side-l"><ul class="bqs-features">{features}</ul>
 <a class="bqs-primary" href="{DEMO}" target="_blank" rel="noopener noreferrer">{t[10]}<span aria-hidden="true">↗</span></a></div>

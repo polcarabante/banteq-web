@@ -23,10 +23,13 @@ const BASE = `http://127.0.0.1:${PORT}`;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Solo las rutas de Framer: las guías HTML y la portada ya se entregan completas.
+// Con --solo=/ca,/en se repiten solo esas (p. ej., si cambia un bloque de la portada).
+const solo = process.argv.find((a) => a.startsWith("--solo="))?.slice(7).split(",");
 const sitemap = readFileSync(ROOT + "public/sitemap.xml", "utf8");
 const paths = [...sitemap.matchAll(/<loc>https?:\/\/[^/]+(\/[^<]*)<\/loc>/g)]
   .map(match => match[1])
-  .filter(path => path !== "/" && readFileSync(ROOT + "public" + path + "/index.html", "utf8").includes('<div id="main"'));
+  .filter(path => path !== "/" && readFileSync(ROOT + "public" + path + "/index.html", "utf8").includes('<div id="main"'))
+  .filter(path => !solo || solo.includes(path));
 
 const server = spawn("node", [ROOT + "tools/servidor-local.mjs"], { env: { ...process.env, PORT: String(PORT) }, stdio: "ignore" });
 await wait(900);

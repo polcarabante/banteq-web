@@ -324,5 +324,7 @@ TABLA = [
 
 from software_home import TABLA as SOFTWARE_HOME
 TABLA.extend(SOFTWARE_HOME)
+from software_nara import TABLA as SOFTWARE_NARA
+TABLA.extend(fila for fila in SOFTWARE_NARA if fila not in SOFTWARE_HOME)
 from carrusel_web import TABLA as CARRUSEL_WEB
 TABLA.extend(CARRUSEL_WEB)
