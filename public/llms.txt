@@ -13,10 +13,10 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 
 ## Servicios
 
-- [Automatización de procesos](https://banteq.com/automatizacion-procesos): Automatiza las citas por WhatsApp Business, el seguimiento en tu CRM y el registro de pedidos y facturas. Prueba las demos de Banteq para pymes de toda España.
-- [Software a medida de uso interno](https://banteq.com/software-a-medida): Sustituimos Excel dispersos y correos por una herramienta privada a medida, solo para tu equipo, con usuarios y permisos. Para pymes de Barcelona y toda España.
+- [Automatización de procesos](https://banteq.com/automatizacion-procesos): Automatizamos pedidos, citas, facturas y correos de pymes con las herramientas que ya usas. En Barcelona, el Vallès y en remoto en toda España.
+- [Software a medida de uso interno](https://banteq.com/software-a-medida): Software de gestión a medida para pymes: cambia Excel dispersos por una herramienta privada con usuarios y permisos. Barcelona, el Vallès y toda España.
 - [Inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial): Asistentes de IA para pymes de Barcelona y el Vallès: leen documentos, clasifican correos y preparan borradores. Tu equipo revisa y decide.
-- [Automatización con n8n e integración de herramientas](https://banteq.com/automatizacion-n8n): Implantamos n8n en empresas de Barcelona y el Vallès: conectamos correo, Excel, CRM, ERP y tu web, en la nube o en tu servidor, con avisos si algo falla.
+- [Automatización con n8n e integración de herramientas](https://banteq.com/automatizacion-n8n): Consultoría n8n para pymes: conectamos correo, Excel, CRM, ERP y tu web, en la nube o en tu servidor. En Barcelona y en remoto en toda España.
 - [Desarrollo web a medida](https://banteq.com/desarrollo-web): Desarrollo web gratis si dos clientes nuevos contratan por recomendación tuya en el primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.
 - [Mantenimiento web para empresas](https://banteq.com/mantenimiento-web): Mantenimiento web con cuota mínima de 35 €/mes + IVA y permanencia de 12 meses. Web o rediseño gratis si dos negocios recomendados contratan en un año.
 - [Calculadora de ahorro: seguimiento de retrasos](https://banteq.com/automatizaciones/seguimiento/ahorro): Calcula las horas y los euros que libera automatizar los avisos de retraso a clientes y el seguimiento de quién no responde.
@@ -50,11 +50,11 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 ## Català
 
 - [Català](https://banteq.com/ca)
-- [Automatització de processos](https://banteq.com/ca/automatitzacio-processos): Automatitza les cites per WhatsApp Business, el seguiment al CRM i el registre de comandes i factures. Prova les demostracions de Banteq per a pimes.
-- [Programari a mida d’ús intern](https://banteq.com/ca/programari-a-mida): Substituïm Excel dispersos i correus per una eina privada a mida, només per al teu equip, amb usuaris i permisos. Per a pimes de Barcelona i de tot Espanya.
+- [Automatització de processos](https://banteq.com/ca/automatitzacio-processos): Som una empresa per automatitzar processos de pimes: comandes, cites, factures i correus, amb les eines que ja fas servir. Barcelona, el Vallès i en remot.
+- [Programari a mida d’ús intern](https://banteq.com/ca/programari-a-mida): Programari de gestió a mida per a pimes: canvia Excels dispersos per una eina privada amb usuaris i permisos. Barcelona, el Vallès i tot Espanya.
 - [Intel·ligència artificial per a empreses](https://banteq.com/ca/intelligencia-artificial): Assistents d'IA per a pimes de Barcelona i el Vallès: llegeixen documents, classifiquen correus i preparen esborranys. El teu equip revisa i decideix.
 - [Automatització amb n8n i integració d'eines](https://banteq.com/ca/automatitzacio-n8n): Implantem n8n a empreses de Barcelona i el Vallès: connectem correu, Excel, CRM, ERP i el teu web, al núvol o al teu servidor, amb avisos si falla.
-- [Desenvolupament web a mida](https://banteq.com/ca/desenvolupament-web): Web nou o redisseny gratis si dos negocis recomanats contracten en un any. Quota mínima de manteniment de 35 €/mes + IVA amb 12 mesos de permanència.
+- [Desenvolupament web a mida](https://banteq.com/ca/desenvolupament-web): Desenvolupament web gratis si dos negocis recomanats contracten el primer any. Manteniment des de 35 €/mes + IVA, mínim 12 mesos. Barcelona i el Vallès.
 - [Manteniment web per a empreses](https://banteq.com/ca/manteniment-web): Manteniment web amb quota mínima de 35 €/mes + IVA i permanència de 12 mesos. Web o redisseny gratis si dos negocis recomanats contracten el primer any.
 - [Prova-ho amb la teva factura](https://banteq.com/ca/automatitzacions/factures): Puja una factura en PDF, imatge o Facturae i mira com se'n llegeixen les dades, es validen i es registren en un ERP de prova.
 - [Pregunta-li al teu document](https://banteq.com/ca/automatitzacions/assistent): Puja un manual o un procediment i fes-li preguntes: l'assistent respon amb el document, cita la secció i avisa si no ho sap.

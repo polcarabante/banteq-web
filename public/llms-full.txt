@@ -9,7 +9,7 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 ### Automatización de procesos para pymes
 
 URL: https://banteq.com/automatizacion-procesos
-Actualizado: 2026-12-17
+Actualizado: 2026-12-28
 Idioma: es
 
 Conectamos WhatsApp Business con tu agenda y tu CRM para que cada cita quede registrada.
@@ -39,6 +39,17 @@ Si elige las 16:00, el sistema vuelve a comprobar el hueco, registra la cita y e
 - **Ventas y CRM.** Contactos clasificados, respuestas personalizadas, seguimiento automático y un CRM siempre al día.
 - **Informes y datos.** Informes automáticos, métricas semanales y alertas para decidir con información al día.
 - **Conexión entre herramientas.** Correo, Drive, Excel, CRM, ERP o WhatsApp conectados entre sí, para que la información pase de una a otra sin copiar y pegar.
+
+#### Automatización de pedidos por correo, web y WhatsApp
+
+Automatizar los pedidos es hacer que cada pedido entre solo en tu Excel, tu ERP o tu programa de gestión, llegue por donde llegue, y que una persona revise únicamente los que tienen algo dudoso.
+
+- **Entrada.** El pedido llega por correo, en un PDF, por el formulario de la web o por WhatsApp.
+- **Lectura y comprobación.** Se extraen el cliente, las referencias y las cantidades, y se comparan con tu catálogo y tus fichas de cliente.
+- **Registro.** Si todo cuadra, el pedido se crea en tu programa y el cliente recibe la confirmación.
+- **Excepciones.** Si falta un dato, la referencia no existe o el pedido parece repetido, pasa a tu equipo con el mensaje original al lado.
+
+Si el problema es que los pedidos viven en varios Excel, quizá te convenga un [software de gestión a medida](https://banteq.com/software-a-medida). Para valorar tu caso, [cuéntanos cómo te llegan los pedidos](https://banteq.com/#hablemos).
 
 #### Ejemplos de automatizaciones
 
@@ -159,12 +170,12 @@ Sí. El análisis, el desarrollo y la formación pueden hacerse en remoto, así 
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Cuéntanos tu caso](https://banteq.com/#hablemos) y te proponemos un primer paso razonable.
 
-También te puede interesar: [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial), [automatización con n8n](https://banteq.com/automatizacion-n8n), [software a medida](https://banteq.com/software-a-medida) y [diseño web para pymes](https://banteq.com/desarrollo-web).
+También te puede interesar: [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial), [automatización con n8n](https://banteq.com/automatizacion-n8n), [software a medida](https://banteq.com/software-a-medida) y [diseño web para pymes](https://banteq.com/desarrollo-web). Y si quieres leer más antes de decidir, están nuestras [guías de automatización para pymes](https://banteq.com/guias).
 
 ### Software a medida de uso interno para pymes
 
 URL: https://banteq.com/software-a-medida
-Actualizado: 2026-12-17
+Actualizado: 2026-12-28
 Idioma: es
 
 Una herramienta privada, hecha para cómo trabaja tu equipo, que sustituye a los Excel dispersos y a los correos.
@@ -205,6 +216,12 @@ El acceso es con usuario y se controla por roles. Estos son roles de ejemplo; lo
 | Oficina / administración | Pedidos, clientes, facturación y entregas | Fichas de clientes, pedidos y estados |
 | Comercial | Sus clientes y sus pedidos | Sus presupuestos y las notas de seguimiento |
 | Almacén o técnico de campo | Solo las tareas, entregas o partes que tiene asignados | El estado de sus tareas y el parte de trabajo |
+
+#### Software de gestión a medida: CRM, pedidos y stock
+
+Un software de gestión a medida reúne en una sola aplicación lo que hoy llevas en hojas sueltas: clientes, presupuestos, pedidos, stock y facturación. Tiene los campos y los pasos de tu empresa, sin módulos que no vas a usar.
+
+Se puede empezar solo por una parte, como un CRM a medida para el equipo comercial, y añadir el resto cuando esa parte ya funcione. Si ya tienes un ERP que cumple, lo mantenemos y conectamos la herramienta con él. Mira cómo se ve en la [demostración de CRM](https://banteq.com/automatizaciones/crm).
 
 #### Qué se puede construir
 
@@ -332,7 +349,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Consultor n8n: automatización e integración de herramientas
 
 URL: https://banteq.com/automatizacion-n8n
-Actualizado: 2026-12-17
+Actualizado: 2026-12-28
 Idioma: es
 
 Tus programas, conectados entre sí: la información pasa de uno a otro sin copiar y pegar.
@@ -340,6 +357,14 @@ Tus programas, conectados entre sí: la información pasa de uno a otro sin copi
 La mayoría de las empresas ya tiene buenas herramientas. El problema es que no se hablan: el pedido está en un programa, el cliente en otro y la factura en un tercero, y alguien dedica parte del día a pasar datos de un sitio a otro.
 
 En Banteq conectamos esas herramientas con n8n, con Make o con integraciones a medida mediante sus API, según lo que convenga a cada caso.
+
+#### Consultoría n8n en Barcelona y en toda España
+
+Si buscas un consultor de n8n para tu empresa, nos ocupamos del proyecto completo: revisamos el proceso, diseñamos el flujo, lo conectamos con tus programas, lo probamos con datos de ejemplo y formamos a quien lo va a usar. Estamos en Santa Perpètua de Mogoda: con empresas de Barcelona, Sabadell, Terrassa, Granollers o Mollet podemos vernos en persona, y con el resto de España trabajamos en remoto.
+
+Lo instalamos en la nube de n8n o en un servidor propio. Si los datos no deben salir de tu empresa, consulta [qué revisar al usar n8n en servidor propio con el RGPD](https://banteq.com/guias/n8n-servidor-propio-rgpd). Si el flujo emite facturas, revisa también [qué cambia Verifactu en las facturas automáticas](https://banteq.com/guias/verifactu-facturas-automaticas).
+
+[Cuéntanos qué programas quieres conectar](https://banteq.com/#hablemos) y cuántas veces al mes se repite la tarea.
 
 #### Cómo conectar WhatsApp con tu CRM con n8n
 
@@ -369,14 +394,6 @@ La usamos para los procesos que cruzan varias herramientas: recoger un dato, tra
 - **De varias herramientas a un informe.** Los datos se reúnen cada semana y llegan resumidos por correo.
 
 En [automatización de procesos](https://banteq.com/automatizacion-procesos) explicamos qué tareas conviene automatizar primero y cómo lo decidimos.
-
-#### Consultor n8n en Barcelona y el Vallès
-
-Si buscas un consultor de n8n para tu empresa, nos ocupamos del proyecto completo: revisamos el proceso, diseñamos el flujo, lo conectamos con tus programas, lo probamos con datos de ejemplo y formamos a quien lo va a usar. Estamos en Santa Perpètua de Mogoda: con empresas de Barcelona, Sabadell, Terrassa, Granollers o Mollet podemos vernos en persona, y con el resto de España trabajamos en remoto.
-
-Lo instalamos en la nube de n8n o en un servidor propio. Si los datos no deben salir de tu empresa, consulta [qué revisar al usar n8n en servidor propio con el RGPD](https://banteq.com/guias/n8n-servidor-propio-rgpd). Si el flujo emite facturas, revisa también [qué cambia Verifactu en las facturas automáticas](https://banteq.com/guias/verifactu-facturas-automaticas).
-
-[Cuéntanos qué programas quieres conectar](https://banteq.com/#hablemos) y cuántas veces al mes se repite la tarea.
 
 #### n8n, Make o Zapier: diferencias y cómo elegimos
 
@@ -414,6 +431,14 @@ Para que podamos valorar tu proyecto, [indícanos la tarea, los programas y el v
 
 #### Preguntas frecuentes
 
+**¿Quién puede automatizar los procesos de mi empresa con n8n en España?**
+
+Un consultor o una consultora de n8n que se ocupe del proceso completo, no solo de montar el flujo. En Banteq analizamos la tarea, diseñamos y conectamos el flujo, lo probamos, formamos a tu equipo y dejamos la documentación. Trabajamos en persona en Barcelona y el Vallès, y en remoto con empresas de toda España.
+
+**¿Cómo elijo un consultor de n8n?**
+
+Pídele que explique qué pasa cuando el flujo falla, quién lo mantiene después, dónde se guardan tus datos y qué queda documentado. Pide también que separe en el presupuesto la implantación, las licencias o el servidor y el mantenimiento, para poder comparar ofertas.
+
 **¿Necesito tener n8n contratado?**
 
 No. Si ya lo usas, trabajamos sobre tu instalación. Si no, te proponemos la opción que encaja con tu caso: la nube de n8n, un servidor propio u otra herramienta.
@@ -447,7 +472,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Desarrollo web GRATIS para autónomos y pymes
 
 URL: https://banteq.com/desarrollo-web
-Actualizado: 2026-12-20
+Actualizado: 2026-12-28
 Idioma: es
 
 Creamos tu página web o rediseñamos la que tienes. El desarrollo cuesta 0 € si dos nuevos clientes contratan por recomendación tuya en tu primer año. Mantenimiento desde 35 €/mes + IVA durante al menos 12 meses.
@@ -533,6 +558,10 @@ Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12
 **¿Qué incluye una primera fase del proyecto?**
 
 Una primera fase habitual es una web informativa con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace si lo aceptas.
+
+**¿Hacéis webs para negocios de Barcelona y Badalona?**
+
+Sí. Estamos en Santa Perpètua de Mogoda y desarrollamos webs para autónomos y pymes de Barcelona, Badalona y el Vallès. El proyecto también puede hacerse entero en remoto, así que trabajamos con negocios de toda España.
 
 **¿Trabajáis con plantillas?**
 

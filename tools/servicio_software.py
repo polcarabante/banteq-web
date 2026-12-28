@@ -16,10 +16,10 @@ SOFTWARE_ES = {
     "menu": "Software a medida",
     "principal": True,
     "nombre": "Software a medida de uso interno",
-    "title": "Software a medida para pymes: herramienta interna | Banteq",
+    "title": "Software a medida para empresas en Barcelona | Banteq",
     "descripcion": (
-        "Sustituimos Excel dispersos y correos por una herramienta privada a medida, solo para tu equipo, "
-        "con usuarios y permisos. Para pymes de Barcelona y toda España."
+        "Software de gestión a medida para pymes: cambia Excel dispersos por una herramienta privada con "
+        "usuarios y permisos. Barcelona, el Vallès y toda España."
     ),
     "h1": "Software a medida de uso interno para pymes",
     "subtitulo": "Una herramienta privada, hecha para cómo trabaja tu equipo, que sustituye a los Excel dispersos y a los correos.",
@@ -61,6 +61,10 @@ SOFTWARE_ES = {
                     ["Almacén o técnico de campo", "Solo las tareas, entregas o partes que tiene asignados", "El estado de sus tareas y el parte de trabajo"],
                 ],
             )),
+        ]),
+        ("Software de gestión a medida: CRM, pedidos y stock", [
+            ("p", "Un software de gestión a medida reúne en una sola aplicación lo que hoy llevas en hojas sueltas: clientes, presupuestos, pedidos, stock y facturación. Tiene los campos y los pasos de tu empresa, sin módulos que no vas a usar."),
+            ("p", ["Se puede empezar solo por una parte, como un CRM a medida para el equipo comercial, y añadir el resto cuando esa parte ya funcione. Si ya tienes un ERP que cumple, lo mantenemos y conectamos la herramienta con él. Mira cómo se ve en la ", ("a", "demostración de CRM", "/automatizaciones/crm"), "."]),
         ]),
         ("Qué se puede construir", [
             ("ul", [
@@ -104,10 +108,10 @@ SOFTWARE_CA = {
     "es": "software-a-medida",
     "id": "bqCaSoft1",
     "nombre": "Programari a mida d’ús intern",
-    "title": "Programari a mida per a pimes: eina interna | Banteq",
+    "title": "Programari i software a mida per a empreses | Banteq",
     "descripcion": (
-        "Substituïm Excel dispersos i correus per una eina privada a mida, només per al teu equip, "
-        "amb usuaris i permisos. Per a pimes de Barcelona i de tot Espanya."
+        "Programari de gestió a mida per a pimes: canvia Excels dispersos per una eina privada amb usuaris "
+        "i permisos. Barcelona, el Vallès i tot Espanya."
     ),
     "h1": "Programari a mida d’ús intern per a pimes",
     "subtitulo": "Una eina privada, feta per a com treballa el teu equip, que substitueix els Excel dispersos i els correus.",
@@ -149,6 +153,10 @@ SOFTWARE_CA = {
                     ["Magatzem o tècnic de camp", "Només les tasques, lliuraments o parts que té assignats", "L’estat de les seves tasques i el part de treball"],
                 ],
             )),
+        ]),
+        ("Software de gestió a mida: CRM, comandes i estoc", [
+            ("p", "Un programari o software de gestió a mida reuneix en una sola aplicació el que avui portes en fulls separats: clients, pressupostos, comandes, estoc i facturació. Té els camps i els passos de la teva empresa, sense mòduls que no faràs servir."),
+            ("p", ["Es pot començar només per una part, com un CRM a mida per a l’equip comercial, i afegir-hi la resta quan aquella part ja funcioni. Si ja tens un ERP que compleix, el mantenim i hi connectem l’eina. Mira com es veu a la ", ("a", "demostració de CRM", "/ca/automatitzacions/crm"), "."]),
         ]),
         ("Què es pot construir", [
             ("ul", [

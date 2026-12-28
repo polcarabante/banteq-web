@@ -36,8 +36,8 @@ SERVICIOS_CA = [
         "es": "automatizacion-procesos",
         "id": "bqCaAuto1",
         "nombre": "Automatització de processos",
-        "title": "Automatització de processos i WhatsApp per a pimes | Banteq",
-        "descripcion": "Automatitza les cites per WhatsApp Business, el seguiment al CRM i el registre de comandes i factures. Prova les demostracions de Banteq per a pimes.",
+        "title": "Empresa per automatitzar processos a Barcelona | Banteq",
+        "descripcion": "Som una empresa per automatitzar processos de pimes: comandes, cites, factures i correus, amb les eines que ja fas servir. Barcelona, el Vallès i en remot.",
         "h1": "Automatització de processos per a pimes",
         "subtitulo": "Connectem WhatsApp Business amb l’agenda i el CRM perquè cada cita quedi registrada.",
         "intro": [
@@ -60,6 +60,16 @@ SERVICIOS_CA = [
                     [("b", "Informes i dades. "), "Informes automàtics, mètriques setmanals i alertes per decidir amb informació al dia."],
                     [("b", "Connexió entre eines. "), "Correu, Drive, Excel, CRM, ERP o WhatsApp connectats entre si, perquè la informació passi de l'una a l'altra sense copiar i enganxar."],
                 ]),
+            ]),
+            ("Automatització de comandes per correu, web i WhatsApp", [
+                ("p", "Automatitzar les comandes és fer que cadascuna entri sola a l’Excel, a l’ERP o al programa de gestió, arribi per on arribi, i que una persona només revisi les que tenen algun dubte."),
+                ("ul", [
+                    [("b", "Entrada. "), "La comanda arriba per correu, en un PDF, pel formulari del web o per WhatsApp."],
+                    [("b", "Lectura i comprovació. "), "S’extreuen el client, les referències i les quantitats, i es comparen amb el teu catàleg i les fitxes de client."],
+                    [("b", "Registre. "), "Si tot quadra, la comanda es crea al teu programa i el client en rep la confirmació."],
+                    [("b", "Excepcions. "), "Si falta una dada, la referència no existeix o la comanda sembla repetida, passa al teu equip amb el missatge original al costat."],
+                ]),
+                ("p", ["Si el problema és que les comandes viuen en diversos Excel, potser et convé un ", ("a", "programari de gestió a mida", "/ca/programari-a-mida"), ". Per valorar el teu cas, ", ("a", "explica’ns com t’arriben les comandes", "#hablemos"), "."]),
             ]),
             ("Exemples d'automatitzacions", [
                 ("p", "Així queda una tasca quan deixa de fer-se a mà. Són exemples habituals; a la teva empresa s'adapten als teus programes i a la teva manera de treballar."),
@@ -231,6 +241,12 @@ SERVICIOS_CA = [
             "A Banteq connectem aquestes eines amb n8n, amb Make o amb integracions a mida mitjançant les seves API, segons el que convingui a cada cas.",
         ],
         "secciones": [
+            ("Consultoria n8n a Barcelona i a tot Espanya", [
+                ("p", "Si busques un consultor d'n8n per a la teva empresa, ens encarreguem del projecte sencer: revisem el procés, dissenyem el flux, el connectem amb els teus programes, el provem amb dades d'exemple i formem qui l'ha de fer servir. Som a Santa Perpètua de Mogoda: amb empreses de Barcelona, Sabadell, Terrassa, Granollers o Mollet ens podem veure en persona, i amb la resta d'Espanya treballem en remot."),
+                ("p", ["L'instal·lem al núvol d'n8n o en un servidor propi. Si les dades no han de sortir de la teva empresa, consulta ", ("a", "què cal revisar per fer servir n8n en un servidor propi amb el RGPD", "/guias/n8n-servidor-propio-rgpd"), " (en castellà). Si el flux emet factures, revisa també ", ("a", "què canvia Verifactu en les factures automàtiques", "/guias/verifactu-facturas-automaticas"), " (en castellà)."]),
+                ("p", ["Si estàs comparant proveïdors, la guia ", ("a", "com triar una empresa per automatitzar processos", "/guias/com-triar-empresa-automatitzacio-processos"), " proposa una prova amb tres comandes per comparar-los amb la mateixa tasca."]),
+                ("p", [("a", "Explica'ns quins programes vols connectar", "#hablemos"), " i quantes vegades al mes es repeteix la tasca."]),
+            ]),
             ("Què és n8n i per a què el fem servir", [
                 ("p", "n8n és una eina d'automatització que connecta aplicacions mitjançant fluxos: quan passa alguna cosa en un programa, s'executen una sèrie de passos en altres programes. Es pot fer servir al núvol d'n8n o instal·lar-se en un servidor propi, i permet afegir lògica a mida i intel·ligència artificial quan el flux ho necessita."),
                 ("p", "El fem servir per als processos que creuen diverses eines: recollir una dada, transformar-la, comprovar-la i deixar-la on ha d'estar, amb avisos si alguna cosa falla."),
@@ -252,12 +268,6 @@ SERVICIOS_CA = [
                     [("b", "De diverses eines a un informe. "), "Les dades es reuneixen cada setmana i arriben resumides per correu."],
                 ]),
                 ("p", ["A ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), " expliquem quines tasques convé automatitzar primer i com ho decidim."]),
-            ]),
-            ("Consultor n8n a Barcelona i el Vallès", [
-                ("p", "Si busques un consultor d'n8n per a la teva empresa, ens encarreguem del projecte sencer: revisem el procés, dissenyem el flux, el connectem amb els teus programes, el provem amb dades d'exemple i formem qui l'ha de fer servir. Som a Santa Perpètua de Mogoda: amb empreses de Barcelona, Sabadell, Terrassa, Granollers o Mollet ens podem veure en persona, i amb la resta d'Espanya treballem en remot."),
-                ("p", ["L'instal·lem al núvol d'n8n o en un servidor propi. Si les dades no han de sortir de la teva empresa, consulta ", ("a", "què cal revisar per fer servir n8n en un servidor propi amb el RGPD", "/guias/n8n-servidor-propio-rgpd"), " (en castellà). Si el flux emet factures, revisa també ", ("a", "què canvia Verifactu en les factures automàtiques", "/guias/verifactu-facturas-automaticas"), " (en castellà)."]),
-                ("p", ["Si estàs comparant proveïdors, la guia ", ("a", "com triar una empresa per automatitzar processos", "/guias/com-triar-empresa-automatitzacio-processos"), " proposa una prova amb tres comandes per comparar-los amb la mateixa tasca."]),
-                ("p", [("a", "Explica'ns quins programes vols connectar", "#hablemos"), " i quantes vegades al mes es repeteix la tasca."]),
             ]),
             ("n8n, Make o Zapier: diferències i com triem", [
                 ("p", "No hi ha una eina millor per a tot. Triem segons el volum d'operacions, com de sensibles són les dades, les eines que ja tens i qui mantindrà el flux després. Si ja treballes amb Make, amb Zapier o amb una altra plataforma, partim d'aquí."),
@@ -302,9 +312,9 @@ SERVICIOS_CA = [
         "es": "desarrollo-web",
         "id": "bqCaWebM1",
         "nombre": "Desenvolupament web a mida",
-        "title": "Web gratis per a pimes amb dues recomanacions | Banteq",
-        "descripcion": "Web nou o redisseny gratis si dos negocis recomanats contracten en un any. Quota mínima de manteniment de 35 €/mes + IVA amb 12 mesos de permanència.",
-        "h1": "El primer web o el redisseny et pot sortir de franc",
+        "title": "Desenvolupament web a Barcelona per a pimes | Banteq",
+        "descripcion": "Desenvolupament web gratis si dos negocis recomanats contracten el primer any. Manteniment des de 35 €/mes + IVA, mínim 12 mesos. Barcelona i el Vallès.",
+        "h1": "Desenvolupament web gratis per a autònoms i pimes",
         "subtitulo": "Creem la teva pàgina web des de zero o renovem la que tens. El desenvolupament del web informatiu et surt de franc si dos negocis que ens recomanis contracten un servei durant els teus primers 12 mesos.",
         "intro": [
             "El desenvolupament costa 200 € sense contractacions, 100 € amb una i 0 € amb dues. Quota mínima de manteniment de 35 €/mes durant un mínim de 12 mesos. Imports sense IVA.",
@@ -336,7 +346,7 @@ SERVICIOS_CA = [
                     "Avís al teu equip al moment",
                     "Integració amb el teu correu i amb les teves automatitzacions",
                 ]),
-                ("p", ["És la mateixa feina que fem a ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), ", aplicada al teu web. quan el formulari s’ha de connectar amb el CRM, el correu o el programa de gestió, ho fem amb ", ("a", "n8n o integracions a mida", "/ca/automatitzacio-n8n"), "."]),
+                ("p", ["És la mateixa feina que fem a ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), ", aplicada al teu web. Quan el formulari s’ha de connectar amb el CRM, el correu o el programa de gestió, ho fem amb ", ("a", "n8n o integracions a mida", "/ca/automatitzacio-n8n"), "."]),
                 ("p", ["Si les teves dades viuen en diversos Excel i necessites una cosa més que un web, fem ", ("a", "programari a mida d’ús intern", "/ca/programari-a-mida"), "."]),
             ]),
             ("Ràpid i ben construït", [
@@ -359,6 +369,7 @@ SERVICIOS_CA = [
                     ("Quant triga Banteq a lliurar un web informatiu?", "Lliurem un web informatiu en menys d’una setmana des que acordem l’abast del projecte i rebem els materials. Si necessites una botiga en línia o integracions amb altres eines, concretem el termini a la proposta."),
                     ("Quant costa un web?", "Si dos negocis que ens recomanis contracten algun servei durant els teus primers 12 mesos, el desenvolupament costa 0 €. Amb un costa 100 € i sense contractacions, 200 €. Imports sense IVA. Quota mínima de manteniment de 35 €/mes + IVA amb una permanència mínima de 12 mesos. Les botigues en línia, les reserves i les integracions es pressuposten a part."),
                     ("Què inclou una primera fase del projecte?", "Una primera fase habitual és un web informatiu amb disseny adaptat a mòbils, el contingut bàsic de l’empresa i un formulari de contacte. El que ho excedeixi es pressuposta a part i només es fa si ho acceptes."),
+                    ("Feu webs per a negocis de Barcelona i Badalona?", "Sí. Som a Santa Perpètua de Mogoda i desenvolupem webs per a autònoms i pimes de Barcelona, Badalona i el Vallès. El projecte també es pot fer tot en remot, així que treballem amb negocis de tot Espanya."),
                     ("Treballeu amb plantilles?", "Pots triar una plantilla visual de Lovable com a punt de partida. N’adaptem el disseny, els continguts i les funcions al teu negoci."),
                     ("Podeu redissenyar el web que ja tenim?", "Sí. Renovem webs que s'han quedat enrere: nova imatge, millor estructura i una experiència pensada primer per al mòbil."),
                     ("El web es pot connectar amb les eines que ja fem servir?", "Sí. Els formularis poden desar cada sol·licitud al teu CRM, enviar la confirmació a qui escriu, avisar el teu equip al moment i connectar-se amb el teu correu, sense feina manual."),

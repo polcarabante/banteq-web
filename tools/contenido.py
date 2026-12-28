@@ -905,8 +905,8 @@ SERVICIOS = [
         "menu": "Automatización",
         "principal": True,
         "nombre": "Automatización de procesos",
-        "title": "Automatización de procesos para pymes con WhatsApp | Banteq",
-        "descripcion": "Automatiza las citas por WhatsApp Business, el seguimiento en tu CRM y el registro de pedidos y facturas. Prueba las demos de Banteq para pymes de toda España.",
+        "title": "Automatización de procesos para pymes en Barcelona | Banteq",
+        "descripcion": "Automatizamos pedidos, citas, facturas y correos de pymes con las herramientas que ya usas. En Barcelona, el Vallès y en remoto en toda España.",
         "h1": "Automatización de procesos para pymes",
         "subtitulo": "Conectamos WhatsApp Business con tu agenda y tu CRM para que cada cita quede registrada.",
         "intro": [
@@ -930,6 +930,16 @@ SERVICIOS = [
                     [("b", "Informes y datos. "), "Informes automáticos, métricas semanales y alertas para decidir con información al día."],
                     [("b", "Conexión entre herramientas. "), "Correo, Drive, Excel, CRM, ERP o WhatsApp conectados entre sí, para que la información pase de una a otra sin copiar y pegar."],
                 ]),
+            ]),
+            ("Automatización de pedidos por correo, web y WhatsApp", [
+                ("p", "Automatizar los pedidos es hacer que cada pedido entre solo en tu Excel, tu ERP o tu programa de gestión, llegue por donde llegue, y que una persona revise únicamente los que tienen algo dudoso."),
+                ("ul", [
+                    [("b", "Entrada. "), "El pedido llega por correo, en un PDF, por el formulario de la web o por WhatsApp."],
+                    [("b", "Lectura y comprobación. "), "Se extraen el cliente, las referencias y las cantidades, y se comparan con tu catálogo y tus fichas de cliente."],
+                    [("b", "Registro. "), "Si todo cuadra, el pedido se crea en tu programa y el cliente recibe la confirmación."],
+                    [("b", "Excepciones. "), "Si falta un dato, la referencia no existe o el pedido parece repetido, pasa a tu equipo con el mensaje original al lado."],
+                ]),
+                ("p", ["Si el problema es que los pedidos viven en varios Excel, quizá te convenga un ", ("a", "software de gestión a medida", "/software-a-medida"), ". Para valorar tu caso, ", ("a", "cuéntanos cómo te llegan los pedidos", "#hablemos"), "."]),
             ]),
             ("Ejemplos de automatizaciones", [
                 ("p", "Así queda una tarea cuando deja de hacerse a mano. Son ejemplos habituales; en tu empresa se adaptan a tus programas y a tu forma de trabajar."),
@@ -991,7 +1001,7 @@ SERVICIOS = [
             ]),
             ("¿Hablamos de tus procesos?", [
                 ("p", _CIERRE),
-                ("p", ["También te puede interesar: ", ("a", "inteligencia artificial para empresas", "/inteligencia-artificial"), ", ", ("a", "automatización con n8n", "/automatizacion-n8n"), ", ", ("a", "software a medida", "/software-a-medida"), " y ", ("a", "diseño web para pymes", "/desarrollo-web"), "."]),
+                ("p", ["También te puede interesar: ", ("a", "inteligencia artificial para empresas", "/inteligencia-artificial"), ", ", ("a", "automatización con n8n", "/automatizacion-n8n"), ", ", ("a", "software a medida", "/software-a-medida"), " y ", ("a", "diseño web para pymes", "/desarrollo-web"), ". Y si quieres leer más antes de decidir, están nuestras ", ("a", "guías de automatización para pymes", "/guias"), "."]),
             ]),
         ],
     },
@@ -1063,10 +1073,10 @@ SERVICIOS = [
         "id": "bqSvN8nI1",
         "menu": "n8n e integraciones",
         "nombre": "Automatización con n8n e integración de herramientas",
-        "title": "Consultor n8n en Barcelona: integraciones a medida | Banteq",
+        "title": "Consultor n8n en España: Barcelona y en remoto | Banteq",
         "descripcion": (
-            "Implantamos n8n en empresas de Barcelona y el Vallès: conectamos correo, Excel, CRM, ERP y tu web, "
-            "en la nube o en tu servidor, con avisos si algo falla."
+            "Consultoría n8n para pymes: conectamos correo, Excel, CRM, ERP y tu web, en la nube o en tu servidor. "
+            "En Barcelona y en remoto en toda España."
         ),
         "h1": "Consultor n8n: automatización e integración de herramientas",
         "subtitulo": "Tus programas, conectados entre sí: la información pasa de uno a otro sin copiar y pegar.",
@@ -1075,6 +1085,11 @@ SERVICIOS = [
             "En Banteq conectamos esas herramientas con n8n, con Make o con integraciones a medida mediante sus API, según lo que convenga a cada caso.",
         ],
         "secciones": [
+            ("Consultoría n8n en Barcelona y en toda España", [
+                ("p", "Si buscas un consultor de n8n para tu empresa, nos ocupamos del proyecto completo: revisamos el proceso, diseñamos el flujo, lo conectamos con tus programas, lo probamos con datos de ejemplo y formamos a quien lo va a usar. Estamos en Santa Perpètua de Mogoda: con empresas de Barcelona, Sabadell, Terrassa, Granollers o Mollet podemos vernos en persona, y con el resto de España trabajamos en remoto."),
+                ("p", ["Lo instalamos en la nube de n8n o en un servidor propio. Si los datos no deben salir de tu empresa, consulta ", ("a", "qué revisar al usar n8n en servidor propio con el RGPD", "/guias/n8n-servidor-propio-rgpd"), ". Si el flujo emite facturas, revisa también ", ("a", "qué cambia Verifactu en las facturas automáticas", "/guias/verifactu-facturas-automaticas"), "."]),
+                ("p", [("a", "Cuéntanos qué programas quieres conectar", "#hablemos"), " y cuántas veces al mes se repite la tarea."]),
+            ]),
             ("Cómo conectar WhatsApp con tu CRM con n8n", [
                 ("p", "Un cliente pide presupuesto por WhatsApp. Si ya existe en tu CRM, n8n añade la solicitud a su ficha. Si es nuevo, crea el contacto. El comercial recibe el mensaje y una tarea con fecha de seguimiento. Si llega dos veces el mismo evento, el identificador del mensaje evita duplicar la tarea."),
                 ("p", [("a", "Ver el ejemplo de un chatbot de WhatsApp para presupuestos", "/chatbot-whatsapp#presupuestos"), " o ", ("a", "probar la demo de gestión de contactos", "/automatizaciones/crm"), "."]),
@@ -1104,11 +1119,6 @@ SERVICIOS = [
             # Comparativa: solo datos que publican las propias herramientas (webs de precios de n8n,
             # Make y Zapier, consultadas el 2026-11-18). Sin precios: cambian a menudo. Revisarla
             # si alguna cambia su modelo de cobro.
-            ("Consultor n8n en Barcelona y el Vallès", [
-                ("p", "Si buscas un consultor de n8n para tu empresa, nos ocupamos del proyecto completo: revisamos el proceso, diseñamos el flujo, lo conectamos con tus programas, lo probamos con datos de ejemplo y formamos a quien lo va a usar. Estamos en Santa Perpètua de Mogoda: con empresas de Barcelona, Sabadell, Terrassa, Granollers o Mollet podemos vernos en persona, y con el resto de España trabajamos en remoto."),
-                ("p", ["Lo instalamos en la nube de n8n o en un servidor propio. Si los datos no deben salir de tu empresa, consulta ", ("a", "qué revisar al usar n8n en servidor propio con el RGPD", "/guias/n8n-servidor-propio-rgpd"), ". Si el flujo emite facturas, revisa también ", ("a", "qué cambia Verifactu en las facturas automáticas", "/guias/verifactu-facturas-automaticas"), "."]),
-                ("p", [("a", "Cuéntanos qué programas quieres conectar", "#hablemos"), " y cuántas veces al mes se repite la tarea."]),
-            ]),
             ("n8n, Make o Zapier: diferencias y cómo elegimos", [
                 ("p", "No hay una herramienta mejor para todo. Elegimos según el volumen de operaciones, lo sensibles que sean los datos, las herramientas que ya tienes y quién va a mantener el flujo después. Si ya trabajas con Make, con Zapier o con otra plataforma, partimos de ahí."),
                 ("tabla", (
@@ -1133,6 +1143,8 @@ SERVICIOS = [
             ]),
             ("Preguntas frecuentes", [
                 ("faq", [
+                    ("¿Quién puede automatizar los procesos de mi empresa con n8n en España?", "Un consultor o una consultora de n8n que se ocupe del proceso completo, no solo de montar el flujo. En Banteq analizamos la tarea, diseñamos y conectamos el flujo, lo probamos, formamos a tu equipo y dejamos la documentación. Trabajamos en persona en Barcelona y el Vallès, y en remoto con empresas de toda España."),
+                    ("¿Cómo elijo un consultor de n8n?", "Pídele que explique qué pasa cuando el flujo falla, quién lo mantiene después, dónde se guardan tus datos y qué queda documentado. Pide también que separe en el presupuesto la implantación, las licencias o el servidor y el mantenimiento, para poder comparar ofertas."),
                     ("¿Necesito tener n8n contratado?", "No. Si ya lo usas, trabajamos sobre tu instalación. Si no, te proponemos la opción que encaja con tu caso: la nube de n8n, un servidor propio u otra herramienta."),
                     ("¿n8n o Make?", "Depende del proceso. Valoramos el volumen, los datos que se manejan y quién lo mantendrá, y te explicamos por qué recomendamos una u otra."),
                     ("¿n8n es gratis?", "La edición Community de n8n se puede instalar gratis en un servidor propio para uso interno de la empresa: lo que se paga es el servidor y su mantenimiento. La nube de n8n tiene planes de pago según el número de ejecuciones al mes."),
@@ -1153,7 +1165,7 @@ SERVICIOS = [
         "menu": "Diseño web",
         "principal": True,
         "nombre": "Desarrollo web a medida",
-        "title": "Desarrollo web gratis para autónomos y pymes | Banteq",
+        "title": "Desarrollo web gratis para autónomos y pymes en Barcelona",
         "descripcion": "Desarrollo web gratis si dos clientes nuevos contratan por recomendación tuya en el primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.",
         "h1": "Desarrollo web GRATIS para autónomos y pymes",
         "subtitulo": "Creamos tu página web o rediseñamos la que tienes. El desarrollo cuesta 0 € si dos nuevos clientes contratan por recomendación tuya en tu primer año. Mantenimiento desde 35 €/mes + IVA durante al menos 12 meses.",
@@ -1214,6 +1226,7 @@ SERVICIOS = [
                     ("¿Cuánto tarda Banteq en entregar una web informativa?", "Entregamos una web informativa en menos de una semana desde que acordamos el alcance y recibimos los materiales. Para una tienda online o una web con integraciones, concretamos el plazo en la propuesta."),
                     ("¿Cuánto cuesta una web?", "Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. Cuota mínima de mantenimiento de 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte."),
                     ("¿Qué incluye una primera fase del proyecto?", "Una primera fase habitual es una web informativa con diseño adaptado a móviles, el contenido básico de la empresa y un formulario de contacto. Lo que exceda de eso se presupuesta aparte y solo se hace si lo aceptas."),
+                    ("¿Hacéis webs para negocios de Barcelona y Badalona?", "Sí. Estamos en Santa Perpètua de Mogoda y desarrollamos webs para autónomos y pymes de Barcelona, Badalona y el Vallès. El proyecto también puede hacerse entero en remoto, así que trabajamos con negocios de toda España."),
                     ("¿Trabajáis con plantillas?", "Puedes elegir una plantilla visual de Lovable como punto de partida. Adaptamos el diseño, el contenido y las funciones a tu negocio."),
                     ("¿Podéis rediseñar la web que ya tenemos?", "Sí. Renovamos webs que se han quedado atrás: nueva imagen, mejor estructura y una experiencia pensada primero para el móvil."),
                     ("¿La web puede conectarse con las herramientas que ya usamos?", "Sí. Los formularios pueden guardar cada solicitud en tu CRM, enviar la confirmación a quien escribe, avisar a tu equipo al momento y conectarse con tu correo, sin trabajo manual."),

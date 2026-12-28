@@ -154,6 +154,8 @@ TABLA = [
     ("Cliente", "Client", "Client"),
     ("Sector", "Sector", "Sector"),
     # --- Enlaces a los servicios bajo las demostraciones (build.py, SERVICIOS_HOME) ---------------
+    ("software de gestión a medida", "software de gestió a mida", "custom management software"),
+    ("guías para pymes", "guies per a pimes (en castellà)", "guides for SMEs (in Spanish)"),
     ("Conoce cada servicio en detalle:", "Coneix cada servei en detall:", "See each service in detail:"),
     # --- Cómo trabajamos --------------------------------------------------------------------------
     ("cómo trabajamos", "com treballem", "how we work"),

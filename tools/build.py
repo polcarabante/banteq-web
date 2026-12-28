@@ -1362,7 +1362,7 @@ def js_link(text, dest, scope, contador):
     """Enlace dentro de un texto: navega con el router de Framer (sin recargar) si es una página
     de la web; en pestaña nueva si es externa."""
     if dest in ("#hablemos", "/desarrollo-web/cuestionario") or dest.startswith(
-            ("/chatbot-whatsapp", "/guias/", "/automatizaciones/", "/ca/automatitzacions/", "/en/automations/",
+            ("/chatbot-whatsapp", "/guias", "/automatizaciones/", "/ca/automatitzacions/", "/en/automations/",
              "/ca/projectes/", "/en/projects/")):
         return f'o(`a`,{{className:`bq-enlace`,href:`{dest}`,children:`{js_template(text)}`}})'
     rutas, anclas = static_routes()
@@ -2284,6 +2284,8 @@ SERVICIOS_HOME = ("Conoce cada servicio en detalle:", [
     ("automatización de procesos", "/automatizacion-procesos"),
     ("n8n e integraciones", "/automatizacion-n8n"),
     ("desarrollo web a medida", "/desarrollo-web"),
+    ("software de gestión a medida", "/software-a-medida"),
+    ("guías para pymes", "/guias"),
 ])
 
 
