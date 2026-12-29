@@ -15,6 +15,7 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 
 - [Automatización de procesos](https://banteq.com/automatizacion-procesos): Automatizamos pedidos, citas, facturas y correos de pymes con las herramientas que ya usas. En Barcelona, el Vallès y en remoto en toda España.
 - [Software a medida de uso interno](https://banteq.com/software-a-medida): Software de gestión a medida para pymes: cambia Excel dispersos por una herramienta privada con usuarios y permisos. Barcelona, el Vallès y toda España.
+- [Software para psicólogos](https://banteq.com/software-para-psicologos): Nara es un programa para psicólogos con agenda, fichas de pacientes, notas privadas, cobros y bonos de sesiones. Prueba la demo con datos ficticios.
 - [Inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial): Asistentes de IA para pymes de Barcelona y el Vallès: leen documentos, clasifican correos y preparan borradores. Tu equipo revisa y decide.
 - [Automatización con n8n e integración de herramientas](https://banteq.com/automatizacion-n8n): Consultoría n8n para pymes: conectamos correo, Excel, CRM, ERP y tu web, en la nube o en tu servidor. En Barcelona y en remoto en toda España.
 - [Desarrollo web a medida](https://banteq.com/desarrollo-web): Desarrollo web gratis si dos clientes nuevos contratan por recomendación tuya en el primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.
@@ -52,6 +53,7 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 - [Català](https://banteq.com/ca)
 - [Automatització de processos](https://banteq.com/ca/automatitzacio-processos): Som una empresa per automatitzar processos de pimes: comandes, cites, factures i correus, amb les eines que ja fas servir. Barcelona, el Vallès i en remot.
 - [Programari a mida d’ús intern](https://banteq.com/ca/programari-a-mida): Programari de gestió a mida per a pimes: canvia Excels dispersos per una eina privada amb usuaris i permisos. Barcelona, el Vallès i tot Espanya.
+- [Programari per a psicòlegs](https://banteq.com/ca/programari-per-a-psicolegs): Nara és un programa per a psicòlegs amb agenda, fitxes de pacients, notes privades, cobraments i abonaments. Prova la demo amb dades fictícies.
 - [Intel·ligència artificial per a empreses](https://banteq.com/ca/intelligencia-artificial): Assistents d'IA per a pimes de Barcelona i el Vallès: llegeixen documents, classifiquen correus i preparen esborranys. El teu equip revisa i decideix.
 - [Automatització amb n8n i integració d'eines](https://banteq.com/ca/automatitzacio-n8n): Implantem n8n a empreses de Barcelona i el Vallès: connectem correu, Excel, CRM, ERP i el teu web, al núvol o al teu servidor, amb avisos si falla.
 - [Desenvolupament web a mida](https://banteq.com/ca/desenvolupament-web): Desenvolupament web gratis si dos negocis recomanats contracten el primer any. Manteniment des de 35 €/mes + IVA, mínim 12 mesos. Barcelona i el Vallès.
@@ -72,6 +74,7 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 - [English](https://banteq.com/en)
 - [Process automation](https://banteq.com/en/process-automation): Automate WhatsApp Business bookings, CRM follow-ups, orders and invoices. Try Banteq’s interactive demos for small businesses across Spain.
 - [Custom internal software](https://banteq.com/en/custom-software): We replace scattered spreadsheets and emails with a private custom tool for your team only, with logins and permissions. For SMEs in Barcelona and across Spain.
+- [Software for psychologists](https://banteq.com/en/software-for-psychologists): Nara is practice software for psychologists: diary, patient records, private notes, payments and session packs. Try the demo with sample data.
 - [Artificial intelligence for businesses](https://banteq.com/en/artificial-intelligence): AI assistants for businesses in Barcelona and the Vallès: they read documents, sort emails and draft replies. Your team reviews and decides.
 - [n8n automation and tool integration](https://banteq.com/en/n8n-automation): We implement n8n for companies in Barcelona and across Spain: email, Excel, CRM, ERP and your website connected, in the cloud or on your own server.
 - [Custom web development](https://banteq.com/en/web-development): Get a free business website or redesign if two businesses you refer hire us in year one. Minimum maintenance fee of €35/month + VAT for at least 12 months.

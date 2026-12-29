@@ -581,3 +581,5 @@ TEXTOS_CA = fundir(INTERFAZ_CA, 1)
 
 from servicio_software import SOFTWARE_CA  # noqa: E402
 SERVICIOS_CA.insert(1, SOFTWARE_CA)
+from servicio_psicologos import PSICOLOGOS_CA  # noqa: E402
+SERVICIOS_CA.insert(2, PSICOLOGOS_CA)

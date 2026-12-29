@@ -9,7 +9,7 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 ### Automatización de procesos para pymes
 
 URL: https://banteq.com/automatizacion-procesos
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Idioma: es
 
 Conectamos WhatsApp Business con tu agenda y tu CRM para que cada cita quede registrada.
@@ -175,7 +175,7 @@ También te puede interesar: [inteligencia artificial para empresas](https://ban
 ### Software a medida de uso interno para pymes
 
 URL: https://banteq.com/software-a-medida
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Idioma: es
 
 Una herramienta privada, hecha para cómo trabaja tu equipo, que sustituye a los Excel dispersos y a los correos.
@@ -192,6 +192,7 @@ El software a medida de uso interno es una aplicación privada que se construye 
 - **Sí encaja si** tu proceso es propio y ningún programa estándar lo cubre sin forzarlo.
 - **Quizá no hace falta si** un programa que ya existe hace lo que necesitas. En ese caso te lo decimos: es mejor no construir lo que ya está hecho.
 - **No es lo que buscas si** necesitas una web pública o una tienda. Para eso, mira el [desarrollo web a medida](https://banteq.com/desarrollo-web).
+- **Si tienes una consulta de psicología,** mira primero Nara, nuestro [software para psicólogos](https://banteq.com/software-para-psicologos).
 
 #### Un ejemplo: de tres Excel a una sola herramienta
 
@@ -272,10 +273,116 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [automatización con n8n](https://banteq.com/automatizacion-n8n) y [desarrollo web a medida](https://banteq.com/desarrollo-web).
 
+### Software para psicólogos y consultas de psicología
+
+URL: https://banteq.com/software-para-psicologos
+Actualizado: 2026-12-29
+Idioma: es
+
+La agenda, las notas y los cobros de tu consulta en un solo lugar. Y pacientes que no tienen que contar su historia desde cero.
+
+Nara es un software de gestión para psicólogos desarrollado por Banteq. En un mismo programa llevas las citas, las fichas de pacientes, las notas de sesión, los cobros y los bonos. Tus pacientes tienen un portal propio para preparar su historia antes de la primera visita.
+
+[Prueba la demo de Nara](https://nara-banteq.vercel.app/) con una cuenta de ejemplo: se abre en el navegador y los datos son ficticios. Si quieres usarlo en tu consulta, [cuéntanos cómo trabajas](https://banteq.com/#hablemos). Las pantallas que verás aquí son de esa demo.
+
+#### Cambiar de psicólogo sin contarlo todo desde cero
+
+Volver a explicar tu pasado a alguien que no conoces pesa, y a veces es lo que frena a una persona a la hora de pedir ayuda o de cambiar de psicólogo. Con Nara, la historia se escribe una vez y se queda con el paciente, aunque cambie de profesional.
+
+Si te elige a ti, crea un enlace con las respuestas que quiere enseñarte. Tú pides permiso con tu cuenta, el paciente ve quién eres y lo aprueba. Así puedes leer lo importante antes de la primera sesión, y la conversación empieza por lo que necesita ahora.
+
+#### Qué incluye el programa
+
+**Agenda para psicólogos.** La semana entera en el ordenador y un día cada vez en el móvil. Si dos citas se pisan, avisa y no guarda la segunda.
+
+**Fichas de pacientes.** Cada ficha reúne el resumen, las notas, las citas, los cobros y la historia que esa persona te ha enviado.
+
+**Notas clínicas privadas.** Las escribes en la ficha y las vinculas a una cita. No aparecen en el portal del paciente.
+
+**Cuestionario previo.** Hay preguntas base y puedes añadir las tuyas. Cada paciente contesta a su ritmo y puede omitir las que quiera.
+
+**Cobros.** Registras cada pago con su vencimiento y ves qué está pagado, pendiente o vencido.
+
+**Bonos de sesiones.** Ves cuántas sesiones quedan y cuándo caduca cada bono. Al cerrar la cita puedes descontar la sesión.
+
+**Avisos.** Te señala las citas sin cerrar, los cobros vencidos y los bonos a punto de acabarse.
+
+#### El paciente decide qué comparte
+
+Contar una historia personal por primera vez cuesta. Con Nara, envías una invitación y la persona prepara su historia con calma, desde el móvil, antes de la sesión.
+
+Elige apartado por apartado lo que quiere que leas. Puede guardarse respuestas para sí y retirar el acceso más adelante. En su portal también consulta sus pagos y sus bonos.
+
+#### Un día de consulta con Nara
+
+Es un ejemplo ilustrativo, con el tipo de tareas que ahora se reparten entre una agenda, un Excel y varias carpetas.
+
+| Momento | Con herramientas sueltas | Con Nara |
+| --- | --- | --- |
+| Antes de la primera visita | Un cuestionario en papel o por correo | El paciente lo contesta en su portal y tú lo lees en su ficha |
+| Al empezar el día | Abrir el calendario y buscar cada carpeta | Las citas de hoy y los avisos, en la misma pantalla |
+| Después de la sesión | Notas en un documento aparte | La nota queda en la ficha, vinculada a la cita |
+| Al cobrar | Contar a mano las sesiones del bono | Descuentas la sesión y ves las que quedan |
+
+#### Para quién encaja y para quién no
+
+- **Encaja si** pasas consulta por tu cuenta y llevas la agenda, las notas y los cobros en sitios distintos.
+- **Encaja si** trabajas con bonos o haces sesiones individuales y de pareja, presenciales o en línea.
+- **Hoy no encaja si** buscas un programa que emita facturas o que envíe recordatorios automáticos a los pacientes. Nara no hace ninguna de las dos cosas.
+- **Si sois un centro** con varios profesionales o un proceso muy particular, puede compensar un [software a medida](https://banteq.com/software-a-medida).
+
+#### Cómo elegir un software de gestión para tu consulta
+
+Los datos de salud tienen una protección especial en el RGPD. Antes de meter información real de un paciente en cualquier programa, también en el nuestro, pide respuestas por escrito a estas preguntas:
+
+- ¿Dónde se guardan los datos y quién puede acceder a ellos?
+- ¿Firmáis un contrato de encargado del tratamiento?
+- ¿Puedo descargar toda mi información si dejo el programa?
+- ¿Qué ocurre con las fichas y las notas cuando me doy de baja?
+- ¿Cuánto cuesta al mes y qué queda fuera de ese precio?
+
+En Nara puedes descargar tus pacientes, citas, notas, preguntas, bonos y cobros en un archivo desde los ajustes.
+
+#### Preguntas frecuentes
+
+**¿Qué es un software para psicólogos?**
+
+Es un programa pensado para gestionar una consulta de psicología: citas, fichas de pacientes, notas de sesión y cobros. Sustituye a la combinación de calendario, hojas de cálculo y documentos sueltos.
+
+**¿Puedo probar Nara antes de decidir?**
+
+Sí. La demo se abre en el navegador con una cuenta de ejemplo. Usa solo datos inventados: es un entorno de prueba, no un lugar para guardar información de pacientes reales.
+
+**¿Mis pacientes pueden leer mis notas?**
+
+No. Las notas clínicas no aparecen en el portal del paciente. Allí cada persona ve su propia historia, los permisos que ha dado, sus pagos y sus bonos.
+
+**¿Qué pasa con la historia del paciente si cambia de psicólogo?**
+
+Se queda con él. Puede compartirla con el nuevo profesional mediante un enlace, elegir qué respuestas incluye y retirar el acceso al anterior. Las notas clínicas que escribió cada psicólogo no se comparten.
+
+**¿Nara hace facturas?**
+
+No. Registra cobros, vencimientos y bonos, pero no emite facturas. Para eso sigues con tu programa de facturación o con tu gestoría.
+
+**¿Funciona en el móvil?**
+
+Sí. Se usa desde el navegador, tanto en el ordenador como en el teléfono. En el móvil la agenda muestra un día cada vez.
+
+**¿Cómo empiezo a usarlo en mi consulta?**
+
+Prueba la demo y escríbenos con el formulario de esta página. Dinos cuántos profesionales sois y qué usáis ahora. Te contestamos con las condiciones, el precio y cómo se tratarían los datos.
+
+#### ¿Lo vemos con tu consulta?
+
+Estamos en Santa Perpètua de Mogoda (Barcelona) y atendemos en remoto a consultas de toda España. [Escríbenos](https://banteq.com/#hablemos) o [abre la demo](https://nara-banteq.vercel.app/).
+
+También te puede interesar: [software a medida](https://banteq.com/software-a-medida), [automatización de procesos](https://banteq.com/automatizacion-procesos) y [diseño web](https://banteq.com/desarrollo-web).
+
 ### Inteligencia artificial para empresas
 
 URL: https://banteq.com/inteligencia-artificial
-Actualizado: 2026-12-13
+Actualizado: 2026-12-29
 Idioma: es
 
 Asistentes que atienden, clasifican y redactan dentro de tus herramientas, con tu equipo al mando.
@@ -349,7 +456,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Consultor n8n: automatización e integración de herramientas
 
 URL: https://banteq.com/automatizacion-n8n
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Idioma: es
 
 Tus programas, conectados entre sí: la información pasa de uno a otro sin copiar y pegar.
@@ -472,7 +579,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Desarrollo web GRATIS para autónomos y pymes
 
 URL: https://banteq.com/desarrollo-web
-Actualizado: 2026-12-28
+Actualizado: 2026-12-29
 Idioma: es
 
 Creamos tu página web o rediseñamos la que tienes. El desarrollo cuesta 0 € si dos nuevos clientes contratan por recomendación tuya en tu primer año. Mantenimiento desde 35 €/mes + IVA durante al menos 12 meses.
@@ -592,7 +699,7 @@ También te puede interesar: [mantenimiento web para empresas](https://banteq.co
 ### Mantenimiento web para pymes con cuota mínima de 35 €/mes + IVA
 
 URL: https://banteq.com/mantenimiento-web
-Actualizado: 2026-12-17
+Actualizado: 2026-12-29
 Idioma: es
 
 Con un mínimo de 12 meses de mantenimiento, el desarrollo de tu primera web informativa o su rediseño puede salirte gratis.
@@ -679,7 +786,7 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 ### Margon: web corporativa para una empresa industrial
 
 URL: https://banteq.com/proyectos/margon
-Actualizado: 2026-12-13
+Actualizado: 2026-12-29
 Idioma: es
 
 Cliente: Margon. Sector: Industria: ferroviario, defensa y obra pública. Año: 2026. Servicios: Diseño y desarrollo web, experiencia interactiva, multiidioma y newsletter.
@@ -720,7 +827,7 @@ Cliente: Margon. Sector: Industria: ferroviario, defensa y obra pública. Año: 
 ### RentUp Capital: web y formularios automatizados
 
 URL: https://banteq.com/proyectos/rentup-capital
-Actualizado: 2026-12-13
+Actualizado: 2026-12-29
 Idioma: es
 
 Cliente: RentUp Capital. Sector: Inversión inmobiliaria. Año: 2026. Servicios: Diseño y desarrollo web, automatización de formularios e integración con Brevo y Resend.

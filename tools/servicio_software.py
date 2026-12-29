@@ -35,6 +35,7 @@ SOFTWARE_ES = {
                 [("b", "Sí encaja si "), "tu proceso es propio y ningún programa estándar lo cubre sin forzarlo."],
                 [("b", "Quizá no hace falta si "), "un programa que ya existe hace lo que necesitas. En ese caso te lo decimos: es mejor no construir lo que ya está hecho."],
                 [("b", "No es lo que buscas si "), "necesitas una web pública o una tienda. Para eso, mira el ", ("a", "desarrollo web a medida", "/desarrollo-web"), "."],
+                [("b", "Si tienes una consulta de psicología, "), "mira primero Nara, nuestro ", ("a", "software para psicólogos", "/software-para-psicologos"), "."],
             ]),
         ]),
         ("Un ejemplo: de tres Excel a una sola herramienta", [
@@ -127,6 +128,7 @@ SOFTWARE_CA = {
                 [("b", "Hi encaixa si "), "el teu procés és propi i cap programa estàndard el cobreix sense forçar-lo."],
                 [("b", "Potser no cal si "), "un programa que ja existeix fa el que necessites. En aquest cas t’ho diem: és millor no construir el que ja està fet."],
                 [("b", "No és el que busques si "), "necessites un web públic o una botiga. Per a això, mira el ", ("a", "desenvolupament web a mida", "/ca/desenvolupament-web"), "."],
+                [("b", "Si tens una consulta de psicologia, "), "mira primer Nara, el nostre ", ("a", "programari per a psicòlegs", "/ca/programari-per-a-psicolegs"), "."],
             ]),
         ]),
         ("Un exemple: de tres Excel a una sola eina", [
@@ -219,6 +221,7 @@ SOFTWARE_EN = {
                 [("b", "It fits if "), "your process is your own and no standard package covers it without forcing it."],
                 [("b", "You may not need it if "), "an existing product already does what you need. We will tell you so: it is better not to build what already exists."],
                 [("b", "It is not what you are after if "), "you need a public website or an online shop. For that, see ", ("a", "custom web development", "/en/web-development"), "."],
+                [("b", "If you run a psychology practice, "), "look at Nara first, our ", ("a", "software for psychologists", "/en/software-for-psychologists"), "."],
             ]),
         ]),
         ("An example: from three spreadsheets to one tool", [

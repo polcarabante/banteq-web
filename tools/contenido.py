@@ -1334,3 +1334,5 @@ CUADRO_CENTRAL = {
 
 from servicio_software import SOFTWARE_ES  # noqa: E402
 SERVICIOS.insert(1, SOFTWARE_ES)
+from servicio_psicologos import PSICOLOGOS_ES  # noqa: E402
+SERVICIOS.insert(2, PSICOLOGOS_ES)

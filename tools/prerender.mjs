@@ -18,7 +18,7 @@ const puppeteer = require("puppeteer-core");
 
 const ROOT = fileURLToPath(new URL("../", import.meta.url));
 const OUT = ROOT + "assets-banteq/prerender/";
-const PORT = 4466;
+const PORT = Number(process.env.PRERENDER_PORT) || 4466; // otro puerto por proceso para capturar por grupos en paralelo (--solo= + --sin-build)
 const BASE = `http://127.0.0.1:${PORT}`;
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -162,3 +162,4 @@ if (!process.argv.includes("--sin-build") && existsSync(ROOT + "tools/build.py")
   const r = spawnSync("python3", [ROOT + "tools/build.py"], { stdio: "inherit" });
   process.exit(r.status ?? 0);
 }
+process.exit(0); // con --sin-build Chrome deja conexiones abiertas y el proceso no terminaba

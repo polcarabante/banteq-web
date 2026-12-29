@@ -5,7 +5,7 @@ from software_nara import panel as panel_nara
 
 DEMO = "https://demo-banteq-inmobiliario.vercel.app/#demo"
 TABLA = [
-    ("software a medida", "programari a mida", "custom software"),  # 0
+    ("softwares y apps a medida", "programari i apps a mida", "custom software and apps"),  # 0 (rótulo pedido por Pol, 2026-12-29)
     ("Software que se adapta a tu empresa.", "Programari que s’adapta a la teva empresa.", "Software that adapts to your business."),
     ("Desarrollamos herramientas internas para gestionar clientes, pedidos, inventario y tareas. Tu equipo puede ver qué falta por hacer, quién se encarga y qué ha cambiado sin tener que cruzar correos y hojas de cálculo.",
      "Desenvolupem eines internes per gestionar clients, comandes, inventari i tasques. El teu equip pot veure què falta per fer, qui se n’encarrega i què ha canviat sense haver de creuar correus i fulls de càlcul.",
@@ -49,6 +49,10 @@ TABLA = [
     ("Ago", "Ago", "Aug"),
     ("Sep", "Set", "Sep"),
     ("Dic", "Des", "Dec"),
+    ("Atik, software para inmobiliarias", "Atik, programari per a immobiliàries", "Atik, software for estate agents"),  # 42
+    ("Ordena las viviendas según lo que busca cada comprador. Si una baja de precio y entra en su presupuesto, te avisa.",
+     "Ordena els habitatges segons el que busca cada comprador. Si un baixa de preu i entra en el seu pressupost, t’avisa.",
+     "It ranks homes by what each buyer is looking for. If one drops in price and comes within their budget, it lets you know."),
 ]
 
 I = {  # iconos de trazo, 24×24
@@ -122,7 +126,7 @@ def interior(lang=0):
     t = [escape(row[lang], quote=False) for row in TABLA]
     ph = escape(TABLA[11][lang])  # el placeholder lo traduce banteq-i18n.js por atributo
     eur = lambda v: _eur(v, lang)
-    features = "".join(f'<li>{ico(k)}<div><h3>{t[a]}</h3><p>{t[b]}</p></div></li>'
+    features = "".join(f'<li>{ico(k)}<div><h4>{t[a]}</h4><p>{t[b]}</p></div></li>'
                        for k, a, b in (("layers", 4, 5), ("bolt", 6, 7), ("chart", 8, 9)))
     menu = "".join(('<li class="on">' if i == 0 else '<li>') + f'{ico(k)}<span>{t[n]}</span></li>'
                    for i, (k, n) in enumerate((("home", 12), ("users", 13), ("list", 14), ("bars", 15), ("gear", 16))))
@@ -140,7 +144,7 @@ def interior(lang=0):
 </div>
 {panel_nara(lang)}
 <div class="bqs-panel">
-<div class="bqs-side-l"><ul class="bqs-features">{features}</ul>
+<div class="bqs-side-l"><h3 class="bqs-name">{t[42]}</h3><p class="bqs-lead">{t[43]}</p><ul class="bqs-features">{features}</ul>
 <a class="bqs-primary" href="{DEMO}" target="_blank" rel="noopener noreferrer">{t[10]}<span aria-hidden="true">↗</span></a></div>
 <div class="bqs-app">
 <input class="bqs-toggle" type="checkbox" id="bqs-price" aria-controls="bqs-result">

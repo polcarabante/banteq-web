@@ -1255,6 +1255,18 @@ def js_tabla(cabeceras, filas, cabecera_fila=False):
             f"a(`tbody`,{{children:[{trs}]}})]}})}})")
 
 
+def js_captura(nombre, alt, pie):
+    """Pantalla de un programa propio con la zona explicada resaltada (tools/capturas_nara.mjs): versión
+    de ordenador (1000×640) y de móvil (390×520). Estilos en banteq.css (.bq-captura)."""
+    for sufijo in ("", "-m"):
+        assert (ROOT / "assets-banteq" / "web" / "nara" / f"{nombre}{sufijo}.webp").exists(), nombre
+    e = html.escape
+    interior = (f'<picture><source media="(max-width: 809px)" srcset="/banteq/nara/{nombre}-m.webp" width="390" height="520">'
+                f'<img src="/banteq/nara/{nombre}.webp" alt="{e(alt)}" width="1000" height="640" loading="lazy" decoding="async"></picture>'
+                f'<figcaption>{e(pie)}</figcaption>')
+    return f"o(`figure`,{{className:`bq-captura`,dangerouslySetInnerHTML:{{__html:`{js_template(interior)}`}}}})"
+
+
 def js_seccion_legal(titulo, bloques, clase, ancla=None, contador=None):
     """Apartado del aviso legal hecho con los mismos componentes y estilos que los demás: título h3,
     párrafos, listas, subtítulos ("h", que abren un grupo como en el apartado 4) y tablas."""
@@ -1469,6 +1481,8 @@ def js_service_main(sv):
                 hijos.extend(js_faq(valor, scope, contador))
             elif tipo == "tabla":  # (cabeceras, filas): comparativa con un criterio por fila
                 hijos.append(js_tabla(*valor, cabecera_fila=sv["slug"] != "desarrollo-web"))
+            elif tipo == "captura":
+                hijos.append(js_captura(*valor))
             elif tipo == "formula":
                 hijos.append(formula_boton("o", "a", valor))
             elif tipo == "garantia":
@@ -2285,6 +2299,7 @@ SERVICIOS_HOME = ("Conoce cada servicio en detalle:", [
     ("n8n e integraciones", "/automatizacion-n8n"),
     ("desarrollo web a medida", "/desarrollo-web"),
     ("software de gestión a medida", "/software-a-medida"),
+    ("software para psicólogos", "/software-para-psicologos"),
     ("guías para pymes", "/guias"),
 ])
 
@@ -2742,8 +2757,16 @@ def structured_data(rel, titulo="", descripcion=""):
         idioma = ID.idioma_de(ruta)
         if idioma != "es":
             servicio["audience"]["audienceType"] = ID.MODULO[idioma].AUDIENCIA
+        if sv.get("audiencia"):
+            servicio["audience"]["audienceType"] = sv["audiencia"]
+        producto = None
+        if sv.get("producto"):  # página de un programa propio (Nara): sin precio ni valoraciones, que no se publican
+            producto = {"@type": "SoftwareApplication", "@id": f"{url}#software", "name": "Nara", "url": url,
+                        "description": sv["descripcion"], "applicationCategory": "BusinessApplication",
+                        "operatingSystem": "Web", "featureList": sv["producto"], "publisher": {"@id": ORG_ID}}
+            servicio["about"] = {"@id": producto["@id"]}
         return _ld(ld_organizacion(idioma=idioma), ld_pagina(url, titulo, descripcion, mainEntity={"@id": f"{url}#servicio"}, inLanguage=idioma),
-                   servicio, ld_faq(preguntas),
+                   servicio, producto, ld_faq(preguntas),
                    ld_migas((sv["nombre"], url), idioma=idioma))
     if ruta == "proyectos" or ruta.startswith("proyectos/"):
         return structured_data_proyectos(ruta, "es", url, titulo, descripcion)

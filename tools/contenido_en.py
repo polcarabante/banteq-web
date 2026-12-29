@@ -512,3 +512,5 @@ TEXTOS_EN = CA.fundir(INTERFAZ_EN, 2)
 
 from servicio_software import SOFTWARE_EN  # noqa: E402
 SERVICIOS_EN.insert(1, SOFTWARE_EN)
+from servicio_psicologos import PSICOLOGOS_EN  # noqa: E402
+SERVICIOS_EN.insert(2, PSICOLOGOS_EN)

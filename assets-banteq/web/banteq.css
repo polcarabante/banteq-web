@@ -4173,7 +4173,7 @@ dialog.bq-fx.bq-fx-cerrando::backdrop {
 .bqs-features li {display:flex;align-items:center;gap:22px;padding:22px 0;border-bottom:1px solid #ffffff99}
 .bqs-features li:first-child {padding-top:0}
 .bqs-features li>svg {width:40px;height:40px;padding-right:22px;box-sizing:content-box;border-right:1px solid #ffffffb0;color:#1d1d22;stroke-width:1.5}
-.bqs-features h3 {font-size:clamp(18px,1.6vw,22px);font-weight:600;letter-spacing:-.035em;line-height:1.2}
+.bqs .bqs-features h4 {font-size:clamp(18px,1.6vw,22px);font-weight:600;letter-spacing:-.035em;line-height:1.2}
 .bqs-features p {margin:4px 0 0;color:#3a3b44;font-size:15.5px;line-height:1.4}
 .bqs-side-l .bqs-primary {margin-top:30px}
 
@@ -4265,7 +4265,11 @@ dialog.bq-fx.bq-fx-cerrando::backdrop {
 .bqn-panel {--bqn-serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;grid-template-columns:minmax(0,1.9fr) minmax(0,.86fr);background:radial-gradient(ellipse at 0% 100%,#dfe9dc,transparent 58%),linear-gradient(110deg,#f3ecdc,#f1ebe0 50%,#e6ece0)}
 .bqn-panel+.bqs-panel {margin-top:clamp(20px,2.4vw,32px)}
 .bqn-panel .bqs-side-l {padding:0 clamp(0px,1.5vw,24px) 0 0}
-.bqs h3.bqn-title {margin-bottom:26px;font-size:clamp(24px,2.1vw,31px);font-weight:500;line-height:1.12;letter-spacing:-.045em}
+.bqs h3.bqn-title,.bqs h3.bqs-name {margin-bottom:12px;font-size:clamp(24px,2.1vw,31px);font-weight:500;line-height:1.12;letter-spacing:-.045em}
+.bqs .bqs-lead {margin-bottom:26px;font-size:clamp(16px,1.25vw,18px);line-height:1.4;color:#3a3b44}
+.bqs .bqn-lead {margin-bottom:14px;font-size:clamp(16px,1.25vw,18px);line-height:1.4;color:#1f4733}
+.bqn-share p.bqn-once {min-height:0;margin:0 0 8px}
+.bqs .bqn-more {display:block;width:fit-content;margin-top:16px;color:inherit;font-size:15px;text-decoration:underline;text-underline-offset:4px}
 .bqn-panel .bqs-features li {border-color:#1f473322;padding:18px 0;gap:18px}
 .bqn-panel .bqs-features li>svg {width:30px;height:30px;padding-right:18px;border-color:#1f473322;color:#1f4733}
 .bqn-panel .bqs-features h4 {font-size:clamp(17px,1.4vw,20px);line-height:1.2;letter-spacing:-.035em}
@@ -4396,4 +4400,14 @@ dialog.bq-fx.bq-fx-cerrando::backdrop {
 }
 @media(prefers-reduced-motion:reduce){
  .bqc *,.bqc *:before {transition:none!important}
+}
+
+/* Capturas de Nara en /software-para-psicologos (tools/capturas_nara.mjs, 2026-12-29): más anchas que
+   la columna de texto en ordenador para que se lean; en el móvil, la versión vertical a todo el ancho */
+.bq-captura {align-self:center;flex:none;width:min(880px,calc(100vw - 96px));margin:8px 0 36px}
+.bq-captura img {display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 14px 40px #14322426}
+.bq-captura figcaption {max-width:610px;margin:14px auto 0;font-family:inherit;font-size:15px;line-height:1.45;color:#3c3c3c;text-align:center}
+@media (max-width:809px) {
+ .bq-captura {width:100%;margin:4px 0 28px}
+ .bq-captura img {border-radius:12px}
 }
