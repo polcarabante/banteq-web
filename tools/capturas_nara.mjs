@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const require = createRequire("/Users/polcarabante/margon-web/package.json");
 const puppeteer = require("puppeteer-core");
-const DEMO = "https://nara-banteq.vercel.app";
+const DEMO = "https://nara.banteq.com";
 const OUT = fileURLToPath(new URL("../assets-banteq/web/nara/", import.meta.url));
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 mkdirSync(OUT, { recursive: true });

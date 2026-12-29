@@ -9,7 +9,7 @@ for (const [lang,share,price] of [["","Lo que comparte Elena","498.000 €"],["c
     assert.ok(start>page.indexOf('data-framer-name="Testimonial Section"') && start<page.indexOf('data-framer-name="Case Studies Section"'));
     const block=page.slice(start,page.indexOf("</section>",start));
     assert.ok(block.indexOf("<b>Nara</b>")>0 && block.indexOf("<b>Nara</b>")<block.indexOf("<b>ATIK</b>"),"Nara va antes que Atik");
-    assert.ok(block.includes('href="https://nara-banteq.vercel.app/"'));
+    assert.ok(block.includes('href="https://nara.banteq.com/"'));
     // Las instantáneas (ca, en) van sin id: React los pone al cargar
     assert.equal(page.split('id="bqn-share"').length,lang?1:2);
     assert.ok(block.includes('for="bqn-share"') && block.includes(share));

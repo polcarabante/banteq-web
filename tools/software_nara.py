@@ -6,7 +6,7 @@ cambiar de psicólogo no hay que volver a contarlo todo; en la demo, el paciente
 """
 from html import escape
 
-DEMO = "https://nara-banteq.vercel.app/"
+DEMO = "https://nara.banteq.com/"
 TABLA = [
     ("Nara, software para psicólogos", "Nara, programari per a psicòlegs", "Nara, software for psychologists"),  # 0
     ("La consulta, en orden", "La consulta, en ordre", "A practice in order"),

@@ -283,7 +283,7 @@ La agenda, las notas y los cobros de tu consulta en un solo lugar. Y pacientes q
 
 Nara es un software de gestión para psicólogos desarrollado por Banteq. En un mismo programa llevas las citas, las fichas de pacientes, las notas de sesión, los cobros y los bonos. Tus pacientes tienen un portal propio para preparar su historia antes de la primera visita.
 
-[Prueba la demo de Nara](https://nara-banteq.vercel.app/) con una cuenta de ejemplo: se abre en el navegador y los datos son ficticios. Si quieres usarlo en tu consulta, [cuéntanos cómo trabajas](https://banteq.com/#hablemos). Las pantallas que verás aquí son de esa demo.
+[Prueba la demo de Nara](https://nara.banteq.com/) con una cuenta de ejemplo: se abre en el navegador y los datos son ficticios. Si quieres usarlo en tu consulta, [cuéntanos cómo trabajas](https://banteq.com/#hablemos). Las pantallas que verás aquí son de esa demo.
 
 #### Cambiar de psicólogo sin contarlo todo desde cero
 
@@ -375,7 +375,7 @@ Prueba la demo y escríbenos con el formulario de esta página. Dinos cuántos p
 
 #### ¿Lo vemos con tu consulta?
 
-Estamos en Santa Perpètua de Mogoda (Barcelona) y atendemos en remoto a consultas de toda España. [Escríbenos](https://banteq.com/#hablemos) o [abre la demo](https://nara-banteq.vercel.app/).
+Estamos en Santa Perpètua de Mogoda (Barcelona) y atendemos en remoto a consultas de toda España. [Escríbenos](https://banteq.com/#hablemos) o [abre la demo](https://nara.banteq.com/).
 
 También te puede interesar: [software a medida](https://banteq.com/software-a-medida), [automatización de procesos](https://banteq.com/automatizacion-procesos) y [diseño web](https://banteq.com/desarrollo-web).
 

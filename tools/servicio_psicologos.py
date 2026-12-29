@@ -2,12 +2,12 @@
 
 Módulo autónomo, mismo formato de bloques que SERVICIOS; lo registran al final contenido.py,
 contenido_ca.py y contenido_en.py. Solo describe funciones comprobadas en la demo de Nara
-(https://nara-banteq.vercel.app/). Nara NO emite facturas ni escribe a los pacientes: se dice. Sin
+(https://nara.banteq.com/). Nara NO emite facturas ni escribe a los pacientes: se dice. Sin
 precios, clientes, cifras ni afirmaciones de cumplimiento del RGPD hasta que Pol las confirme.
 Los bloques "captura" (nombre, alt, pie) son pantallas de la demo hechas con tools/capturas_nara.mjs.
 "producto" añade el nodo SoftwareApplication al JSON-LD (build.py).
 """
-DEMO = "https://nara-banteq.vercel.app/"
+DEMO = "https://nara.banteq.com/"
 
 PSICOLOGOS_ES = {
     "slug": "software-para-psicologos",
