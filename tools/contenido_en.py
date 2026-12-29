@@ -16,8 +16,12 @@ ZONA_FRASE = ("We are based in Santa Perpètua de Mogoda (Barcelona) and work wi
               "remotely, the rest of Spain.")
 _TANCAMENT = [ZONA_FRASE + " ", ("a", "Tell us about your case", "#hablemos"), " and we'll suggest a sensible first step."]
 
-FORMULA_FRASE = "We build your first informational website or redesign your current one. Development is free if two new clients you refer buy a service within your first 12 months. It costs €100 with one such client and €200 with none. Minimum maintenance fee of €35/month for a minimum of 12 months. Prices exclude VAT."
+FORMULA_FRASE = f"We build your first informational website or redesign your current one. Development costs €{C.FORMULA_DESARROLLO}. We deduct €{C.FORMULA_POR_RECOMENDACION} for each new client you refer who buys a service within your first 12 months: it costs €{C.FORMULA_CON_UNA} with one and is free with two. Minimum maintenance fee of €35/month for a minimum of 12 months. Prices exclude VAT."
 FORMULA_NOTA = "From your third successful referral onwards, you get three months off maintenance for each new paying client, even after the first year. A contact form is included. Online shops, bookings and integrations are quoted separately."
+FORMULA_HOME = (
+    f"Development of your informational website: €{C.FORMULA_DESARROLLO} with no referrals, €{C.FORMULA_CON_UNA} with one and €0 with two.",
+    "A referral counts when a new client you recommend buys a service in your first 12 months. Maintenance is paid separately: minimum fee of €35/month for at least 12 months. Prices exclude VAT.",
+)
 
 GARANTIA = {
     "ref": ("Automations we implement with a guarantee have 60 days to prove they save you time. "
@@ -73,7 +77,7 @@ INTERFAZ_EN = {
     "No hemos podido enviar tu solicitud. Revisa tu conexión e inténtalo de nuevo.": "We couldn't send your request. Check your connection and try again.",
     "Envío no confirmado": "Sending not confirmed",
     "Tu web, nueva o renovada.": "Your first website or a redesign.",
-    "Desarrollo gratis con dos clientes.": "Free development with two paying referrals.",
+    "Desarrollo gratis con dos clientes recomendados.": "Free development with two paying referrals.",
     "¿No tienes web? Pide tu primera web": "Request your first website (form in Spanish)",
     "con dos clientes que contraten en 12 meses": "with two paying referrals in 12 months",
     "hasta": "up to",
@@ -84,6 +88,8 @@ INTERFAZ_EN = {
     "Compara tu cuota actual. Para tu primera web no necesitas factura previa.": "Compare your current fee. You don’t need a previous invoice for your first website.",
     C.FORMULA_FRASE: FORMULA_FRASE,
     C.FORMULA_NOTA: FORMULA_NOTA,
+    C.FORMULA_HOME[0]: FORMULA_HOME[0],
+    C.FORMULA_HOME[1]: FORMULA_HOME[1],
     "Condiciones completas": "Full terms",
     "Tu web actual": "Your current website",
     "¿Cuánto pagas al mes por el mantenimiento de tu web? (sin IVA)": "How much do you pay per month to maintain your website? (excluding VAT)",
@@ -144,7 +150,8 @@ SERVICIOS_EN = [
             ("A WhatsApp Business chatbot for appointments", [
                 ("p", "Imagine a customer opens WhatsApp from your garage website and asks, “Can I bring my car in for an oil change tomorrow afternoon?” The chatbot checks how long the service takes and looks at your calendar. “I have 4 pm or 6:30 pm available. Which works best for you?”"),
                 ("p", "If the customer picks 4 pm, the system checks the slot again, books it and sends a confirmation. Customers can opt in to a reminder before their visit. If they ask for a repair quote, the chatbot passes the conversation to your team with the previous messages."),
-                ("p", [("a", "Try the booking demo", "/en/automations/bookings"), ". ", ("a", "Tell us which calendar you use", "#hablemos"), "."]),
+                ("p", [("a", "Try the booking demo", "/en/automations/bookings"), ": you pick a time for a real video call with us and get the confirmation by email. For simulated conversations about appointments, tables and quotes, see our ", ("idioma", "WhatsApp chatbot examples for businesses", "/chatbot-whatsapp", "es"), " (in Spanish)."]),
+                ("p", [("a", "Tell us which calendar you use", "#hablemos"), "."]),
             ]),
             ("Which processes we automate", [
                 ("ul", [
@@ -160,7 +167,7 @@ SERVICIOS_EN = [
                 ("ul", [
                     [("b", "Supplier invoices. "), "The invoice arrives by email, the supplier, date and amounts are read, they are entered in your spreadsheet or management software and the PDF is filed in its folder. A person only reviews the ones that don't add up."],
                     [("b", "Website enquiries. "), "Each form creates the contact in your CRM, sends a confirmation to whoever wrote and alerts the team member who has to reply."],
-                    [("b", "Quotes and enquiries. "), "Incoming emails are sorted by type, a record is created with the details and a draft reply is prepared for you to review and send."],
+                    [("b", "Quotes and enquiries. "), "Incoming emails are sorted by type, a record is created with the details and a draft reply is prepared for you to review and send. If the request comes in via WhatsApp, this is what ", ("idioma", "a quote request to an installer", "/chatbot-whatsapp#presupuestos", "es"), " could look like (simulated conversation, in Spanish)."],
                     [("b", "Weekly report. "), "Sales, order or incident data is collected from each tool and arrives summarised in your inbox every Monday."],
                     [("b", "Bookings and appointments. "), "The appointment goes into the calendar, the customer receives a confirmation and a reminder, and changes update themselves."],
                 ]),
@@ -251,6 +258,8 @@ SERVICIOS_EN = [
                     [("b", "Sorting requests. "), "Every email or form arrives labelled and with the right person."],
                     [("b", "Draft replies. "), "The AI prepares the text; a person reviews and sends it."],
                 ]),
+                ("p", ["An illustrative example: a customer writes on WhatsApp, “after lunch works better for me”. The AI interprets the message, the system checks the free afternoon slots and the assistant asks which one they prefer before confirming. You can see simulated conversations on our ", ("idioma", "WhatsApp chatbot for businesses", "/chatbot-whatsapp", "es"), " page, including a ", ("idioma", "quote request", "/chatbot-whatsapp#presupuestos", "es"), " (in Spanish)."]),
+                ("p", ["Choosing a free slot in a calendar doesn't need AI: see for yourself in the ", ("a", "online booking demo", "/en/automations/bookings"), "."]),
             ]),
             ("When does it make sense to use AI, and when not?", [
                 ("p", ["AI adds value when the task requires understanding language: reading text that doesn't always arrive in the same form, deciding what a message is about or drafting a reply. If the task follows fixed rules, such as moving a piece of data from one program to another, a simpler automation is usually enough, and it is cheaper and more predictable. Our guide to ", ("a", "eight practical AI use cases in SMEs", "/guias/ia-en-pymes-casos-practicos"), " (in Spanish) explains which decisions are best left to the team."]),
@@ -321,6 +330,8 @@ SERVICIOS_EN = [
                     [("b", "From Excel to the CRM. "), "Every new row creates or updates the contact, with no duplicates."],
                     [("b", "From email to a folder. "), "Attachments from a type of email are saved with the right name and in the right place, and who sent them is noted."],
                     [("b", "From a form to the team. "), "The request is recorded, the sender gets a confirmation and the person responsible is alerted."],
+                    [("b", "From a booking to the calendar. "), "The workflow checks that the slot is still free, records the appointment and sends the confirmation and the reminder. Try it in the ", ("a", "online booking demo", "/en/automations/bookings"), "."],
+                    [("b", "From WhatsApp to the CRM. "), "The quote request is added to the customer's record, or a new record is created, and the team gets a follow-up task. See ", ("idioma", "an example with a simulated conversation", "/chatbot-whatsapp#presupuestos", "es"), " (in Spanish)."],
                     [("b", "From several tools to one report. "), "Data is gathered every week and arrives summarised by email."],
                 ]),
                 ("p", ["In ", ("a", "process automation", "/en/process-automation"), " we explain which tasks are best to automate first and how we decide."]),
@@ -368,14 +379,13 @@ SERVICIOS_EN = [
         "es": "desarrollo-web",
         "id": "bqEnWebM1",
         "nombre": "Custom web development",
-        "title": "Free website design with two successful referrals | Banteq",
-        "descripcion": "Get a free business website or redesign if two businesses you refer hire us in year one. Minimum maintenance fee of €35/month + VAT for at least 12 months.",
-        "h1": "Get a new website or redesign for free with two successful referrals",
-        "subtitulo": "We build your first informational website from scratch or redesign your existing site. Development is free if two businesses you refer buy a service from us in your first 12 months.",
+        "title": "Custom web development for businesses | Banteq",
+        "descripcion": "We design and build custom websites for businesses in Barcelona, the Vallès and across Spain. Forms, bookings and WhatsApp, connected. Request a quote.",
+        "h1": "Custom web development for businesses",
+        "subtitulo": "We design and build your website, or renew the one you have, so your customers understand what you do and can ask you for a quote or an appointment. We work with businesses in Barcelona, the Vallès and across Spain.",
         "intro": [
-            "Development costs €200 with no successful referrals, €100 with one and €0 with two. Minimum maintenance fee of €35/month with a 12-month minimum commitment. Prices exclude VAT.",
-            "We design websites for small businesses in Barcelona, Badalona, the Vallès and across Spain. Tell us what you offer and what you want visitors to do. If you have a website, send us the link.",
-            [("a", "See maintenance terms", "/en/web-maintenance"), " or ", ("a", "request your first website", "/desarrollo-web/cuestionario"), " (in Spanish). For a shop, bookings or integrations, ", ("a", "request a separate quote", "#hablemos"), "."],
+            "Tell us what you offer and what you want visitors to do. If you have a website, send us the link.",
+            [("a", "Request a quote", "#hablemos"), " · ", ("a", "I want my first website", "/desarrollo-web/cuestionario"), " (in Spanish)"],
             ["In the questionnaire, choose a design reference, describe your services and tell us what visitors need to do, such as book an appointment or request a quote."],
         ],
         "secciones": [
@@ -388,12 +398,6 @@ SERVICIOS_EN = [
                     [("b", "Custom features. "), "Newsletters, dedicated areas or whatever your business needs."],
                 ]),
             ]),
-            ("How to get free web development through referrals", [
-                ("p", FORMULA_FRASE),
-                ("p", [FORMULA_NOTA + " ", ("a", "Full terms", "/aviso-legal"), "."]),
-                ("p", ["Fee examples and what is included are in ", ("a", "web maintenance for businesses", "/en/web-maintenance"), "."]),
-                ("formula", "Find out how it works"),
-            ]),
             ("A connected website, not a brochure", [
                 ("ul", [
                     "Forms that save each request in your CRM",
@@ -402,6 +406,7 @@ SERVICIOS_EN = [
                     "Integration with your email and your automations",
                 ]),
                 ("p", ["It is the same work we do in ", ("a", "process automation", "/en/process-automation"), ", applied to your website."]),
+                ("p", ["Your website can also open a conversation with a ", ("idioma", "WhatsApp chatbot", "/chatbot-whatsapp", "es"), " or collect ", ("idioma", "quote requests", "/chatbot-whatsapp#presupuestos", "es"), " with the details you need to price them (examples in Spanish). It can also show your free slots, as in our ", ("a", "online booking demo", "/en/automations/bookings"), ". These integrations are quoted separately."]),
                 ("p", ["If your data lives in several Excel files and you need more than a website, we build ", ("a", "custom software for internal use", "/en/custom-software"), "."]),
             ]),
             ("Fast and well built", [
@@ -419,10 +424,16 @@ SERVICIOS_EN = [
                 ("p", [("b", "Margon. "), "A corporate website in five languages for a metalworking company, with a page for each sector, an interactive walk through the inside of a train and a news section with a newsletter. ", ("a", "See the Margon project", "/proyectos/margon")]),
                 ("p", [("b", "RentUp Capital. "), "An eleven-page website for a real estate investment firm, with connected forms that record each contact and alert the team. ", ("a", "See the RentUp Capital project", "/proyectos/rentup-capital")]),
             ]),
+            ("Banteq Formula: how much your website development costs", [
+                ("p", FORMULA_FRASE),
+                ("p", [FORMULA_NOTA + " ", ("a", "Full terms", "/aviso-legal"), "."]),
+                ("p", ["Fee examples and what is included are in ", ("a", "web maintenance for businesses", "/en/web-maintenance"), "."]),
+                ("formula", "Find out how it works"),
+            ]),
             ("Frequently asked questions", [
                 ("faq", [
                     ("How long does Banteq take to deliver an informational website?", "We deliver an informational website in under a week once we agree on the scope and receive the materials. For an online store or a website with integrations, we confirm the delivery date in the proposal."),
-                    ("How much does a website cost?", "Development costs €0 if two businesses you refer buy a service in your first 12 months, €100 with one successful referral and €200 with none. Prices exclude VAT. Minimum maintenance fee of €35/month + VAT with a 12-month minimum commitment. We quote separately for shops, booking systems and integrations."),
+                    ("How much does a website cost?", f"Developing an informational website costs €{C.FORMULA_DESARROLLO}. If one business you refer buys a service in your first 12 months, it costs €{C.FORMULA_CON_UNA}, and if two do, €0. Prices exclude VAT. Minimum maintenance fee of €35/month + VAT with a 12-month minimum commitment. We quote separately for shops, booking systems and integrations."),
                     ("What does a first phase of the project include?", "A typical first phase is an informational website with a mobile-friendly design, the company's basic content and a contact form. Anything beyond that is quoted separately and only done if you accept it."),
                     ("Do you work with templates?", "You can choose a Lovable template as a visual starting point. We adapt the design, content and features to your business."),
                     ("Can you redesign the website we already have?", "Yes. We renew websites that have fallen behind: a new look, better structure and an experience designed mobile-first."),
@@ -445,9 +456,9 @@ SERVICIOS_EN = [
         "title": "Website maintenance · Minimum €35/month + VAT | Banteq",
         "descripcion": "Minimum web maintenance fee of €35/month + VAT for at least 12 months. Free development or redesign if two businesses you refer hire us in year one.",
         "h1": "Website maintenance for small businesses · Minimum €35/month + VAT",
-        "subtitulo": "With a minimum of 12 months of maintenance, you can get your first informational site built or your existing site redesigned for free.",
+        "subtitulo": "Your first informational site or the redesign of your existing one is free if two businesses you refer buy a service in your first 12 months. Maintenance is paid separately, for a minimum of 12 months.",
         "intro": [
-            "Development costs €0 if two businesses you refer buy a service in your first 12 months, €100 with one successful referral and €200 with none. Prices exclude VAT.",
+            f"Developing an informational website costs €{C.FORMULA_DESARROLLO}. If one business you refer buys a service in your first 12 months, it costs €{C.FORMULA_CON_UNA}, and if two do, €0. Prices exclude VAT.",
             "If you are switching from another provider, the fee is based on what you pay today, 25% less (a discount of up to €50/month), with a minimum of €35/month + VAT. Online shops, booking systems, complex integrations and other advanced developments are quoted separately and only carried out if you accept them.",
             "Many businesses pay every month for the maintenance of a website that hasn't changed in years. The fee carries on; the website falls behind.",
         ],
@@ -494,7 +505,7 @@ SERVICIOS_EN = [
                     ("How much do I pay per month for web maintenance?", "The minimum fee is €35/month + VAT. If you are switching provider, it is calculated from what you pay today: 25% less, with a maximum discount of €50/month and a minimum fee of €35/month; for example, €100/month becomes €75/month, and €300/month becomes €250/month. If you pay €35 or less today, or it is your first website, there is no discount. Amounts exclude VAT."),
                     ("What is included?", "The informational website, whether a redesign or your first site, is a simple informational website with a modern mobile-friendly design, basic content about your company, services and contact details, a working contact form, and basic structure and navigation. What maintenance includes is set out in writing in the proposal. Online shops, booking systems, complex integrations, custom animations and advanced developments are quoted separately and only carried out if you accept them."),
                     ("I already have a website: how does it work?", "If you pay another provider for maintenance, you tell us how much and show it with an invoice or an equivalent document. We review your current website and send you a proposal with the fee and, in writing, what the redesign includes and what would cost extra. If you accept, we redesign the website and take over its maintenance; we make no charges without your authorisation."),
-                    ("Can I get my first website for free?", "Development costs €0 if two businesses you refer buy a service in your first 12 months, €100 with one successful referral and €200 with none. Prices exclude VAT. You do not need a previous invoice. Maintenance is charged separately at a minimum of €35/month + VAT with a 12-month minimum commitment."),
+                    ("Can I get my first website for free?", f"Yes, if two businesses you refer buy a service. Developing an informational website costs €{C.FORMULA_DESARROLLO}. If one business you refer buys a service in your first 12 months, it costs €{C.FORMULA_CON_UNA}, and if two do, €0. Prices exclude VAT. You do not need a previous invoice. Maintenance is charged separately at a minimum of €35/month + VAT with a 12-month minimum commitment."),
                     ("Do I need an invoice from my current provider?", "Only if you are switching provider: the fee you pay today, which is used to calculate the discount, is verified with an invoice or an equivalent document. For your first website, no invoice or previous provider is needed."),
                 ]),
             ]),

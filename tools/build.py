@@ -434,12 +434,12 @@ def fix_links():
     assert n == 1, n
     # La imagen de "Quiénes somos" abría un vídeo de YouTube de la plantilla.
     replace(HOME_MOD, "WwoFhkv5M:`https://www.youtube.com/watch?v=8AHPXm9Y6mI`", "WwoFhkv5M:`/proyectos`")
-    # Acceso directo desde la portada a las dos vías de la Fórmula Banteq.
-    set_links_before(HOME_MOD, "Quiero mi web", "`#formula-banteq`")
+    # Botón principal de la portada: baja al formulario de contacto.
+    set_links_before(HOME_MOD, "Pedir presupuesto", "`#hablemos`")
     h = S[INDEX]
-    botones = [m for m in re.finditer(r'<a [^>]*>', h) if "Quiero mi web" in h[m.end():h.find("</a>", m.end())]]
-    assert len(botones) == 1, f"«Quiero mi web» en el HTML inicial: {len(botones)}"
-    etiqueta = re.sub(r'href="[^"]*"', 'href="#formula-banteq"', botones[0].group(0), count=1)
+    botones = [m for m in re.finditer(r'<a [^>]*>', h) if "Pedir presupuesto" in h[m.end():h.find("</a>", m.end())]]
+    assert len(botones) == 1, f"«Pedir presupuesto» en el HTML inicial: {len(botones)}"
+    etiqueta = re.sub(r'href="[^"]*"', 'href="#hablemos"', botones[0].group(0), count=1)
     S[INDEX] = h[:botones[0].start()] + etiqueta + h[botones[0].end():]
     replace(HOME_MOD, "href:`framer.com`", "href:{webPageId:`mow46yhcP`}")
     set_links_before(HOME_MOD, "Calcular mi crédito FUNDAE", "`https://simuladorcredito.fundae.es`")
@@ -1326,6 +1326,13 @@ def apply_formula_terms():
         codigo = (ROOT / rel).read_text(encoding="utf-8")
         for nombre, valor in zip(nombres, (C.FORMULA_DESCUENTO, C.FORMULA_AHORRO_MAX, C.FORMULA_CUOTA_MIN)):
             assert f"const {nombre} = {valor};" in codigo, f"{rel}: {nombre} debe valer {valor} (contenido.py)"
+    # Precio del desarrollo: textos que se escriben a mano fuera de contenido.py.
+    for rel in ("assets-banteq/web/banteq.js", "assets-banteq/web/brief/index.html"):
+        codigo = (ROOT / rel).read_text(encoding="utf-8")
+        assert C.FORMULA_FRASE in codigo and C.FORMULA_NOTA in codigo, f"{rel}: la oferta no coincide con contenido.py"
+    guia = (ROOT / "assets-banteq/guias/como-pedir-presupuesto-web-a-medida.html").read_text(encoding="utf-8")
+    for desarrollo, total in C.FORMULA_TOTALES.values():
+        assert f"{desarrollo} €" in guia and f"{total} €" in guia, "guía de presupuesto: importes distintos de contenido.py"
 
 
 # ---------------------------------------------------------------------------
@@ -2272,8 +2279,23 @@ def formula_boton_html(texto=None):
             '<span class="bq-formula-flecha" aria-hidden="true"></span></a></div>')
 
 
+def formula_resumen(jsx_fn, jsxs_fn):
+    """Precios y condiciones de la Fórmula bajo el botón de la home (contenido.FORMULA_HOME)."""
+    precios, condiciones, enlace = C.FORMULA_HOME
+    return (f"{jsxs_fn}(`div`,{{className:`bq-formula-resumen`,children:["
+            f"{jsx_fn}(`p`,{{className:`bq-formula-precios`,children:`{js_template(precios)}`}}),"
+            f"{jsxs_fn}(`p`,{{children:[`{js_template(condiciones)} `,"
+            f"{jsx_fn}(`a`,{{href:`/aviso-legal`,children:`{js_template(enlace)}`}})]}})]}})")
+
+
+def formula_resumen_html():
+    precios, condiciones, enlace = C.FORMULA_HOME
+    return (f'<div class="bq-formula-resumen"><p class="bq-formula-precios">{html.escape(precios)}</p>'
+            f'<p>{html.escape(condiciones)} <a href="/aviso-legal">{html.escape(enlace)}</a></p></div>')
+
+
 def apply_formula_home():
-    """Home, sección «Desarrollo web»: el botón de la Fórmula Banteq va bajo el título
+    """Home, sección «Desarrollo web»: el botón de la Fórmula Banteq y sus precios van bajo el título
     («Webs que trabajan para tu negocio»), en el módulo y en el HTML inicial (iguales, para que
     React hidrate sin rehacer nada). Las tarjetas de la sección no se tocan."""
     t = S[HOME_MOD]
@@ -2282,12 +2304,12 @@ def apply_formula_home():
     b = jsx.match_bracket(t, a + 1)
     cab = t.rfind("className:`framer-ad961y`", 0, a)
     jsxs_fn = t[t.rfind("(", 0, cab) - 1]
-    S[HOME_MOD] = t[:b] + "," + formula_boton(t[a], jsxs_fn) + t[b:]
+    S[HOME_MOD] = t[:b] + "," + formula_boton(t[a], jsxs_fn) + "," + formula_resumen(t[a], jsxs_fn) + t[b:]
     h = S[INDEX]
     i = h.find('<div class="framer-ewdv2o" data-framer-name="Heading">')
     assert i > 0 and h.count('<div class="framer-ewdv2o" data-framer-name="Heading">') == 1
     j = html_element_extent(h, i, "div")
-    S[INDEX] = h[:j] + formula_boton_html() + h[j:]
+    S[INDEX] = h[:j] + formula_boton_html() + formula_resumen_html() + h[j:]
 
 
 # Enlaces de texto a las páginas de servicio, bajo las demostraciones de la home (2026-11-26): los
@@ -2304,11 +2326,21 @@ SERVICIOS_HOME = ("Conoce cada servicio en detalle:", [
 ])
 
 
-def servicios_home_html():
-    rotulo, enlaces = SERVICIOS_HOME
+def servicios_home_html(linea=SERVICIOS_HOME):
+    rotulo, enlaces = linea
     a = [f'<a href="{destino}">{html.escape(texto)}</a>' for texto, destino in enlaces]
     # Separados por « · » y no por «y» (ver el comentario de los servicios relacionados de los proyectos).
     return f'<p class="bq-demos-servicios">{html.escape(rotulo)} {(chr(160) + "· ").join(a)}</p>'
+
+
+# Ejemplos concretos de cada servicio, encima de las tarjetas. La demostración de reservas es una
+# videollamada real con confirmación por correo: por eso el rótulo no dice «por WhatsApp».
+EJEMPLOS_HOME = ("Ejemplos concretos:", [
+    ("chatbot de WhatsApp para empresas", "/chatbot-whatsapp"),
+    ("reservas y citas online", "/automatizaciones/reservas"),
+    ("solicitudes de presupuesto por WhatsApp", "/chatbot-whatsapp#presupuestos"),
+    ("diseño web a medida", "/desarrollo-web"),
+])
 
 
 def apply_demos_home():
@@ -2317,7 +2349,7 @@ def apply_demos_home():
     banteq.css). Mismo HTML en el módulo (dangerouslySetInnerHTML: React no lo toca al hidratar ni
     al volver a pintar) y en el HTML inicial. La fila del diagnóstico de debajo no cambia."""
     import demos
-    contenido = demos.seccion_html().replace('<div class="bq-demos-rejilla">', '<p class="bq-demos-servicios"><a href="/chatbot-whatsapp">Chatbot y automatización de WhatsApp para empresas</a> · <a href="/desarrollo-web">Desarrollo web gratis para tu negocio</a></p><div class="bq-demos-rejilla">') + servicios_home_html()
+    contenido = demos.seccion_html().replace('<div class="bq-demos-rejilla">', servicios_home_html(EJEMPLOS_HOME) + '<div class="bq-demos-rejilla">') + servicios_home_html()
     t = S[HOME_MOD]
     i = t.find("className:`framer-1tg9hql`")
     assert i > 0 and t.count("className:`framer-1tg9hql`") == 1, "no se encuentran las tarjetas de la sección de servicios"
@@ -2774,23 +2806,15 @@ def structured_data(rel, titulo="", descripcion=""):
     return _ld(ld_organizacion(), ld_pagina(url, titulo, descripcion), ld_migas((titulo.split(" | ")[0], url)))
 
 
-HOME_SHARE = {
-    "index.html": (
-        "es", "Web gratis para tu negocio con recomendaciones | Banteq",
-        "Creamos o renovamos tu web. Desarrollo gratis si dos negocios que recomiendes contratan en tu primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.",
-        TS.TEXTOS["es"]["alt"],
-    ),
-    "ca/index.html": (
-        "ca", "Web gratuït amb recomanacions i automatització | Banteq",
-        "Web o redisseny de franc si dos negocis recomanats contracten en un any. Quota mínima de manteniment de 35 €/mes + IVA amb 12 mesos de permanència.",
-        TS.TEXTOS["ca"]["alt"],
-    ),
-    "en/index.html": (
-        "en", "Free web design with referrals and SME automation | Banteq",
-        "Get a new website or redesign free if two businesses you refer hire us in year one. Minimum maintenance fee of €35/month + VAT for at least 12 months.",
-        TS.TEXTOS["en"]["alt"],
-    ),
-}
+# Portadas: en redes, el mismo título y descripción que en buscadores (contenido.META_* y su
+# traducción en textos_meta.py).
+HOME_SHARE = {"index.html": "es", "ca/index.html": "ca", "en/index.html": "en"}
+
+
+def home_share_textos(idioma):
+    if idioma == "es":
+        return C.META_TITLE, C.META_DESCRIPTION
+    return tr_titulo(idioma, C.META_TITLE), tr(idioma, C.META_DESCRIPTION)
 
 
 def apply_seo():
@@ -2819,7 +2843,7 @@ def apply_seo():
             return head
 
         home_share = HOME_SHARE.get(rel)
-        social_title, social_desc = home_share[1:3] if home_share else (title, desc)
+        social_title, social_desc = home_share_textos(home_share) if home_share else (title, desc)
         for attr in ('property="og:title"', 'name="twitter:title"'):
             head = meta(attr, social_title, head)
         for attr in ('property="og:description"', 'name="twitter:description"'):
@@ -2831,7 +2855,7 @@ def apply_seo():
         ruta_es = ID.es_de_alias(ruta_pagina) or ruta_pagina
         m_pr = re.fullmatch(r"proyectos/([^/]+)", ruta_es)
         pr = next((x for x in C.PROYECTOS if m_pr and x["slug"] == m_pr.group(1)), None)
-        assert not home_share or home_share[0] == idioma, rel
+        assert not home_share or home_share == idioma, rel
         if pr:
             imagen = f"{C.SITIO}/framerusercontent.com/images/{pr['tarjeta']}"
             imagen_alt = f"Web de {pr['cliente']}, proyecto de Banteq" if idioma == "es" else tr(idioma, pr["titulo"])
@@ -3280,10 +3304,11 @@ def main():
     TS.aplicar_publicadas(OUT)  # guías, calculadora y demos: tarjeta de su idioma para compartir
     chatbot = OUT / "chatbot-whatsapp" / "index.html"
     chatbot.parent.mkdir(exist_ok=True)
-    shutil.copyfile(ROOT / "assets-banteq/chatbot.html", chatbot)
+    fuente = (ROOT / "assets-banteq/chatbot.html").read_text(encoding="utf-8")
+    chatbot.write_text(TS.aplicar(ST.chatbot_con_faq(fuente, ld_faq), "es"), encoding="utf-8")
     url = "https://banteq.com/chatbot-whatsapp"
     xml = OUT / "sitemap.xml"
-    entrada = f'  <url><loc>{url}</loc><lastmod>2026-12-17</lastmod></url>'
+    entrada = f'  <url><loc>{url}</loc><lastmod>2026-12-29</lastmod></url>'
     xml.write_text(xml.read_text().replace("</urlset>", entrada + "\n</urlset>"))
     for nombre in ("llms.txt", "llms-full.txt"):
         with (OUT / nombre).open("a") as doc:

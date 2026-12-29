@@ -137,22 +137,25 @@ diagnóstico de debajo no cambia.
 
 ### Fórmula Banteq
 
-Oferta (condiciones del 8 de noviembre de 2026): al contratar con Banteq el mantenimiento de su web,
-la empresa recibe la remodelación gratuita de una **web informativa sencilla** (diseño adaptable,
-contenido básico, formulario de contacto, estructura y navegación; lo demás se presupuesta aparte) y
-una cuota con descuento: el menor de 25 % de su cuota actual, 50 €/mes o lo que pase de 35 €/mes.
-La cuota con Banteq nunca baja de 35 €/mes. Importes sin IVA. Sin permanencia ni penalizaciones
-definidas: no añadirlas.
+Oferta (precios del desarrollo del 29 de diciembre de 2026): al contratar con Banteq el mantenimiento
+de su web, la empresa recibe una **web informativa sencilla**, nueva o rediseñada (diseño adaptable,
+contenido básico, formulario de contacto, estructura y navegación; lo demás se presupuesta aparte).
+El desarrollo cuesta 350 €, 175 € con una recomendación y 0 € con dos: se descuentan 175 € por cada
+cliente nuevo que contrate por recomendación suya en sus primeros 12 meses. Con la cuota mínima, el
+primer año suma 770, 595 o 420 €. Quien cambia de proveedor tiene además una cuota con descuento: el menor de 25 % de su cuota actual, 50 €/mes o lo que pase de 35 €/mes.
+La cuota con Banteq nunca baja de 35 €/mes. Importes sin IVA. Permanencia mínima
+de 12 meses; sin penalizaciones definidas: no añadirlas.
 
-- Cifras y textos: `contenido.py` (`FORMULA_DESCUENTO`, `FORMULA_AHORRO_MAX`, `FORMULA_CUOTA_MIN`,
-  `FORMULA_FRASE`, `FORMULA_NOTA`, ejemplos comprobados en `FORMULA_EJEMPLOS`). `banteq.js` (`FX_*`)
+- Cifras y textos: `contenido.py` (`FORMULA_DESARROLLO`, `FORMULA_POR_RECOMENDACION`, `FORMULA_DESCUENTO`, `FORMULA_AHORRO_MAX`, `FORMULA_CUOTA_MIN`,
+  `FORMULA_FRASE`, `FORMULA_NOTA`, `FORMULA_HOME`, ejemplos comprobados en `FORMULA_EJEMPLOS`). `banteq.js` (`FX_*`)
   y `api/leads.js` (`FORMULA_*`) repiten las tres cifras; `build.py` falla si no coinciden.
 - Condiciones completas: apartado «5. Condiciones de la Fórmula Banteq» del aviso legal
   (`contenido.CONDICIONES_FORMULA`, insertado por `apply_formula_terms` en `build.py`, con tabla de
   ejemplos `.bq-tabla`). La ventana y `/desarrollo-web` enlazan a `/aviso-legal`.
 
 - Entrada: botón «Fórmula Banteq» bajo el título de la sección «Desarrollo web» de la home
-  (`apply_formula_home` en `build.py`, en el módulo y en el HTML inicial) y bloque `("formula", …)`
+  (`apply_formula_home` en `build.py`, en el módulo y en el HTML inicial), con los tres precios y las
+  condiciones debajo (`FORMULA_HOME`, estilos `.bq-formula-resumen`), y bloque `("formula", …)`
   en `/desarrollo-web` (`contenido.SERVICIOS`). Los dos son enlaces a `#formula-banteq`; esa
   dirección también abre la ventana.
 - La ventana (`<dialog>`) y su formulario los monta `banteq.js` («Fórmula Banteq»); estilos en

@@ -53,6 +53,15 @@ img[src*="banteq-rentup-logo-blanco"] {
   display: none !important;
 }
 
+/* Hero en móviles estrechos (< 376 px): a 48 px «automatización» no cabe en una línea y se partía.
+   El titular baja en proporción al ancho (40 px a 320, 46 px a 360); desde 376 px, sin cambios. */
+@media (max-width: 375.98px) {
+  [data-framer-name="Hero Section"] [data-framer-name="Heading"] h1 {
+    font-size: calc((100vw - 40px) * 0.143) !important;
+    line-height: 1 !important;
+  }
+}
+
 /* Hero: póster de la B como fondo del vídeo (mismo encuadre que object-fit: cover). Con media
    query, cada tamaño descarga solo el suyo; en móvil el vídeo es otro, con la B entera. */
 [data-framer-name="Hero Section"] [data-framer-name="Background"] video {
@@ -798,6 +807,34 @@ form[data-bq-contacto] .bq-estado[data-tipo="ok"] {
   /* El contenedor de Framer recorta lo que sobresale: la sombra necesita sitio dentro. */
   margin-top: 6px;
   padding-bottom: 26px;
+}
+/* Home: precios y condiciones bajo el botón. */
+.bq-formula-resumen {
+  width: 100%;
+  max-width: 760px;
+  margin: -14px auto 0;
+  padding-bottom: 26px;
+  color: rgba(26, 26, 26, 0.72);
+  font-family: "Geist", "Geist Placeholder", sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  text-align: center;
+  text-wrap: pretty;
+}
+.bq-formula-resumen p {
+  margin: 0;
+}
+.bq-formula-resumen .bq-formula-precios {
+  margin-bottom: 6px;
+  color: rgb(26, 26, 26);
+  font-size: 17px;
+  font-weight: 500;
+  text-wrap: balance;
+}
+.bq-formula-resumen a {
+  color: inherit;
+  text-underline-offset: 3px;
 }
 .bq-formula-boton {
   display: inline-flex;

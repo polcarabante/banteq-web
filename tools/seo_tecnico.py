@@ -84,6 +84,24 @@ def guia_con_faq(t, ld_faq):
     return t.replace("</head>", script + "\n</head>", 1)
 
 
+def preguntas_chatbot(t):
+    """Pares (pregunta, respuesta) de los <details> de /chatbot-whatsapp, tal como se leen."""
+    def plano(x):  # las etiquetas son en línea (enlaces): se quitan sin añadir espacios
+        return " ".join(html.unescape(re.sub(r"<[^>]+>", "", x)).split())
+    return [(plano(q), plano(r)) for q, r in re.findall(r"<details\b[^>]*>\s*<summary>(.*?)</summary>\s*<p>(.*?)</p>\s*</details>", t, re.S)]
+
+
+def chatbot_con_faq(t, ld_faq):
+    """Publica como FAQPage las preguntas visibles del chatbot; así no se desincronizan al editarlas."""
+    pares = preguntas_chatbot(t)
+    assert len(pares) == t.count("<details") >= 2, "chatbot.html: algún <details> no es <summary> + un solo <p>"
+    assert '"FAQPage"' not in t and t.count("</head>") == 1
+    data = {"@context": "https://schema.org", "@graph": [ld_faq(pares)]}
+    # «<» escapado: el texto visible no puede cerrar el script
+    cuerpo = json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")
+    return t.replace("</head>", f'<script type="application/ld+json">{cuerpo}</script>\n</head>', 1)
+
+
 # ---------------------------------------------------------------------------
 # llms-full.txt
 # ---------------------------------------------------------------------------

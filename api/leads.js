@@ -70,8 +70,8 @@ const getClientIp = (request) => String(request.headers["x-forwarded-for"] || re
 
 const LIMITS = { name: 120, company: 160, message: 5000, email: 254, page: 500, monthlyFee: 100000 };
 
-// Fórmula Banteq: remodelación gratuita de una web informativa básica al contratar con Banteq su
-// mantenimiento, con un 25 % de descuento sobre la cuota actual, hasta 50 €/mes y con una cuota
+// Fórmula Banteq: web informativa básica, nueva o rediseñada (350 €, menos 175 € por cada una de las
+// dos primeras recomendaciones que contraten), al contratar con Banteq su mantenimiento, con un 25 % de descuento sobre la cuota actual, hasta 50 €/mes y con una cuota
 // mínima de 35 €/mes (sin IVA; condiciones en el aviso legal y en tools/contenido.py). La solicitud
 // trae empresa, web, cuota mensual actual y un contacto; va a la misma lista de Brevo que el
 // formulario de contacto, marcada con TIPO_SOLICITUD = «Fórmula Banteq».

@@ -3,8 +3,10 @@ catalán e inglés. Cada entrada: (castellano, catalán, inglés)."""
 
 TABLA = [
     # Portada (contenido.META_TITLE sin « | Banteq», que no se traduce, y META_DESCRIPTION).
-    ('Web gratis para tu negocio con recomendaciones', 'Web gratuït amb recomanacions i automatització', 'Free web design with referrals and SME automation'),
-    ('Creamos o renovamos tu web. Desarrollo gratis si dos negocios que recomiendes contratan en tu primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.', 'Web o redisseny de franc si dos negocis recomanats contracten en un any. Quota mínima de manteniment de 35 €/mes + IVA amb 12 mesos de permanència.', 'Get a new website or redesign free if two businesses you refer hire us in year one. Minimum maintenance fee of €35/month + VAT for at least 12 months.'),
+    ("Diseño web en Barcelona y automatización con IA", "Disseny web a Barcelona i automatització amb IA", "Web design in Barcelona and AI automation"),
+    ("Diseño web a medida, chatbot de WhatsApp, reserva de citas y solicitudes de presupuesto automatizadas para empresas de Barcelona y toda España.",
+     "Disseny web a mida, xatbot de WhatsApp, reserva de cites i sol·licituds de pressupost automatitzades per a empreses de Barcelona i de tot Espanya.",
+     "Custom web design, WhatsApp chatbots, appointment booking and automated quote requests for businesses in Barcelona and across Spain."),
     ("Proyectos: webs y automatizaciones reales", "Projectes: webs i automatitzacions reals", "Projects: real websites and automations"),
     ("Casos reales de Banteq: la web corporativa en cinco idiomas de Margon y la web con formularios automatizados de RentUp Capital. Qué necesitaban y qué hicimos.",
      "Casos reals de Banteq: el web corporatiu en cinc idiomes de Margon i el web amb formularis automatitzats de RentUp Capital. Què necessitaven i què vam fer.",

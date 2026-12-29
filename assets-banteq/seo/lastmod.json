@@ -1,14 +1,14 @@
 {
  "https://banteq.com/": {
-  "firma": "c112ddee9ca1",
+  "firma": "7a5e49a388e7",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/automatizacion-n8n": {
-  "firma": "b5ba0d126be1",
+  "firma": "2d89d589c9b4",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/automatizacion-procesos": {
-  "firma": "c9d91b0b5cdb",
+  "firma": "828451ef1b41",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/automatizaciones/asistente": {
@@ -36,19 +36,19 @@
   "fecha": "2026-11-25"
  },
  "https://banteq.com/aviso-legal": {
-  "firma": "9da209c4bdef",
+  "firma": "0ba714ebb084",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca": {
-  "firma": "1f54abd83935",
+  "firma": "835ddd6260da",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca/automatitzacio-n8n": {
-  "firma": "959f4980b3d2",
+  "firma": "af7cdcca5487",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca/automatitzacio-processos": {
-  "firma": "818098773a80",
+  "firma": "75d3d0e35690",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca/automatitzacions/assistent": {
@@ -72,19 +72,19 @@
   "fecha": "2026-11-26"
  },
  "https://banteq.com/ca/avis-legal": {
-  "firma": "260bae7504df",
+  "firma": "1b051d1d0715",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca/desenvolupament-web": {
-  "firma": "092baea9b62f",
+  "firma": "850811077e62",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca/intelligencia-artificial": {
-  "firma": "ac377aa4e530",
+  "firma": "e144b34c0d52",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca/manteniment-web": {
-  "firma": "8280c84714f5",
+  "firma": "80f155183155",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca/privacitat": {
@@ -112,15 +112,15 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/desarrollo-web": {
-  "firma": "a992579beb20",
+  "firma": "15614fcf8247",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en": {
-  "firma": "af59ade9d920",
+  "firma": "416a2b4bec0e",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/artificial-intelligence": {
-  "firma": "6e9d6915c166",
+  "firma": "1560635e01f4",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/automations/assistant": {
@@ -148,11 +148,11 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/legal-notice": {
-  "firma": "8ba817964357",
+  "firma": "7d86f5a0001e",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/n8n-automation": {
-  "firma": "f8788c412268",
+  "firma": "dd19e02835f2",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/privacy": {
@@ -160,7 +160,7 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/process-automation": {
-  "firma": "7ec89dcb9841",
+  "firma": "ea4a23e64296",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/projects": {
@@ -180,11 +180,11 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/web-development": {
-  "firma": "0a2dd20a9d78",
+  "firma": "d421586a3b46",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/web-maintenance": {
-  "firma": "0fdab279c227",
+  "firma": "c65cf650735e",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/guias": {
@@ -212,8 +212,8 @@
   "fecha": "2026-11-28"
  },
  "https://banteq.com/guias/como-pedir-presupuesto-web-a-medida": {
-  "firma": "8e30d2c7590c",
-  "fecha": "2026-12-20"
+  "firma": "2530ab983474",
+  "fecha": "2026-12-29"
  },
  "https://banteq.com/guias/documentar-proceso-antes-de-automatizar": {
   "firma": "3220f1675ecc",
@@ -236,11 +236,11 @@
   "fecha": "2026-11-24"
  },
  "https://banteq.com/inteligencia-artificial": {
-  "firma": "b087442cbd62",
+  "firma": "d7bf3582d52a",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/mantenimiento-web": {
-  "firma": "1b51f8bf9c3c",
+  "firma": "7fc37158dd23",
   "fecha": "2026-12-29"
  },
  "https://banteq.com/privacidad": {

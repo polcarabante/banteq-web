@@ -729,13 +729,16 @@
       link.className = "bq-formula-boton";
       link.style.cssText = "padding:12px 18px;white-space:normal;text-align:center";
       link.textContent = "¿No tienes web? Pide tu primera web";
-      const note = document.createElement("span");
-      note.textContent = "Desarrollo gratis si dos clientes que nos recomiendes contratan en 12 meses. Con uno, 100 €. Sin ninguno, 200 €. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA.";
-      note.style.cssText = "font:15px/1.45 Geist,sans-serif;color:inherit;max-width:36em;text-align:center";
       entry.style.flexWrap = "wrap";
       entry.style.alignItems = "center";
       entry.style.gap = "10px";
-      entry.append(link,note);
+      entry.append(link);
+      // En la home, los precios ya van escritos debajo del botón (.bq-formula-resumen).
+      if (location.pathname === "/") continue;
+      const note = document.createElement("span");
+      note.textContent = "Desarrollo: 350 € sin recomendaciones, 175 € si un cliente que nos recomiendes contrata en 12 meses y 0 € si contratan dos. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA.";
+      note.style.cssText = "font:15px/1.45 Geist,sans-serif;color:inherit;max-width:36em;text-align:center";
+      entry.append(note);
     }
   }
   function enlazarDiagnostico(root) {
@@ -870,8 +873,8 @@
     '<div class="bq-fx-contenido">' +
     '<section class="bq-fx-oferta">' +
     '<p class="bq-fx-sello">Fórmula Banteq</p>' +
-    '<h2 class="bq-fx-titulo" id="bq-fx-titulo">Tu web, nueva o renovada. <span>Desarrollo gratis con dos clientes.</span></h2>' +
-    '<p class="bq-fx-intro">Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos clientes nuevos contratan un servicio por recomendación tuya en los primeros 12 meses. Con uno cuesta 100 € y sin ninguno, 200 €. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA.</p>' +
+    '<h2 class="bq-fx-titulo" id="bq-fx-titulo">Tu web, nueva o renovada. <span>Desarrollo gratis con dos clientes recomendados.</span></h2>' +
+    '<p class="bq-fx-intro">Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo cuesta 350 €. Descontamos 175 € por cada cliente nuevo que contrate un servicio por recomendación tuya en los primeros 12 meses: con uno cuesta 175 € y con dos te sale gratis. Cuota mínima de mantenimiento de 35 €/mes con 12 meses de permanencia. Precios sin IVA.</p>' +
     '<a href="/desarrollo-web/cuestionario" style="display:inline-block;margin-top:16px;align-self:start;border-radius:2em;background:#d5e2ff;color:#10141d;padding:10px 16px;text-decoration:none;font-weight:650">¿No tienes web? Pide tu primera web</a>' +
     '<ul class="bq-fx-cifras">' +
     '<li><strong>0 €</strong><span>con dos clientes que contraten en 12 meses</span></li>' +

@@ -1,6 +1,6 @@
 # Banteq
 
-> Creamos o renovamos tu web. Desarrollo gratis si dos negocios que recomiendes contratan en tu primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.
+> Diseño web a medida, chatbot de WhatsApp, reserva de citas y solicitudes de presupuesto automatizadas para empresas de Barcelona y toda España.
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. Contacto: pol@banteq.org o el formulario de https://banteq.com/#hablemos.
 
@@ -18,7 +18,7 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 - [Software para psicólogos](https://banteq.com/software-para-psicologos): Nara es un programa para psicólogos con agenda, fichas de pacientes, notas privadas, cobros y bonos de sesiones. Prueba la demo con datos ficticios.
 - [Inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial): Asistentes de IA para pymes de Barcelona y el Vallès: leen documentos, clasifican correos y preparan borradores. Tu equipo revisa y decide.
 - [Automatización con n8n e integración de herramientas](https://banteq.com/automatizacion-n8n): Consultoría n8n para pymes: conectamos correo, Excel, CRM, ERP y tu web, en la nube o en tu servidor. En Barcelona y en remoto en toda España.
-- [Desarrollo web a medida](https://banteq.com/desarrollo-web): Desarrollo web gratis si dos clientes nuevos contratan por recomendación tuya en el primer año. Mantenimiento desde 35 €/mes + IVA, mínimo 12 meses.
+- [Desarrollo web a medida](https://banteq.com/desarrollo-web): Diseñamos y desarrollamos webs a medida para empresas de Barcelona, el Vallès y toda España. Formularios, reservas y WhatsApp conectados. Pide presupuesto.
 - [Mantenimiento web para empresas](https://banteq.com/mantenimiento-web): Mantenimiento web con cuota mínima de 35 €/mes + IVA y permanencia de 12 meses. Web o rediseño gratis si dos negocios recomendados contratan en un año.
 - [Calculadora de ahorro: seguimiento de retrasos](https://banteq.com/automatizaciones/seguimiento/ahorro): Calcula las horas y los euros que libera automatizar los avisos de retraso a clientes y el seguimiento de quién no responde.
 - [Facturas al ERP · demostración](https://banteq.com/automatizaciones/facturas): Sube una factura en PDF, imagen o Facturae y mira cómo se leen sus datos, se validan y se registran en un ERP de prueba.
@@ -56,7 +56,7 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 - [Programari per a psicòlegs](https://banteq.com/ca/programari-per-a-psicolegs): Nara és un programa per a psicòlegs amb agenda, fitxes de pacients, notes privades, cobraments i abonaments. Prova la demo amb dades fictícies.
 - [Intel·ligència artificial per a empreses](https://banteq.com/ca/intelligencia-artificial): Assistents d'IA per a pimes de Barcelona i el Vallès: llegeixen documents, classifiquen correus i preparen esborranys. El teu equip revisa i decideix.
 - [Automatització amb n8n i integració d'eines](https://banteq.com/ca/automatitzacio-n8n): Implantem n8n a empreses de Barcelona i el Vallès: connectem correu, Excel, CRM, ERP i el teu web, al núvol o al teu servidor, amb avisos si falla.
-- [Desenvolupament web a mida](https://banteq.com/ca/desenvolupament-web): Desenvolupament web gratis si dos negocis recomanats contracten el primer any. Manteniment des de 35 €/mes + IVA, mínim 12 mesos. Barcelona i el Vallès.
+- [Desenvolupament web a mida](https://banteq.com/ca/desenvolupament-web): Dissenyem i desenvolupem webs a mida per a empreses de Barcelona, el Vallès i tot Espanya. Formularis, reserves i WhatsApp connectats. Demana pressupost.
 - [Manteniment web per a empreses](https://banteq.com/ca/manteniment-web): Manteniment web amb quota mínima de 35 €/mes + IVA i permanència de 12 mesos. Web o redisseny gratis si dos negocis recomanats contracten el primer any.
 - [Prova-ho amb la teva factura](https://banteq.com/ca/automatitzacions/factures): Puja una factura en PDF, imatge o Facturae i mira com se'n llegeixen les dades, es validen i es registren en un ERP de prova.
 - [Pregunta-li al teu document](https://banteq.com/ca/automatitzacions/assistent): Puja un manual o un procediment i fes-li preguntes: l'assistent respon amb el document, cita la secció i avisa si no ho sap.
@@ -77,7 +77,7 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 - [Software for psychologists](https://banteq.com/en/software-for-psychologists): Nara is practice software for psychologists: diary, patient records, private notes, payments and session packs. Try the demo with sample data.
 - [Artificial intelligence for businesses](https://banteq.com/en/artificial-intelligence): AI assistants for businesses in Barcelona and the Vallès: they read documents, sort emails and draft replies. Your team reviews and decides.
 - [n8n automation and tool integration](https://banteq.com/en/n8n-automation): We implement n8n for companies in Barcelona and across Spain: email, Excel, CRM, ERP and your website connected, in the cloud or on your own server.
-- [Custom web development](https://banteq.com/en/web-development): Get a free business website or redesign if two businesses you refer hire us in year one. Minimum maintenance fee of €35/month + VAT for at least 12 months.
+- [Custom web development](https://banteq.com/en/web-development): We design and build custom websites for businesses in Barcelona, the Vallès and across Spain. Forms, bookings and WhatsApp, connected. Request a quote.
 - [Web maintenance for businesses](https://banteq.com/en/web-maintenance): Minimum web maintenance fee of €35/month + VAT for at least 12 months. Free development or redesign if two businesses you refer hire us in year one.
 - [Try it with your invoice](https://banteq.com/en/automations/invoices): Upload an invoice as a PDF, image or Facturae file and watch its data being read, validated and registered in a test ERP.
 - [Ask your document](https://banteq.com/en/automations/assistant): Upload a manual or a procedure and ask it questions: the assistant answers from the document, cites the section and says when it doesn't know.

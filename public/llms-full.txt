@@ -30,7 +30,7 @@ Imagina que un cliente escribe a tu taller desde la web. «¿Puedo dejar el coch
 
 Si elige las 16:00, el sistema vuelve a comprobar el hueco, registra la cita y envía la confirmación. Si el cliente quiere un recordatorio, lo recibe antes de la visita. Si pide presupuesto para una avería, la conversación pasa al taller con los mensajes anteriores.
 
-[Prueba la demo de reservas](https://banteq.com/automatizaciones/reservas). [Ver ejemplos de automatización de WhatsApp para empresas](https://banteq.com/chatbot-whatsapp).
+[Prueba la demo de reservas](https://banteq.com/automatizaciones/reservas): eliges hora para una videollamada real con nosotros y recibes la confirmación por correo. Para ver conversaciones simuladas de citas, mesas y presupuestos, consulta los [ejemplos de automatización de WhatsApp para empresas](https://banteq.com/chatbot-whatsapp).
 
 #### Qué procesos automatizamos
 
@@ -57,7 +57,7 @@ Así queda una tarea cuando deja de hacerse a mano. Son ejemplos habituales; en 
 
 - **Facturas de proveedores.** La factura llega por correo, se leen el proveedor, la fecha y los importes, se anota en tu hoja de cálculo o en tu programa de gestión y el PDF se archiva en su carpeta. Una persona revisa solo las que no cuadran. Consulta [cómo automatizar las facturas de proveedores paso a paso](https://banteq.com/guias/automatizar-facturas-de-proveedores).
 - **Solicitudes de la web.** Cada formulario crea el contacto en tu CRM, envía una confirmación a quien escribe y avisa a la persona del equipo que debe responder.
-- **Presupuestos y consultas.** Los correos entrantes se clasifican por tipo, se crea la ficha con los datos y se prepara un borrador de respuesta para revisar y enviar.
+- **Presupuestos y consultas.** Los correos entrantes se clasifican por tipo, se crea la ficha con los datos y se prepara un borrador de respuesta para revisar y enviar. Si la petición entra por WhatsApp, así sería [una solicitud de presupuesto a un instalador](https://banteq.com/chatbot-whatsapp#presupuestos) (conversación simulada).
 - **Informe semanal.** Los datos de ventas, pedidos o incidencias se recogen de cada herramienta y llegan resumidos al correo cada lunes.
 - **Reservas y citas.** La cita queda en el calendario, el cliente recibe la confirmación y un recordatorio, y los cambios se actualizan solos.
 
@@ -401,6 +401,10 @@ En Banteq la integramos en tus procesos y en las herramientas que ya utilizas, y
 - **Clasificación de solicitudes.** Cada correo o formulario llega etiquetado y a quien corresponde.
 - **Borradores de respuesta.** La IA prepara el texto; una persona lo revisa y lo envía.
 
+Un ejemplo ilustrativo: un cliente escribe por WhatsApp «me va mejor después de comer». La IA interpreta el mensaje, el sistema consulta los huecos de la tarde y el asistente pregunta cuál prefiere antes de confirmar. Puedes ver conversaciones simuladas en la página del [chatbot de WhatsApp para empresas](https://banteq.com/chatbot-whatsapp), incluida una [solicitud de presupuesto](https://banteq.com/chatbot-whatsapp#presupuestos).
+
+Elegir una hora libre en un calendario no necesita IA: lo puedes comprobar en la [demo de reservas online](https://banteq.com/automatizaciones/reservas).
+
 #### ¿Cuándo tiene sentido usar IA y cuándo no?
 
 La IA aporta cuando la tarea exige entender lenguaje: leer un texto que no viene siempre igual, decidir de qué trata un mensaje o redactar una respuesta. Si la tarea sigue reglas fijas, como pasar un dato de un programa a otro, suele bastar una automatización más sencilla, que es más barata y más predecible. Nuestra guía reúne [ocho casos prácticos de IA en pymes](https://banteq.com/guias/ia-en-pymes-casos-practicos) y explica qué decisiones conviene dejar en manos del equipo.
@@ -477,7 +481,7 @@ Lo instalamos en la nube de n8n o en un servidor propio. Si los datos no deben s
 
 Un cliente pide presupuesto por WhatsApp. Si ya existe en tu CRM, n8n añade la solicitud a su ficha. Si es nuevo, crea el contacto. El comercial recibe el mensaje y una tarea con fecha de seguimiento. Si llega dos veces el mismo evento, el identificador del mensaje evita duplicar la tarea.
 
-[Ver el ejemplo de un chatbot de WhatsApp para presupuestos](https://banteq.com/chatbot-whatsapp#presupuestos) o [probar la demo de gestión de contactos](https://banteq.com/automatizaciones/crm).
+[Ver el ejemplo de un chatbot de WhatsApp para presupuestos](https://banteq.com/chatbot-whatsapp#presupuestos) (conversación simulada) o [probar la demo de gestión de contactos](https://banteq.com/automatizaciones/crm).
 
 #### Qué es n8n y para qué lo usamos
 
@@ -498,6 +502,7 @@ La usamos para los procesos que cruzan varias herramientas: recoger un dato, tra
 - **De Excel al CRM.** Cada fila nueva crea o actualiza el contacto, sin duplicados.
 - **Del correo a la carpeta.** Los adjuntos de un tipo de correo se guardan con su nombre y en su sitio, y se anota quién los envió.
 - **Del formulario al equipo.** La solicitud queda registrada, se confirma a quien escribe y se avisa a la persona responsable.
+- **De la reserva al calendario.** Se comprueba que la hora sigue libre, se anota la cita y salen la confirmación y el recordatorio. Puedes probarlo en la [demo de reservas online](https://banteq.com/automatizaciones/reservas).
 - **De varias herramientas a un informe.** Los datos se reúnen cada semana y llegan resumidos por correo.
 
 En [automatización de procesos](https://banteq.com/automatizacion-procesos) explicamos qué tareas conviene automatizar primero y cómo lo decidimos.
@@ -576,31 +581,17 @@ Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Ba
 
 También te puede interesar: [automatización de procesos](https://banteq.com/automatizacion-procesos), [inteligencia artificial para empresas](https://banteq.com/inteligencia-artificial) y [software a medida de uso interno](https://banteq.com/software-a-medida).
 
-### Desarrollo web GRATIS para autónomos y pymes
+### Desarrollo web a medida para empresas
 
 URL: https://banteq.com/desarrollo-web
 Actualizado: 2026-12-29
 Idioma: es
 
-Creamos tu página web o rediseñamos la que tienes. El desarrollo cuesta 0 € si dos nuevos clientes contratan por recomendación tuya en tu primer año. Mantenimiento desde 35 €/mes + IVA durante al menos 12 meses.
+Diseñamos y desarrollamos tu página web, o renovamos la que tienes, para que tus clientes entiendan qué haces y puedan pedirte presupuesto o cita. Trabajamos con empresas de Barcelona, el Vallès y toda España.
 
-[Quiero mi primera web](https://banteq.com/desarrollo-web/cuestionario) · [Quiero renovar mi web](https://banteq.com/#hablemos)
+[Pedir presupuesto](https://banteq.com/#hablemos) · [Quiero mi primera web](https://banteq.com/desarrollo-web/cuestionario)
 
 Nos encargamos del diseño, los contenidos básicos y el formulario de contacto. Tu web se adaptará a móviles y ordenadores. Si necesitas tienda online, reservas o integraciones, te las presupuestamos aparte.
-
-#### ¿Cómo consigo una página web gratis para mi negocio?
-
-El desarrollo de una web informativa parte de 200 € + IVA. Descontamos 100 € por cada uno de los dos primeros negocios nuevos que contraten un servicio de Banteq por recomendación tuya en los primeros 12 meses. Solo cuentan las recomendaciones que acaban en contrato.
-
-¿Cuánto pagarás el primer año? Con la cuota mínima, el mantenimiento suma 420 € en 12 meses. Estos son los importes sin IVA, antes de otras bonificaciones.
-
-| Clientes nuevos | Desarrollo | Primer año |
-| --- | --- | --- |
-| 2 | 0 € | 420 € |
-| 1 | 100 € | 520 € |
-| 0 | 200 € | 620 € |
-
-Desde el tercer cliente que contrate, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Consulta [qué incluye el mantenimiento](https://banteq.com/mantenimiento-web) y las [condiciones de la Fórmula Banteq](https://banteq.com/aviso-legal).
 
 #### Ejemplos de páginas web para negocios
 
@@ -623,6 +614,8 @@ Antes de pedir presupuesto, puedes usar nuestra [guía para pedir presupuesto de
 
 Es el mismo trabajo que hacemos en [automatización de procesos](https://banteq.com/automatizacion-procesos), aplicado a tu web. Si das entrenamiento online, consulta nuestra [guía de aplicaciones para entrenadores](https://banteq.com/guias/aplicaciones-para-entrenadores-online) para decidir qué puedes resolver con tu plataforma y cuándo conviene conectar tu web.
 
+Tu web también puede abrir una conversación con un [chatbot de WhatsApp](https://banteq.com/chatbot-whatsapp), recoger [solicitudes de presupuesto](https://banteq.com/chatbot-whatsapp#presupuestos) con los datos que necesitas para valorarlas o mostrar tus horas libres, como en nuestra [demo de reservas online](https://banteq.com/automatizaciones/reservas). Estas integraciones se presupuestan aparte.
+
 Si tus datos viven en varios Excel y necesitas algo más que una web, hacemos [software a medida de uso interno](https://banteq.com/software-a-medida).
 
 #### Rápida y bien construida
@@ -644,15 +637,21 @@ Casos reales: en [RentUp Capital](https://banteq.com/proyectos/rentup-capital) l
 
 **RentUp Capital.** Web de once páginas para una firma de inversión inmobiliaria, con formularios conectados que registran cada contacto y avisan al equipo. [Ver el proyecto de RentUp Capital](https://banteq.com/proyectos/rentup-capital)
 
+#### Fórmula Banteq: cuánto cuesta el desarrollo de tu web
+
+El desarrollo de una web informativa cuesta 350 € + IVA. Descontamos 175 € por cada uno de los dos primeros negocios nuevos que contraten un servicio de Banteq por recomendación tuya en los primeros 12 meses. Solo cuentan las recomendaciones que acaban en contrato.
+
+¿Cuánto pagarás el primer año? Con la cuota mínima, el mantenimiento suma 420 € en 12 meses. Estos son los importes sin IVA, antes de otras bonificaciones.
+
+| Clientes nuevos | Desarrollo | Primer año |
+| --- | --- | --- |
+| 2 | 0 € | 420 € |
+| 1 | 175 € | 595 € |
+| 0 | 350 € | 770 € |
+
+Desde el tercer cliente que contrate, descontamos tres meses de mantenimiento por cada uno, incluso después del primer año. Consulta [qué incluye el mantenimiento](https://banteq.com/mantenimiento-web) y las [condiciones de la Fórmula Banteq](https://banteq.com/aviso-legal).
+
 #### Preguntas frecuentes
-
-**¿Quién hace la web si el desarrollo es gratis?**
-
-En Banteq diseñamos y montamos tu web. Tú nos cuentas qué hace tu negocio y nos facilitas los materiales que tengas. Puedes empezar sin una web anterior y sin factura de otro proveedor.
-
-**¿Puedo conseguir la web gratis sin pagar mantenimiento?**
-
-La oferta cubre el desarrollo de una web informativa si dos nuevos clientes contratan por recomendación tuya en tus primeros 12 meses. El mantenimiento es obligatorio y se paga aparte desde 35 €/mes + IVA durante un mínimo de 12 meses.
 
 **¿Cuánto tarda Banteq en entregar una web informativa?**
 
@@ -660,7 +659,7 @@ Entregamos una web informativa en menos de una semana desde que acordamos el alc
 
 **¿Cuánto cuesta una web?**
 
-Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. Cuota mínima de mantenimiento de 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte.
+El desarrollo de una web informativa cuesta 350 €. Si un negocio que nos recomiendes contrata algún servicio en tus primeros 12 meses, cuesta 175 €, y si contratan dos, 0 €. Importes sin IVA. Cuota mínima de mantenimiento de 35 €/mes + IVA con una permanencia mínima de 12 meses. Las tiendas online, las reservas y las integraciones se presupuestan aparte.
 
 **¿Qué incluye una primera fase del proyecto?**
 
@@ -690,6 +689,14 @@ Se tratan conforme al RGPD y solo para el fin acordado. Quién accede a qué y a
 
 Sí. La web que hemos desarrollado para Margon, por ejemplo, está disponible en cinco idiomas, con la terminología técnica correcta en cada uno.
 
+**¿Quién hace la web si el desarrollo es gratis?**
+
+En Banteq diseñamos y montamos tu web. El desarrollo es gratis cuando dos clientes nuevos contratan por recomendación tuya en tus primeros 12 meses; el mantenimiento se paga aparte. Tú nos cuentas qué hace tu negocio y nos facilitas los materiales que tengas. Puedes empezar sin una web anterior y sin factura de otro proveedor.
+
+**¿Puedo conseguir la web gratis sin pagar mantenimiento?**
+
+No. El desarrollo de una web informativa sale gratis si dos nuevos clientes contratan por recomendación tuya en tus primeros 12 meses. El mantenimiento es obligatorio y se paga aparte desde 35 €/mes + IVA durante un mínimo de 12 meses.
+
 #### ¿Cómo contactar con Banteq para una web a medida?
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. [Contacta con nuestro equipo de desarrollo web](https://banteq.com/#hablemos) para contarnos si necesitas una web nueva o un rediseño y cuándo te gustaría publicarla. Revisamos tu solicitud y hablamos contigo del alcance antes de preparar el presupuesto.
@@ -702,9 +709,9 @@ URL: https://banteq.com/mantenimiento-web
 Actualizado: 2026-12-29
 Idioma: es
 
-Con un mínimo de 12 meses de mantenimiento, el desarrollo de tu primera web informativa o su rediseño puede salirte gratis.
+El desarrollo de tu primera web informativa o su rediseño te sale gratis si dos negocios que nos recomiendes contratan en tus primeros 12 meses. El mantenimiento se paga aparte, durante un mínimo de 12 meses.
 
-Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA.
+El desarrollo de una web informativa cuesta 350 €. Si un negocio que nos recomiendes contrata algún servicio en tus primeros 12 meses, cuesta 175 €, y si contratan dos, 0 €. Importes sin IVA.
 
 Si vienes de otro proveedor, la cuota se calcula a partir de la que pagas hoy, con un 25 % menos (hasta 50 €/mes de descuento) y un mínimo de 35 €/mes + IVA. Las tiendas online, las reservas, las integraciones complejas y otros desarrollos avanzados se presupuestan aparte y solo se hacen si los aceptas.
 
@@ -771,7 +778,7 @@ Si pagas el mantenimiento a otro proveedor, nos dices cuánto y lo acreditas con
 
 **¿Puedo conseguir mi primera web gratis?**
 
-Si dos negocios que nos recomiendes contratan algún servicio en tus primeros 12 meses, el desarrollo cuesta 0 €. Con uno cuesta 100 € y sin contrataciones, 200 €. Importes sin IVA. No necesitas factura previa. El mantenimiento se paga aparte, con una cuota mínima de 35 €/mes + IVA, con una permanencia mínima de 12 meses.
+Sí, si contratan dos negocios que nos recomiendes. El desarrollo de una web informativa cuesta 350 €. Si un negocio que nos recomiendes contrata algún servicio en tus primeros 12 meses, cuesta 175 €, y si contratan dos, 0 €. Importes sin IVA. No necesitas factura previa. El mantenimiento se paga aparte, con una cuota mínima de 35 €/mes + IVA, con una permanencia mínima de 12 meses.
 
 **¿Necesito una factura de mi proveedor actual?**
 
@@ -1246,7 +1253,7 @@ Al servei d’automatització de processos per a pimes hi trobaràs exemples i c
 ### Cómo pedir presupuesto para una web a medida
 
 URL: https://banteq.com/guias/como-pedir-presupuesto-web-a-medida
-Actualizado: 2026-12-20
+Actualizado: 2026-12-29
 Idioma: es
 
 Banteq Digital · 23 de noviembre de 2026 · Actualizada el 2 de diciembre de 2026
@@ -1272,7 +1279,7 @@ Si vas a pedir tu primera web, puedes usar el cuestionario de Banteq para prepar
 
 Para comparar el primer año, suma la implantación, doce cuotas mensuales si las hay y las licencias anuales que te correspondan. Comprueba que las dos ofertas usan la misma base de impuestos. Si una incluye redacción y otra presupone que la aportarás tú, anota ese trabajo por separado.
 
-Por ejemplo, con la oferta de desarrollo web gratis para autónomos y pymes de Banteq, el desarrollo de una web informativa pasa de 200 € a 0 € si dos nuevos clientes contratan por recomendación tuya en los primeros 12 meses. Con el mantenimiento mínimo de 35 € al mes durante 12 meses, el primer año pasa de 620 € a 420 € antes de otras bonificaciones. Importes sin IVA.
+Por ejemplo, con la oferta de desarrollo web gratis para autónomos y pymes de Banteq, el desarrollo de una web informativa cuesta 350 €, baja a 175 € si un cliente nuevo contrata por recomendación tuya en los primeros 12 meses y a 0 € si contratan dos. Con el mantenimiento mínimo de 35 € al mes durante 12 meses, el primer año suma 770 €, 595 € o 420 €, según tengas cero, una o dos recomendaciones, antes de otras bonificaciones. Importes sin IVA.
 
 #### Cómo comprobar que la web entregada sirve para vender
 

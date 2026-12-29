@@ -41,19 +41,19 @@ IMAGEN_GENERAL = "https://banteq.com/framerusercontent.com/images/mesMNsTTSgV6Xg
 
 TEXTOS = {
     "es": {
-        "titular": ("Digitalización", "de pymes"),
-        "servicios": ("Automatización de procesos", "Software a medida de uso interno", "Diseño web"),
-        "alt": "Banteq: digitalización de pymes — automatización de procesos, software a medida y diseño web",
+        "titular": ("Diseño web", "y automatización"),
+        "servicios": ("Páginas web a medida", "Atención por WhatsApp", "Citas y presupuestos"),
+        "alt": "Banteq: diseño web y automatización para empresas — páginas web a medida, atención por WhatsApp, citas y presupuestos",
     },
     "ca": {
-        "titular": ("Digitalització", "de pimes"),
-        "servicios": ("Automatització de processos", "Programari a mida d’ús intern", "Disseny web"),
-        "alt": "Banteq: digitalització de pimes — automatització de processos, programari a mida i disseny web",
+        "titular": ("Disseny web", "i automatització"),
+        "servicios": ("Pàgines web a mida", "Atenció per WhatsApp", "Cites i pressupostos"),
+        "alt": "Banteq: disseny web i automatització per a empreses — pàgines web a mida, atenció per WhatsApp, cites i pressupostos",
     },
     "en": {
-        "titular": ("Digitalisation", "for SMEs"),
-        "servicios": ("Process automation", "Custom software for internal use", "Web design"),
-        "alt": "Banteq: digitalisation for SMEs — process automation, custom software and web design",
+        "titular": ("Web design", "and automation"),
+        "servicios": ("Custom websites", "WhatsApp customer service", "Bookings and quotes"),
+        "alt": "Banteq: web design and automation for businesses — custom websites, WhatsApp customer service, bookings and quotes",
     },
 }
 IDIOMAS = tuple(TEXTOS)
