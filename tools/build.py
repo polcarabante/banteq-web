@@ -435,10 +435,10 @@ def fix_links():
     # La imagen de "Quiénes somos" abría un vídeo de YouTube de la plantilla.
     replace(HOME_MOD, "WwoFhkv5M:`https://www.youtube.com/watch?v=8AHPXm9Y6mI`", "WwoFhkv5M:`/proyectos`")
     # Botón principal de la portada: baja al formulario de contacto.
-    set_links_before(HOME_MOD, "Pedir presupuesto", "`#hablemos`")
+    set_links_before(HOME_MOD, "Pedir diagnóstico", "`#hablemos`")
     h = S[INDEX]
-    botones = [m for m in re.finditer(r'<a [^>]*>', h) if "Pedir presupuesto" in h[m.end():h.find("</a>", m.end())]]
-    assert len(botones) == 1, f"«Pedir presupuesto» en el HTML inicial: {len(botones)}"
+    botones = [m for m in re.finditer(r'<a [^>]*>', h) if "Pedir diagnóstico" in h[m.end():h.find("</a>", m.end())]]
+    assert len(botones) == 1, f"«Pedir diagnóstico» en el HTML inicial: {len(botones)}"
     etiqueta = re.sub(r'href="[^"]*"', 'href="#hablemos"', botones[0].group(0), count=1)
     S[INDEX] = h[:botones[0].start()] + etiqueta + h[botones[0].end():]
     replace(HOME_MOD, "href:`framer.com`", "href:{webPageId:`mow46yhcP`}")
@@ -2490,22 +2490,6 @@ def apply_wide_metric():
     S[DETAIL_MOD] = t
 
 
-def join_diagnostic_text():
-    """Texto de «¿No sabes por dónde empezar?»: la plantilla lo parte en dos con un salto de línea;
-    aquí va seguido, en un solo párrafo (en el módulo de la home y en el HTML a la vez)."""
-    src = S[HOME_MOD]
-    a, b = jsx.call_containing(src, src.find("className:`framer-12odsag`"))
-    salto = "`,g(`br`,{}),`"
-    assert src[a:b].count(salto) == 1
-    S[HOME_MOD] = src[:a] + src[a:b].replace(salto, " ") + src[b:]
-    h = S[INDEX]
-    a = h.rfind("<div", 0, h.find('class="framer-12odsag"'))
-    b = html_element_extent(h, a, "div")
-    salto = '<br class="framer-text">'
-    assert h[a:b].count(salto) == 1
-    S[INDEX] = h[:a] + h[a:b].replace(salto, " ") + h[b:]
-
-
 def remove_child_call(rel, start, end):
     """Quita una llamada JSX de un array children:[…] junto con la coma que la separa."""
     t = S[rel]
@@ -2518,33 +2502,48 @@ def remove_child_call(rel, start, end):
     S[rel] = t[:start] + t[end:]
 
 
-NOTA_DIAGNOSTICO_CLASE = "bq-diag-nota framer-text framer-styles-preset-1qlfxwt"
-
-
 def apply_diagnostic_row():
-    """Fila inferior de «Servicios»: se quita la tarjeta «Seguridad y control en cada proceso» y la de
-    «¿No sabes por dónde empezar?» ocupa toda la fila. Entre el texto y el botón se añade una nota
-    (contenido.DIAGNOSTICO_NOTA: título + frase) que, con el botón, forma la tarjeta clara de la
-    derecha; la composición está en banteq.css. Todo se hace a la vez en el módulo de la home y en el
-    HTML: si solo se hiciera en uno, React daría error de hidratación."""
-    destacado, resto = C.DIAGNOSTICO_NOTA
+    """Fila inferior de «Servicios»: se quitan las dos tarjetas de la plantilla («Seguridad y control»
+    y «¿No sabes por dónde empezar?») y queda el hueco de la oferta de diagnóstico, que rellena
+    apply_consultoria_home() al final. En el módulo y en el HTML a la vez (hidratación)."""
     src = S[HOME_MOD]
-    assert src.count("className:`framer-whwse3`") == 1 and src.count("className:`framer-dyx1m5`") == 1
     remove_child_call(HOME_MOD, *jsx.call_containing(src, src.find("className:`framer-whwse3`")))
     src = S[HOME_MOD]
-    fin = jsx.call_containing(src, src.find("className:`framer-dyx1m5`"))[1]
-    nota = "h(`p`,{className:`%s`,children:[g(`span`,{children:`%s`}),` %s`]})" % (
-        NOTA_DIAGNOSTICO_CLASE, js_template(destacado), js_template(resto))
-    S[HOME_MOD] = src[:fin] + "," + nota + src[fin:]
-
+    a, b = jsx.call_containing(src, src.find("className:`framer-1kunsgp`"))
+    S[HOME_MOD] = src[:a] + "g(`div`,{className:`bq-oferta`})" + src[b:]
     h = S[INDEX]
-    assert h.count('class="framer-whwse3"') == 1 and h.count('class="framer-dyx1m5"') == 1
-    a = h.rfind("<div", 0, h.find('class="framer-whwse3"'))
-    h = h[:a] + h[html_element_extent(h, a, "div"):]
-    fin = html_element_extent(h, h.rfind("<div", 0, h.find('class="framer-dyx1m5"')), "div")
-    nota = '<p class="%s"><span>%s</span> %s</p>' % (
-        NOTA_DIAGNOSTICO_CLASE, html.escape(destacado, quote=False), html.escape(resto, quote=False))
-    S[INDEX] = h[:fin] + nota + h[fin:]
+    for clase, nuevo in (("framer-whwse3", ""), ("framer-1kunsgp", '<div class="bq-oferta"></div>')):
+        assert h.count(f'class="{clase}"') == 1, clase
+        a = h.rfind("<div", 0, h.find(f'class="{clase}"'))
+        h = h[:a] + nuevo + h[html_element_extent(h, a, "div"):]
+    S[INDEX] = h
+
+
+def apply_consultoria_home():
+    """Consultoría en la portada (tools/consultoria_home.py): oferta de diagnóstico al final de
+    #servicios, ejemplo del restaurante entre #servicios y #desarrollo-web, y preguntas propias a
+    continuación del acordeón de la plantilla. Mismo HTML en el módulo y en el HTML inicial."""
+    import consultoria_home as CH
+    oferta, caso, preguntas = CH.oferta(), CH.caso(), CH.preguntas_html(len(faq_plantilla()) + 1)
+    for x in (oferta, caso, preguntas):
+        assert "`" not in x and "$" not in x and "\\" not in x
+    crudo = lambda x: "dangerouslySetInnerHTML:{__html:`" + x + "`}"
+    t, h = S[HOME_MOD], S[INDEX]
+    seccion_js = "g(`section`,{className:`framer-1litl08`,"
+    seccion_html = '<section class="framer-1litl08"'
+    for texto, marca in ((t, "g(`div`,{className:`bq-oferta`})"), (t, seccion_js),
+                         (h, '<div class="bq-oferta"></div>'), (h, seccion_html)):
+        assert texto.count(marca) == 1, marca
+    t = t.replace("g(`div`,{className:`bq-oferta`})", "g(`div`,{className:`bq-oferta`,id:`%s`,%s})" % (CH.ID_OFERTA, crudo(oferta)))
+    h = h.replace('<div class="bq-oferta"></div>', f'<div class="bq-oferta" id="{CH.ID_OFERTA}">{oferta}</div>')
+    t = t.replace(seccion_js, 'g(`section`,{className:`bq-atasco`,"aria-labelledby":`bq-at-titulo`,' + crudo(caso) + "})," + seccion_js)
+    h = h.replace(seccion_html, f'<section class="bq-atasco" aria-labelledby="bq-at-titulo">{caso}</section>' + seccion_html)
+    # Preguntas: antes de «¿Tienes otra pregunta?» (último hijo de la columna del acordeón).
+    a, _ = jsx.call_containing(t, t.find("className:`framer-1ob6qdw`"))
+    t = t[:a] + "g(`div`,{className:`bq-faq`," + crudo(preguntas) + "})," + t[a:]
+    a = h.rfind("<div", 0, h.find('class="framer-1ob6qdw"'))
+    h = h[:a] + f'<div class="bq-faq">{preguntas}</div>' + h[a:]
+    S[HOME_MOD], S[INDEX] = t, h
 
 
 def hide_sections():
@@ -2696,7 +2695,7 @@ def structured_data_alias(idioma, es, url, titulo, descripcion):
         return structured_data_proyectos(es, idioma, url, titulo, descripcion)
     pagina = ld_pagina(url, titulo, descripcion, inLanguage=idioma, **({"about": {"@id": ORG_ID}} if not es else {}))
     if not es:
-        return _ld(ld_organizacion(idioma=idioma), pagina, ld_faq([(tr(idioma, q), tr(idioma, r)) for q, r in faq_home()]))
+        return _ld(ld_organizacion(idioma=idioma), pagina, ld_consultoria(idioma), ld_faq([(tr(idioma, q), tr(idioma, r)) for q, r in faq_home()]))
     return _ld(ld_organizacion(idioma=idioma), pagina, ld_migas((titulo.split(" | ")[0], url), idioma=idioma))
 
 
@@ -2756,7 +2755,22 @@ def ld_faq(preguntas):
 
 
 def faq_home():
-    """Preguntas frecuentes de la home tal como se publican (contenido.HOME)."""
+    """Todas las preguntas de la home: las del acordeón y las de la consultoría."""
+    import consultoria_home as CH
+    return faq_plantilla() + CH.faq()
+
+
+def ld_consultoria(idioma="es"):
+    """El servicio de la portada, con el texto visible de su cabecera."""
+    import consultoria_home as CH
+    tx = (lambda x: x) if idioma == "es" else (lambda x: tr(idioma, x))
+    url = f"{C.SITIO}/{ID.tabla_por_es()[''][idioma]}"
+    return {"@type": "Service", "@id": f"{url}#consultoria", "name": tx(CH.SERVICIO), "serviceType": tx(CH.SERVICIO),
+            "description": tx(CH.SERVICIO_DESC), "url": url, "provider": {"@id": ORG_ID}, "areaServed": AREA}
+
+
+def faq_plantilla():
+    """Preguntas del acordeón de la plantilla tal como se publican (contenido.HOME)."""
     originales = ["What industries do you work with?", "How long does implementation take?",
                   "Do we need technical knowledge to work with you?", "Is AI automation secure?", "What kind of ROI can we expect?"]
     out = []
@@ -2777,7 +2791,7 @@ def structured_data(rel, titulo="", descripcion=""):
         return structured_data_alias(ID.idioma_de(ruta), alias, url, titulo, descripcion)
     if rel == INDEX:
         return _ld(ld_organizacion(completa=True), ld_sitio(),
-                   ld_pagina(url, titulo, descripcion, about={"@id": ORG_ID}), ld_faq(faq_home()))
+                   ld_pagina(url, titulo, descripcion, about={"@id": ORG_ID}), ld_consultoria(), ld_faq(faq_home()))
     if ruta in servicios:
         sv = servicios[ruta]
         preguntas = [par for _, bloques in sv["secciones"] for tipo, valor in bloques if tipo == "faq" for par in valor]
@@ -3015,6 +3029,8 @@ def write_llms_txt():
     """/llms.txt (propuesta de llmstxt.org): resumen en Markdown de la web para asistentes de IA, con
     los enlaces a cada servicio y proyecto. Se genera desde el mismo contenido que las páginas, así
     que no se desfasa. Ningún buscador grande ha confirmado que lo lea: es barato y no molesta."""
+    import consultoria_home as CH
+
     def item(nombre, url, desc):
         return f"- [{nombre}]({url}): {' '.join(desc.split())}"
 
@@ -3028,6 +3044,7 @@ def write_llms_txt():
         f"profesional en {C.LOCALIDAD} ({C.PROVINCIA}). Los datos del titular están en {C.SITIO}/aviso-legal.",
         f"- Proyectos publicados con clientes reales: {', '.join(pr['cliente'] for pr in C.PROYECTOS)} ({C.SITIO}/proyectos).", "",
         "## Servicios", "",
+        item(CH.SERVICIO, f"{C.SITIO}/", " ".join((CH.SERVICIO_DESC, CH.DESPUES_TEXTOS[1][0], CH.ISO[0]))),
         *(item(sv["nombre"], f"{C.SITIO}/{sv['slug']}", sv["descripcion"]) for sv in C.SERVICIOS),
         item("Calculadora de ahorro: seguimiento de retrasos", f"{C.SITIO}/automatizaciones/seguimiento/ahorro",
              "Calcula las horas y los euros que libera automatizar los avisos de retraso a clientes y el seguimiento de quién no responde."),
@@ -3239,7 +3256,6 @@ def main():
     rename_routes()
     apply_nav_html()
     apply_home_texts()
-    join_diagnostic_text()
     apply_section_labels_html()
     apply_integrations()
     apply_nav_footer()
@@ -3276,6 +3292,7 @@ def main():
     apply_demos_home()
     apply_carrusel_web()
     apply_software_home()
+    apply_consultoria_home()
     remove_contact_page()
     apply_alts()
     for rel in html_pages():

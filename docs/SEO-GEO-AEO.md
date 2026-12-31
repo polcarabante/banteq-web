@@ -6,7 +6,7 @@ Edición del 29 de diciembre de 2026 para banteq.com. Actúa como responsable de
 
 Consigue solicitudes cualificadas de empresas y autónomos de España, con foco en Barcelona, el Vallès y Cataluña. Ofrece una primera web o un rediseño y detecta qué trabajo manual sigue haciendo el negocio después de recibir una consulta. Mide los contratos y el margen que deja cada canal. Mantén visibles el software a medida y las automatizaciones como servicios independientes.
 
-La portada se presenta con «Diseño web y automatización para empresas» y el CTA «Pedir presupuesto», que baja al formulario. No pongas «gratis» ni precios en su primera pantalla, en el menú ni en su título o descripción. Lo mismo en el título, la descripción y el H1 de /desarrollo-web. Más abajo en las dos, y en /mantenimiento-web, explica la Fórmula Banteq: «Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses». Añade una cuota mínima de mantenimiento de 35 €/mes + IVA durante un mínimo de 12 meses. En la oferta de la Fórmula, el recorrido debe ofrecer una vía para quien empieza sin web y otra para quien ya tiene proveedor. Ninguna factura anterior es necesaria para una primera web.
+La portada se presenta (desde el 31 de diciembre de 2026) con «Consultoría de IA y automatización para empresas» y el CTA «Pedir diagnóstico», que baja al formulario. No crees una página propia de consultoría, porque competiría con la portada. Banteq no certifica ISO 9001 ni hace pruebas de intrusión: no lo insinúes. No pongas «gratis» ni precios en su primera pantalla, en el menú ni en su título o descripción. Lo mismo en el título, la descripción y el H1 de /desarrollo-web. Más abajo en las dos, y en /mantenimiento-web, explica la Fórmula Banteq: «Creamos tu web informativa desde cero o rediseñamos la que tienes. El desarrollo te sale gratis si dos negocios que nos recomiendes contratan un servicio en tus primeros 12 meses». Añade una cuota mínima de mantenimiento de 35 €/mes + IVA durante un mínimo de 12 meses. En la oferta de la Fórmula, el recorrido debe ofrecer una vía para quien empieza sin web y otra para quien ya tiene proveedor. Ninguna factura anterior es necesaria para una primera web.
 
 Presenta el desglose de forma secundaria y legible junto a la oferta, enlazando a las condiciones de la Fórmula Banteq en /aviso-legal. Aplica la misma información al formulario, simulador, preguntas frecuentes, títulos, descripciones, documentos para asistentes y páginas en ES, CA y EN.
 
@@ -24,6 +24,7 @@ Incluye una web informativa adaptada a móvil con formulario de contacto. Presup
 
 | Intención | URL principal | Siguiente acción |
 | --- | --- | --- |
+| Consultoría de IA y automatización, diagnóstico previo | / | Pedir diagnóstico |
 | Desarrollo web a medida para empresas, diseño y rediseño (la Fórmula, después de los proyectos) | /desarrollo-web | Ver proyectos y pedir presupuesto |
 | Precio mensual, cambio de proveedor y descuentos por recomendar | /mantenimiento-web | Comparar cuota o consultar condiciones |
 | Automatización de procesos para pymes, automatizar WhatsApp y chatbot para WhatsApp Business | /automatizacion-procesos | Probar /automatizaciones/reservas y hablar del calendario actual |

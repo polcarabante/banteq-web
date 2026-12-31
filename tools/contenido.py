@@ -25,12 +25,13 @@ MOSTRAR_COPILOT_FUNDAE = False
 # #por-que-banteq y la numeración corrida.
 MOSTRAR_POR_QUE_BANTEQ = False
 
-# Intención principal (2026-12-05): «digitalización de pymes». Banteq Digital tiene tres líneas:
+# Intención principal de la portada (2026-12-31): consultoría de IA y automatización, con diagnóstico
+# previo (tools/consultoria_home.py); el diseño web se trabaja en /desarrollo-web. Tres líneas:
 # automatización de procesos, software privado a medida de uso interno y diseño/renovación web.
-META_TITLE = "Diseño web en Barcelona y automatización con IA | Banteq"
+META_TITLE = "Consultoría de IA y automatización en Barcelona | Banteq"
 # Descripción para buscadores y redes (home y páginas sin una propia). Texto fijado por Banteq: no
 # menciona Copilot ni FUNDAE, que ya no se ofrecen (MOSTRAR_COPILOT_FUNDAE no la cambia).
-META_DESCRIPTION = "Diseño web a medida, chatbot de WhatsApp, reserva de citas y solicitudes de presupuesto automatizadas para empresas de Barcelona y toda España."
+META_DESCRIPTION = "Revisamos procesos, información y vulnerabilidades, y priorizamos dónde aplicar IA y automatización. También diseño web para empresas."
 
 # Identidad en buscadores (tools/build.py → apply_seo): dominio canónico, sin www ni barra final, y
 # nombre del sitio para Google (el que muestra encima de la URL en los resultados).
@@ -58,7 +59,7 @@ INDEXNOW_CLAVE = "3aa6673d9a329961f6f02809a2197440"
 # LinkedIn, Google Business Profile, etc. cuando existan.
 PERFILES = ["https://es.trustpilot.com/review/banteq.com"]
 # Temas de los que trata la web (datos estructurados: knowsAbout). Solo lo que Banteq ofrece.
-TEMAS = ["Digitalización de pymes", "Automatización de procesos", "Software a medida de uso interno",
+TEMAS = ["Consultoría de inteligencia artificial", "Diagnóstico de procesos", "Digitalización de pymes", "Automatización de procesos", "Software a medida de uso interno",
          "Inteligencia artificial aplicada a empresas", "n8n", "Make",
          "Integración de herramientas mediante API", "Desarrollo web a medida", "Rediseño de páginas web",
          "Mantenimiento web"]
@@ -154,17 +155,17 @@ REVEAL = (
 # Sustituciones de texto en la home (módulo de la página + HTML pre-renderizado).
 HOME = [
     # Hero
-    ("Unicorn AI Partner", "Diseño web para pymes y autónomos"),
-    # Titular (2026-12-29): diseño web y automatización. Sin precio ni «gratis» en la primera pantalla.
-    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Diseño web y automatización `,g(`br`,{}),`para empresas`"),
-    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Diseño web y automatización <br class=\"framer-text\">para empresas"),
-    ("`Intelligent Automation for Modern Teams`", "`Diseño web y automatización para empresas`"),
-    ("\"Intelligent Automation for Modern Teams\"", "\"Diseño web y automatización para empresas\""),
+    ("Unicorn AI Partner", "Tecnología aplicada a empresas"),
+    # Titular (2026-12-31): consultoría de IA y automatización. Sin precio ni «gratis» en la primera pantalla.
+    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Consultoría de IA y automatización `,g(`br`,{}),`para empresas`"),
+    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Consultoría de IA y automatización <br class=\"framer-text\">para empresas"),
+    ("`Intelligent Automation for Modern Teams`", "`Consultoría de IA y automatización para empresas`"),
+    ("\"Intelligent Automation for Modern Teams\"", "\"Consultoría de IA y automatización para empresas\""),
     (
         "We build AI-powered automation systems that eliminate manual work, reduce costs, and multiply your business performance.",
-        "Creamos páginas web a medida y automatizamos la atención por WhatsApp para que tus clientes puedan pedir presupuesto o reservar cita en cualquier momento.",
+        "Primero revisamos cómo trabajáis, dónde están los datos y qué puede fallar. Después decidís qué automatizar.",
     ),
-    ("Work with Us", "Pedir presupuesto"),
+    ("Work with Us", "Pedir diagnóstico"),
     # About: ticker
     ("`500+`", "`Procesos`"),
     (">500+<", ">Procesos<"),
@@ -214,19 +215,6 @@ HOME = [
         "Automated dashboards, business intelligence, performance forecasting.",
         "Informes automáticos, métricas semanales y alertas para decidir con información al día.",
     ),
-    ("Not sure what to automate first?", "¿No sabes por dónde empezar?"),
-    ("Book a free 30-minute AI strategy session.<br class=\"framer-text\">", "En unos 30 minutos puedes dar el primer paso para cambiar cómo trabaja tu empresa y descubrir dónde recuperar tiempo.<br class=\"framer-text\">"),
-    ("`Book a free 30-minute AI strategy session.`,g(`br`,{})", "`En unos 30 minutos puedes dar el primer paso para cambiar cómo trabaja tu empresa y descubrir dónde recuperar tiempo.`,g(`br`,{})"),
-    (
-        "We’ll analyze your current workflows and identify the highest-ROI automation opportunities for your business.",
-        (
-            "Preparamos dos diagnósticos separados: procesos y oportunidades de automatización. El primero organiza cómo trabajáis y ayuda a preparar el camino hacia ISO 9001. "
-            "El segundo identifica tareas que podrían hacerse con menos tiempo y errores. Te contactaremos en menos de 72 horas naturales para comentar las conclusiones, los honorarios y las condiciones de entrega. "
-            "Enviar el cuestionario no supone contratar ni pagar."
-        ),
-    ),
-    # Botón de la tarjeta «Primero entendemos cómo trabajas»: va directo al cuestionario (/diagnostico).
-    ("Schedule a Session", "Realizar diagnóstico avanzado"),
     # Copilot y FUNDAE (antes: precios)
     (
         "Whether you're starting small or scaling fast, we have an automation plan that fits.",
@@ -393,14 +381,6 @@ HOME = [
     ("Get this Template", "Quiero mejorar"),
 ]
 
-
-# Tarjeta «¿No sabes por dónde empezar?»: tarjeta clara de la derecha (título + frase, sobre el botón).
-# Recoge la idea de la antigua tarjeta «Seguridad y control en cada proceso», que ya no se muestra.
-DIAGNOSTICO_NOTA = (
-    "Primero entendemos cómo trabajas.",
-    "Después automatizamos de forma segura: protegemos tus datos y mantenemos la revisión humana "
-    "donde importa para evitar errores.",
-)
 
 # Variantes móviles que la plantilla escribe en dos líneas.
 LINEAS_MOVIL = [

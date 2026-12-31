@@ -24,12 +24,13 @@ TABLA = [
     ("Privacidad", "Privacitat", "Privacy"),
     ("© 2026 · Web desarrollada por Banteq", "© 2026 · Web desenvolupat per Banteq", "© 2026 · Website developed by Banteq"),
     # --- Portada: cabecera ---------------------------------------------------------------------
-    ("Diseño web para pymes y autónomos", "Tecnologia aplicada a empreses", "Technology for business"),
-    ("Diseño web y automatización", "Disseny web i automatització", "Web design and automation"),
+    ("Tecnología aplicada a empresas", "Tecnologia aplicada a empreses", "Technology for business"),
+    ("Consultoría de IA y automatización", "Consultoria d'IA i automatització", "AI and automation consulting"),
     ("para empresas", "per a empreses", "for businesses"),
-    ("Creamos páginas web a medida y automatizamos la atención por WhatsApp para que tus clientes puedan pedir presupuesto o reservar cita en cualquier momento.",
-     "Creem pàgines web a mida i automatitzem l'atenció per WhatsApp perquè els teus clients puguin demanar pressupost o reservar cita en qualsevol moment.",
-     "We build custom websites and automate WhatsApp enquiries so your customers can request a quote or book an appointment at any time."),
+    ("Primero revisamos cómo trabajáis, dónde están los datos y qué puede fallar. Después decidís qué automatizar.",
+     "Primer revisem com treballeu, on són les dades i què pot fallar. Després decidiu què automatitzar.",
+     "First we review how you work, where your data lives and what can go wrong. Then you decide what to automate."),
+    ("Pedir diagnóstico", "Demanar diagnòstic", "Request an assessment"),
     ("Quiero mejorar", "Vull millorar", "I want to improve"),
     ("Pedir presupuesto", "Demanar pressupost", "Request a quote"),
     ("Quiero mi web", "Vull el meu web", "Get my website"),
@@ -70,15 +71,6 @@ TABLA = [
      "Cobreix la implementació de les automatitzacions incloses en la garantia. No inclou manteniment, eines externes ni costos de tercers.",
      "It covers the implementation of the automations included in the guarantee. It does not include maintenance, external tools or third-party costs."),
     ("Condiciones de la garantía", "Condicions de la garantia", "Guarantee terms"),
-    ("¿No sabes por dónde empezar?", "No saps per on començar?", "Not sure where to start?"),
-    ("En unos 30 minutos puedes dar el primer paso para cambiar cómo trabaja tu empresa y descubrir dónde recuperar tiempo. Preparamos dos diagnósticos separados: procesos y oportunidades de automatización. El primero organiza cómo trabajáis y ayuda a preparar el camino hacia ISO 9001. El segundo identifica tareas que podrían hacerse con menos tiempo y errores. Te contactaremos en menos de 72 horas naturales para comentar las conclusiones, los honorarios y las condiciones de entrega. Enviar el cuestionario no supone contratar ni pagar.",
-     "En uns 30 minuts pots fer el primer pas per canviar com treballa la teva empresa i descobrir on recuperar temps. Preparem dos diagnòstics separats: processos i oportunitats d'automatització. El primer organitza com treballeu i ajuda a preparar el camí cap a la ISO 9001. El segon identifica tasques que es podrien fer amb menys temps i errors. Us contactarem en menys de 72 hores naturals per comentar les conclusions, els honoraris i les condicions de lliurament. Enviar el qüestionari no suposa contractar ni pagar.",
-     "In about 30 minutes you can take the first step towards changing how your business works and discovering where to win back time. We prepare two separate diagnostics: processes and automation opportunities. The first organises how you work and helps prepare the way towards ISO 9001. The second identifies tasks that could be done with less time and fewer errors. We will contact you within 72 calendar hours to go over the conclusions, fees and delivery terms. Submitting the questionnaire does not mean hiring us or paying anything."),
-    ("Primero entendemos cómo trabajas.", "Primer entenem com treballes.", "First we understand how you work."),
-    ("Después automatizamos de forma segura: protegemos tus datos y mantenemos la revisión humana donde importa para evitar errores.",
-     "Després automatitzem de manera segura: protegim les teves dades i mantenim la revisió humana on importa per evitar errors.",
-     "Then we automate safely: we protect your data and keep human review where it matters to avoid mistakes."),
-    ("Realizar diagnóstico avanzado", "Fer el diagnòstic avançat", "Take the advanced diagnostic"),
     # --- Desarrollo web -------------------------------------------------------------------------
     ("desarrollo web", "desenvolupament web", "web development"),
     ("Webs que trabajan para tu negocio", "Webs que treballen per al teu negoci", "Websites that work for your business"),
@@ -329,6 +321,8 @@ TABLA = [
     ("Nueva Zelanda (+64)", "Nova Zelanda (+64)", "New Zealand (+64)"),
 ]
 
+from consultoria_home import TABLA as CONSULTORIA_HOME
+TABLA.extend(CONSULTORIA_HOME)
 from software_home import TABLA as SOFTWARE_HOME
 TABLA.extend(SOFTWARE_HOME)
 from software_nara import TABLA as SOFTWARE_NARA

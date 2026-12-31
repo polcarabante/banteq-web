@@ -41,19 +41,19 @@ IMAGEN_GENERAL = "https://banteq.com/framerusercontent.com/images/mesMNsTTSgV6Xg
 
 TEXTOS = {
     "es": {
-        "titular": ("Diseño web", "y automatización"),
-        "servicios": ("Páginas web a medida", "Atención por WhatsApp", "Citas y presupuestos"),
-        "alt": "Banteq: diseño web y automatización para empresas — páginas web a medida, atención por WhatsApp, citas y presupuestos",
+        "titular": ("Consultoría de IA", "y automatización"),
+        "servicios": ("Procesos documentados", "Mapa de información y riesgos", "Oportunidades priorizadas"),
+        "alt": "Banteq: consultoría de IA y automatización para empresas — procesos documentados, mapa de información y riesgos, oportunidades priorizadas",
     },
     "ca": {
-        "titular": ("Disseny web", "i automatització"),
-        "servicios": ("Pàgines web a mida", "Atenció per WhatsApp", "Cites i pressupostos"),
-        "alt": "Banteq: disseny web i automatització per a empreses — pàgines web a mida, atenció per WhatsApp, cites i pressupostos",
+        "titular": ("Consultoria d'IA", "i automatització"),
+        "servicios": ("Processos documentats", "Mapa d'informació i riscos", "Oportunitats prioritzades"),
+        "alt": "Banteq: consultoria d'IA i automatització per a empreses — processos documentats, mapa d'informació i riscos, oportunitats prioritzades",
     },
     "en": {
-        "titular": ("Web design", "and automation"),
-        "servicios": ("Custom websites", "WhatsApp customer service", "Bookings and quotes"),
-        "alt": "Banteq: web design and automation for businesses — custom websites, WhatsApp customer service, bookings and quotes",
+        "titular": ("AI and automation", "consulting"),
+        "servicios": ("Documented processes", "Information and risk map", "Prioritised opportunities"),
+        "alt": "Banteq: AI and automation consulting for businesses — documented processes, information and risk map, prioritised opportunities",
     },
 }
 IDIOMAS = tuple(TEXTOS)

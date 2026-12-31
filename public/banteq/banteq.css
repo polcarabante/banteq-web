@@ -436,175 +436,391 @@ html[lang="ca"] .framer-15gidq9 a {
   padding-right: 0 !important;
 }
 
-/* Fila inferior de «Servicios»: solo queda el bloque «¿No sabes por dónde empezar?», a todo el
-   ancho de la fila (la tarjeta de «Seguridad y control» y la nota se tratan en tools/build.py,
-   apply_diagnostic_row). El fondo del bloque no se toca: mismo degradado, borde y radio.
-   Dentro, dos zonas: el diagnóstico (iconos, titular y texto) y una tarjeta clara con la nota y el
-   botón. La nota y el botón son hijos directos del bloque, tal como los pinta React: la tarjeta
-   es un fondo dibujado detrás de los dos (::before del bloque) y su icono, un adorno de la nota.
-   Con #main delante porque, al llegar a la home desde otra página, Framer vuelve a inyectar sus
-   estilos después de esta hoja. */
+/* Oferta de diagnóstico, al final de «Servicios» (tools/consultoria_home.py). Conserva el degradado,
+   el borde y el radio del bloque de la plantilla al que sustituye, con tarjetas claras encima.
+   Con #main delante porque Framer vuelve a inyectar sus estilos después de esta hoja. */
 #main .framer-Paghq .framer-eipeh8 {
   width: 100%;
 }
-#main .framer-Paghq .framer-1kunsgp {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: auto auto auto;
-  gap: 0;
-  height: auto;
+.bq-oferta,
+.bq-oferta * {
+  box-sizing: border-box;
 }
-#main .framer-Paghq .framer-dyx1m5 {
-  grid-column: 1;
-  grid-row: 1;
-}
-#main .framer-Paghq .framer-12odsag {
-  text-wrap: pretty;
-}
-
-/* La tarjeta clara: blanco translúcido sobre el degradado, sin desenfoque de fondo (no cuesta nada
-   al hacer scroll). */
-#main .framer-Paghq .framer-1kunsgp::before {
-  content: "";
-  grid-column: 1;
-  grid-row: 2 / 4;
-  align-self: stretch; /* el bloque alinea sus hijos arriba: sin esto mediría 0 de alto */
-  margin-top: 32px;
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  border-radius: 32px;
-  background: rgba(255, 255, 255, 0.74);
-  box-shadow: 0 20px 44px -20px rgba(38, 48, 110, 0.3), 0 2px 6px rgba(38, 48, 110, 0.05);
-}
-#main .framer-Paghq p.bq-diag-nota {
-  --framer-text-color: rgb(82, 82, 82);
-  position: relative;
-  grid-column: 1;
-  grid-row: 2;
-  width: auto;
-  min-height: 60px;
-  margin: 60px 28px 0;
-  padding-left: 84px;
-  text-wrap: pretty;
-}
-#main .framer-Paghq p.bq-diag-nota span {
-  display: block;
-  margin-bottom: 8px;
+.bq-oferta {
+  width: 100%;
+  padding: 48px 52px;
+  border: 1px solid #e6e6e6;
+  border-radius: 80px;
+  background: radial-gradient(88.9131% 104.167% at 12.9395% 5.83333%, #c9aaff 0%, #fdffbc 25%, #ffccfd 50%, #b3e1ff 75%, #8399ff 100%);
+  box-shadow: inset 0 0 1px 2px #fff, inset 0 -2px 1px #0000001f, inset 0 0 40px #fff;
   color: rgb(26, 26, 26);
+  font: 400 16px/1.5 "Geist", "Geist Placeholder", sans-serif;
+  letter-spacing: -0.015em;
+  scroll-margin-top: 100px;
+}
+.bq-oferta h2 {
+  margin: 0 0 28px;
+  font-size: clamp(30px, 3.2vw, 44px);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+.bq-oferta h3 {
+  margin: 0 0 14px;
   font-size: 20px;
   font-weight: 600;
   line-height: 1.25;
-  letter-spacing: -0.02em;
 }
-/* Icono de la tarjeta: un destello sobre los tonos del propio bloque. */
-#main .framer-Paghq p.bq-diag-nota::before {
+.bq-oferta p {
+  margin: 0;
+  text-wrap: pretty;
+}
+.bq-of-rejilla {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 16px;
+}
+.bq-of-caja,
+.bq-of-pie {
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.78);
+}
+.bq-of-caja > p + p {
+  margin-top: 12px;
+}
+.bq-of-lista {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bq-of-lista li {
+  position: relative;
+  padding-left: 18px;
+}
+.bq-of-lista li::before {
   content: "";
   position: absolute;
-  top: 0;
+  top: 0.62em;
   left: 0;
-  width: 60px;
-  height: 60px;
-  border-radius: 16px;
-  background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231c2452' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.5 4.5c.55 4.1 2.4 5.95 6.5 6.5-4.1.55-5.95 2.4-6.5 6.5-.55-4.1-2.4-5.95-6.5-6.5 4.1-.55 5.95-2.4 6.5-6.5Z'/%3E%3Cpath d='M18.5 3.5v3.5M16.75 5.25h3.5M18.5 17v2.5M17.25 18.25h2.5'/%3E%3C/svg%3E") center / 28px no-repeat,
-    linear-gradient(140deg, #ddd4ff 0%, #c6cfff 55%, #b9e0ff 100%);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.7);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
 }
-#main .framer-Paghq .framer-ldlgjv-container {
-  grid-column: 1;
-  grid-row: 3;
-  justify-self: start;
-  margin: 20px 28px 26px 112px;
+.bq-of-lista b,
+.bq-of-pie b {
+  font-weight: 600;
 }
-
-/* Escritorio: dos columnas, con la tarjeta centrada en vertical. El titular gana tamaño. */
-@media (min-width: 1200px) {
-  #main .framer-Paghq .framer-1kunsgp {
-    grid-template-columns: minmax(0, 1fr) clamp(420px, 41.3%, 486px);
-    /* minmax(0, …): con «1fr» a secas, el mínimo automático de esas filas hinchaba el bloque 38 px. */
-    grid-template-rows: minmax(0, 1fr) auto auto minmax(0, 1fr);
-    column-gap: 56px;
-    padding: 44px 52px 48px;
+.bq-oferta .bq-of-nota {
+  margin-top: 16px;
+  color: rgb(70, 70, 70);
+  font-size: 14px;
+}
+.bq-of-pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 32px;
+  margin-top: 16px;
+}
+.bq-of-boton {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 28px;
+  border-radius: 999px;
+  background: rgb(26, 26, 26);
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .bq-of-boton:hover {
+    background: #33467d;
   }
-  #main .framer-Paghq .framer-dyx1m5 {
-    grid-row: 1 / -1;
-    align-self: center;
-    gap: 20px;
+}
+.bq-of-boton:focus-visible {
+  outline: 3px solid #435be7;
+  outline-offset: 4px;
+}
+@media (max-width: 1199.98px) {
+  .bq-oferta {
+    padding: 40px 32px;
+    border-radius: 56px;
   }
-  #main .framer-Paghq .framer-1st8sd1 {
+  .bq-of-rejilla {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .bq-of-caja:first-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 809.98px) {
+  .bq-oferta {
+    padding: 32px 16px 16px;
+    border-radius: 40px;
+  }
+  .bq-oferta h2 {
+    margin: 0 8px 20px;
+  }
+  .bq-of-rejilla {
+    grid-template-columns: minmax(0, 1fr);
     gap: 12px;
   }
-  #main .framer-Paghq .framer-15xd5ob p {
-    --framer-font-size: clamp(30px, 2.6vw, 38px);
-    --framer-font-weight: 600;
-    --framer-line-height: 1.1em;
-  }
-  #main .framer-Paghq .framer-1kunsgp::before {
-    grid-column: 2;
-    grid-row: 2 / 4;
-    margin-top: 0;
-  }
-  #main .framer-Paghq p.bq-diag-nota {
-    grid-column: 2;
-    margin: 28px 32px 0;
-  }
-  #main .framer-Paghq .framer-ldlgjv-container {
-    grid-column: 2;
-    margin: 20px 32px 26px 116px;
-  }
-}
-
-/* Móvil: la tarjeta aprovecha el ancho (sale 12 px por cada lado del texto) y su icono va arriba. */
-@media (max-width: 799.98px) {
-  #main .framer-Paghq .framer-1kunsgp::before {
-    margin: 28px -12px 0;
+  .bq-of-caja,
+  .bq-of-pie {
+    padding: 22px 20px;
     border-radius: 28px;
   }
-  #main .framer-Paghq p.bq-diag-nota {
-    margin: 50px 10px 0;
-    padding: 64px 0 0;
-  }
-  #main .framer-Paghq p.bq-diag-nota::before {
-    width: 48px;
-    height: 48px;
-    border-radius: 14px;
-    background-size: 24px, auto;
-  }
-  #main .framer-Paghq .framer-ldlgjv-container {
-    margin: 20px 10px 24px;
-    max-width: calc(100% - 20px); /* descuenta los márgenes: el botón acaba donde acaba el texto */
+  .bq-of-pie {
+    flex-direction: column;
+    align-items: stretch;
+    margin-top: 12px;
   }
 }
 
-/* Botón de la tarjeta clara: «Realizar diagnóstico avanzado» (304 px en una línea) no cabe en la
-   tarjeta del móvil (270 px útiles a 390 px, 200 px a 320 px). Mismo botón; solo que no pasa del ancho
-   de la tarjeta y, si hace falta, el texto va en dos líneas. Se oculta la segunda copia del texto,
-   que solo sirve para el efecto al pasar el ratón (sin ella el texto no se mueve). */
+/* Ejemplo ficticio del restaurante: antes, causa y después. Usa las tarjetas de las demostraciones
+   (.bq-dm) y sus burbujas, a 15 px. En móvil, una columna en el mismo orden. */
+.bq-atasco {
+  width: 100%;
+  padding: 0 80px 100px;
+}
+.bq-at {
+  max-width: 1280px;
+  margin: 0 auto;
+  gap: 40px;
+}
+.bq-at-cab {
+  text-align: center;
+}
+.bq-at-rotulo {
+  display: inline-block;
+  margin: 0 0 20px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.04);
+  color: var(--dm-gris);
+  font-size: 14px;
+  line-height: 1.3;
+}
+.bq-at-cab h2 {
+  margin: 0;
+  font-size: clamp(34px, 4.4vw, 60px);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+.bq-at-rejilla {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.86fr) minmax(0, 1fr);
+  gap: 20px;
+}
+.bq-at-paso {
+  padding: 28px 24px;
+  font-size: 15px;
+  line-height: 1.5;
+  transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.bq-at-paso:nth-child(2) {
+  transition-delay: 0.25s;
+}
+.bq-at-paso:nth-child(3) {
+  transition-delay: 0.5s;
+}
+.bq-at-espera .bq-at-paso {
+  opacity: 0;
+  transform: translateY(8px);
+}
+@media (hover: hover) {
+  .bq-at-paso:hover {
+    transform: none;
+    background: #f3f3f4;
+    box-shadow: none;
+  }
+}
+.bq-at h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+.bq-at h4 {
+  margin: 0 0 -10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.bq-at .bq-at-causa {
+  background: #fff;
+  box-shadow: inset 0 0 0 1px #e3e3e7;
+}
+@media (hover: hover) {
+  .bq-at .bq-at-causa:hover {
+    background: #fff;
+    box-shadow: inset 0 0 0 1px #e3e3e7;
+  }
+}
+.bq-at-causa p {
+  margin: 0;
+  color: var(--dm-gris);
+}
+.bq-at-causa .bq-of-lista {
+  color: var(--dm-gris);
+}
+.bq-at-chat {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bq-at-chat li {
+  max-width: 88%;
+  padding: 10px 14px;
+  text-wrap: pretty;
+}
+.bq-at-chat b {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+}
+.bq-at-cliente {
+  align-self: flex-end;
+  border-radius: 16px 16px 4px 16px;
+  background: #141416;
+  color: #fff;
+}
+.bq-at-asistente {
+  align-self: flex-start;
+  border-radius: 4px 16px 16px 16px;
+  background: #fff;
+}
+@media (max-width: 1199.98px) {
+  .bq-atasco {
+    padding: 0 40px 80px;
+  }
+  .bq-at-rejilla {
+    gap: 14px;
+  }
+  .bq-at-paso {
+    padding: 24px 18px;
+  }
+}
 @media (max-width: 809.98px) {
-  .framer-ldlgjv-container {
-    max-width: 100%;
+  .bq-atasco {
+    padding: 0 20px 64px;
   }
-  /* Framer los mide con «min-content» (la palabra más larga): aquí, lo que ocupe el texto en una
-     línea, como mucho el ancho de la tarjeta. */
-  .framer-ldlgjv-container > a {
-    width: max-content !important; /* Framer: .framer-eXIUD.framer-gdd23 { width: min-content } */
-    max-width: 100%;
+  .bq-at {
+    gap: 28px;
   }
-  .framer-ldlgjv-container .framer-cqh2ye {
-    width: 100% !important;
+  .bq-at-rejilla {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .framer-ldlgjv-container .framer-1oc21iq {
-    flex: 0 1 auto !important;
-    width: auto !important;
-    min-width: 0;
-    height: auto !important;
+  .bq-at-paso {
+    transition-delay: 0s !important;
   }
-  .framer-ldlgjv-container .framer-1kpngxl,
-  .framer-ldlgjv-container .framer-1kpngxl p {
-    white-space: normal !important;
-    text-wrap: balance;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bq-at-paso {
+    transition: none;
   }
-  .framer-ldlgjv-container .framer-xpcrm8 {
-    display: none;
+}
+
+/* Preguntas sobre el diagnóstico: continúan el acordeón de la plantilla (mismas cápsulas). */
+.bq-faq {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: -30px; /* la columna separa sus hijos 40 px; las cápsulas, 10 */
+  color: rgb(26, 26, 26);
+  font-family: "Geist", "Geist Placeholder", sans-serif;
+}
+.bq-faq details {
+  border-radius: 50px;
+  background: rgba(255, 255, 255, 0.4);
+}
+.bq-faq summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  border-radius: 50px;
+  cursor: pointer;
+  list-style: none;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+}
+.bq-faq summary::-webkit-details-marker {
+  display: none;
+}
+.bq-faq summary:focus-visible {
+  outline: 3px solid #435be7;
+  outline-offset: 2px;
+}
+.bq-faq summary i {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 0.5px solid rgb(230, 230, 230);
+  border-radius: 12px;
+  background: rgb(242, 242, 242);
+  box-shadow: inset 0 0 1px 2px #fff, inset 0 -2px 1px rgba(0, 0, 0, 0.12);
+  font-size: 14px;
+  font-style: normal;
+}
+.bq-faq summary span {
+  flex: 1;
+  min-width: 0;
+}
+.bq-faq summary::after {
+  content: "";
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background:
+    linear-gradient(#fff, #fff) center / 14px 1.5px no-repeat,
+    linear-gradient(#fff, #fff) center / 1.5px 14px no-repeat,
+    rgb(26, 26, 26);
+}
+.bq-faq details[open] summary::after {
+  background:
+    linear-gradient(#fff, #fff) center / 14px 1.5px no-repeat,
+    rgb(26, 26, 26);
+}
+.bq-faq details p {
+  margin: 0;
+  padding: 0 80px 26px 72px;
+  color: rgb(82, 82, 82);
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (max-width: 809.98px) {
+  .bq-faq details,
+  .bq-faq summary {
+    border-radius: 32px;
+  }
+  .bq-faq summary {
+    gap: 12px;
+    padding: 18px;
+    font-size: 17px;
+  }
+  .bq-faq details p {
+    padding: 0 20px 22px;
   }
 }
 

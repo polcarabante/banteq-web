@@ -531,6 +531,22 @@
     io.observe(g);
   });
 
+  // Ejemplo del restaurante: antes, causa y después aparecen una sola vez, en ese orden (banteq.css).
+  // Sin JS, con movimiento reducido o si ya está en pantalla, se ve entero desde el principio.
+  const montarCaso = () => document.querySelectorAll(".bq-atasco:not([data-bq-listo])").forEach((s) => {
+    s.dataset.bqListo = "1";
+    if (reduceMotion.matches || !("IntersectionObserver" in window)) return;
+    const rejilla = s.querySelector(".bq-at-rejilla");
+    if (!rejilla || rejilla.getBoundingClientRect().top < window.innerHeight * 0.9) return;
+    s.classList.add("bq-at-espera");
+    const io = new IntersectionObserver((entradas) => {
+      if (!entradas.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      requestAnimationFrame(() => s.classList.remove("bq-at-espera"));
+    }, { rootMargin: "0px 0px -12% 0px" });
+    io.observe(rejilla);
+  });
+
   // ---------------------------------------------------------------------------------------------
   // Formulario de contacto: el cliente elige cómo prefiere que le contactemos, WhatsApp (por
   // defecto) o correo, y solo tiene que dar ese dato. El formulario es el de Framer; aquí se le
@@ -796,21 +812,21 @@
   function enlazarDiagnostico(root) {
     const links = root.querySelectorAll ? root.querySelectorAll("a") : [];
     for (const link of links) {
-      if (/^(?:solicitar diagn[oó]stico|realizar diagn[oó]stico avanzado|quiero mejorar)(?:\s*(?:solicitar diagn[oó]stico|realizar diagn[oó]stico avanzado|quiero mejorar))?$/i.test(link.textContent.trim())) link.setAttribute("href", "/diagnostico");
+      if (/^solicitar diagn[oó]stico(?:\s*solicitar diagn[oó]stico)?$/i.test(link.textContent.trim())) link.setAttribute("href", "/diagnostico");
     }
   }
-  // Respaldo para las variantes de Framer al cambiar de página o de tamaño. «Quiero mejorar» abre la
-  // ventana con las dos opciones (contar su idea o hacer el diagnóstico avanzado); «Solicitar
-  // diagnóstico» y «Realizar diagnóstico avanzado» (botón de la tarjeta «Primero entendemos cómo
-  // trabajas») van directo al cuestionario. El enlace sigue apuntando a /diagnostico (sin JS, o
-  // abierto en otra pestaña con Cmd/Ctrl).
+  // Respaldo para las variantes de Framer al cambiar de página o de tamaño. «Quiero mejorar» abre su
+  // ventana (sin JS, o en otra pestaña, baja al formulario: /diagnostico es privado y un visitante
+  // nuevo no podría avanzar). «Solicitar diagnóstico» sigue yendo al cuestionario.
   document.addEventListener("click", event => {
     const link = event.target.closest?.("a");
-    if (link && /^(?:solicitar diagn[oó]stico|realizar diagn[oó]stico avanzado|quiero mejorar)(?:\s*(?:solicitar diagn[oó]stico|realizar diagn[oó]stico avanzado|quiero mejorar))?$/i.test(link.textContent.trim())) {
-      link.setAttribute("href", "/diagnostico");
+    const texto = link ? link.textContent.trim() : "";
+    const mejorar = /^quiero mejorar(?:\s*quiero mejorar)?$/i.test(texto);
+    if (mejorar || /^solicitar diagn[oó]stico(?:\s*solicitar diagn[oó]stico)?$/i.test(texto)) {
+      link.setAttribute("href", mejorar ? "#hablemos" : "/diagnostico");
       if (!event.ctrlKey && !event.metaKey && !event.shiftKey && event.button === 0) {
         event.preventDefault(); event.stopImmediatePropagation();
-        if (/^quiero mejorar/i.test(link.textContent.trim())) abrirMejorar(link);
+        if (mejorar) abrirMejorar(link);
         else window.location.assign("/diagnostico");
       }
     }
@@ -832,7 +848,7 @@
         if (node.nodeType !== 1) continue;
         enlazarDiagnostico(node);
         enlazarWebNueva(node);
-        if (node.tagName === "A" && /^(?:solicitar diagn[oó]stico|realizar diagn[oó]stico avanzado|quiero mejorar)(?:\s*(?:solicitar diagn[oó]stico|realizar diagn[oó]stico avanzado|quiero mejorar))?$/i.test(node.textContent.trim())) node.setAttribute("href", "/diagnostico");
+        if (node.tagName === "A" && /^solicitar diagn[oó]stico(?:\s*solicitar diagn[oó]stico)?$/i.test(node.textContent.trim())) node.setAttribute("href", "/diagnostico");
         forms = forms || node.tagName === "FORM" || !!node.querySelector("form");
         cards = cards || (!!DEMO_IMG && (node.matches(DEMO_IMG) || !!node.querySelector(DEMO_IMG)));
         demos = demos || node.classList.contains("bq-demos") || !!node.querySelector(".bq-dm-video");
@@ -843,12 +859,14 @@
     if (demos) {
       montarDemos();
       montarGarantia();
+      montarCaso();
     }
   }).observe(document.documentElement, { childList: true, subtree: true });
   scanForms();
   scanDemos();
   montarDemos();
   montarGarantia();
+  montarCaso();
 
   setInterval(scanTickers, 1500);
   window.addEventListener("load", scanTickers);
@@ -1256,7 +1274,7 @@
   // enviarlo, segundo paso en la misma ventana: reservar una videollamada con Pol en los tres
   // próximos días hábiles (calendario de las demostraciones, /api/reservas) o «Prefiero no hacer
   // videollamada» (Pol les envía el diagnóstico por escrito con mejoras y precio). Debajo, empresas
-  // de más de 1 M€: diagnóstico avanzado (de pago), que lleva al cuestionario de /diagnostico. Se
+  // de más de 1 M€: diagnóstico avanzado (de pago), que baja al formulario de contacto. Se
   // abre desde los botones «Quiero mejorar» (home) o con …#quiero-mejorar. Armazón de la Fórmula.
   // ---------------------------------------------------------------------------------------------
   const ICONO_PUNTO = '<svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-7"/></svg>';
@@ -1316,8 +1334,8 @@
     `<li>${ICONO_PUNTO}<span><b>Revisamos tus respuestas</b> y te contactamos para presentarte el diagnóstico y las oportunidades detectadas.</span></li>` +
     "</ul>" +
     '<p class="bq-qm-lema">Para estructuras grandes, analizamos tu organización a fondo y encontramos las oportunidades.</p>' +
-    '<a class="bq-qm-diag-boton" href="/diagnostico"><span>Realizar diagnóstico avanzado</span><span class="bq-qm-flecha" aria-hidden="true"></span></a>' +
-    '<p class="bq-qm-precio">El diagnóstico avanzado es un servicio de pago. Responder el cuestionario no supone contratarlo: cuando te presentemos el diagnóstico te explicaremos los honorarios y las condiciones de entrega.</p>' +
+    '<a class="bq-qm-diag-boton" href="#hablemos"><span>Pedir diagnóstico</span><span class="bq-qm-flecha" aria-hidden="true"></span></a>' +
+    '<p class="bq-qm-precio">El diagnóstico avanzado es un servicio de pago. Pedirlo no supone contratarlo: antes te explicaremos los honorarios y las condiciones de entrega.</p>' +
     "</section></div></div>";
 
   // Textos del segundo paso y del calendario, en el idioma de la página (no pasan por la capa de
@@ -1664,6 +1682,12 @@
       if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const url = new URL(link.href, window.location.href);
       if (url.origin !== window.location.origin) return;
+      // «Pedir diagnóstico» de la ventana «Quiero mejorar»: se cierra antes de bajar al formulario.
+      if (link.matches(".bq-qm-diag-boton") && mejorar && mejorar.dialog.open) {
+        mejorarOrigen = null;
+        document.documentElement.classList.remove("bq-fx-abierta");
+        mejorar.dialog.close();
+      }
       if (url.hash === "#formula-banteq") {
         event.preventDefault();
         event.stopPropagation();

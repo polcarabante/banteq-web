@@ -172,19 +172,17 @@ de 12 meses; sin penalizaciones definidas: no añadirlas.
 
 - El botón «Quiero mejorar» del hero abre una ventana (`banteq.js`, `montarMejorar`; estilos `.bq-qm-*` en `banteq.css`,
   sobre el armazón `.bq-fx-*` de la Fórmula). También se abre con la dirección `…#quiero-mejorar`.
-  El enlace sigue apuntando a `/diagnostico` (sin JS, o con Cmd/Ctrl+clic). «Solicitar diagnóstico»
-  y el botón de la tarjeta «Primero entendemos cómo trabajas» («Realizar diagnóstico avanzado»,
-  `"Schedule a Session"` en contenido.py) van directo al cuestionario. En el móvil ese botón no cabe
-  en una línea: no pasa del ancho de la tarjeta y el texto va en dos líneas (banteq.css).
+  Sin JS (o con Cmd/Ctrl+clic) baja al formulario, `#hablemos`: `/diagnostico` es privado y la portada
+  no lo enlaza. La oferta de diagnóstico, el ejemplo del restaurante y sus preguntas frecuentes están en
+  `tools/consultoria_home.py` (textos ES/CA/EN en una sola tabla).
 - Arriba, «Enviar mi idea»: texto libre, nombre, empresa y WhatsApp o correo. Va a `/api/leads` con
   `formType: "Idea de mejora"`: contacto en la lista de contacto de Brevo (`BREVO_CONTACT_LIST_ID`)
   con `TIPO_SOLICITUD` = «Idea de mejora», aviso a `BREVO_ADMIN_EMAIL` con el asunto «Idea de
   mejora (…)» y confirmación al cliente si eligió correo. La ventana solo da las gracias si el
   endpoint responde `ok`.
 - Debajo, destacado, el diagnóstico avanzado: **servicio de pago** (no usar «gratis», «gratuito» ni
-  «sin coste»); el botón lleva a `/diagnostico` sin cambiar el cuestionario, que envía aparte a
-  `/api/diagnosticos`. No hay precio definido: el texto dice que los honorarios se explican al
-  presentar el diagnóstico.
+  «sin coste»); el botón «Pedir diagnóstico» cierra la ventana y baja a `#hablemos`. No hay precio
+  definido: el texto dice que los honorarios se explican antes de contratarlo.
 
 ### Garantía de 60 días (automatizaciones)
 
