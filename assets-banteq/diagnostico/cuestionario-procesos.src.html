@@ -323,7 +323,7 @@
     #impreso { display: block; white-space: pre-wrap; font-size: 10pt; line-height: 1.45; color: #000; }
   }
 </style>
-</head>
+<style>.core{border:1px solid #dfe4ec;border-radius:14px;padding:18px;margin:12px 0}.core summary{cursor:pointer;font-weight:650;line-height:1.45}.core textarea{width:100%;min-height:76px}.core .q{margin:20px 0}.core .chip{white-space:normal;text-align:left}footer{text-align:center;padding:25px}footer a{color:inherit}</style></head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -340,7 +340,7 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="13 9 38 46" aria-hidden="true"><path d="M15.5,9 H32.5 A10.5,10.5 0 0 1 43,19.5 V19.5 A10.5,10.5 0 0 1 32.5,30 H15.5 A2.5,2.5 0 0 1 13,27.5 V11.5 A2.5,2.5 0 0 1 15.5,9 Z M15.5,34 H40.5 A10.5,10.5 0 0 1 51,44.5 V44.5 A10.5,10.5 0 0 1 40.5,55 H15.5 A2.5,2.5 0 0 1 13,52.5 V36.5 A2.5,2.5 0 0 1 15.5,34 Z" fill="#fff"/></svg>
       <span>banteq</span>
     </div>
-    <div class="cab-titulo">Diagnóstico de procesos</div>
+    <div class="cab-titulo">CORE 360</div>
     <div class="guardado" id="guardado" role="status">Se guarda solo en este navegador</div>
     <button type="button" class="cab-btn" id="btn-progreso">Guardar y seguir después</button>
   </div>
@@ -354,13 +354,15 @@
   <main id="contenido"></main>
 </div>
 
+<footer><button type="button" class="btn sec" id="salir">Cerrar sesión y borrar borrador local</button><p><a href="https://banteq.com/" rel="nofollow">Web desarrollada por Banteq</a></p></footer>
 <div id="impreso"></div>
 
 <script>
 (function () {
   "use strict";
 
-  var CLAVE = "banteq-diagnostico-procesos-v1";
+  var CORE=__CORE_DATA__;
+  var CLAVE = "core360-"+CORE.key;
   var ESQUEMA = "banteq-diagnostico-procesos/3";
   var NS = "http://www.w3.org/2000/svg";
 
@@ -721,6 +723,7 @@
     ORDEN_AREAS.forEach(function (a) {
       var o = dato.areas && dato.areas[a];
       if (!o) { return; }
+      base.areas[a].core = o.core || {};
       base.areas[a].responsable = String(o.responsable || "");
       base.areas[a].nota = String(o.nota || "");
       base.areas[a].procesos = (Array.isArray(o.procesos) ? o.procesos : []).filter(function (p) { return p && p.id; }).map(function (p) {
@@ -1336,6 +1339,43 @@
     return f;
   };
 
+  function entrevista(a,area,f) {
+    var datos=area.core||(area.core={});
+    var ayuda=h("p",{class:"sub"},"Responde con un caso real y usa puestos en lugar de nombres. No incluyas contraseñas ni datos sensibles. Al final puedes dibujar el recorrido con los pasos del proceso.");
+    f.appendChild(ayuda);
+    CORE.preguntas[a].forEach(function(grupo,b){
+      var panel=h("details",{class:"core",open:b===0||area.abierto===b});
+      panel.appendChild(h("summary",null,"0"+(b+1)+"  ·  "+grupo[0]));
+      grupo.slice(1).forEach(function(q,i){
+        var k=b+"-"+i, id="core-"+a+"-"+k, tipo=q[1], opciones=q.slice(2);
+        if(tipo==="picos"&&datos["4-6"]!=="Sí, hay picos"||tipo==="auto"&&datos["5-0"]!=="Sí, tenemos algunas"||a==="administracion"&&k==="5-2"&&datos["5-0"]!=="No, aún no")return;
+        var caja=h("div",{class:"q"},h(opciones.length?"p":"label",{class:"t",for:id,id:id+"-t"},q[0]));
+        function guardar(v){datos[k]=v;cambio();}
+        if(opciones.length){
+          var ramas=a==="administracion"&&(k==="4-6"||k==="5-0");
+          var op=chips(opciones.map(function(v){return v==="No estoy seguro"?"!"+v:v;}),function(){return datos[k];},guardar,{k:id,multi:tipo==="multi",alCambiar:ramas?function(){
+            area.abierto=b;
+            if(k==="4-6")delete datos["4-7"];
+            else {delete datos["5-1"];delete datos["5-2"];}
+            cambio();repinta();
+          }:null});
+          op.setAttribute("role","group");op.setAttribute("aria-labelledby",id+"-t");caja.appendChild(op);
+        }else if(["empresa","fija","rol","numero","horas"].includes(tipo)){
+          var ref=tipo==="empresa"?S.r.E1:tipo==="rol"?S.persona.puesto:tipo==="fija"?"Administración":datos[k];
+          caja.appendChild(campoTexto(ref,function(v){
+            if(tipo==="empresa")S.r.E1=v;
+            if(tipo==="rol")S.persona.puesto=v;
+            guardar(v);
+          },{id:id,readonly:tipo==="fija",maxlength:tipo==="empresa"?160:120,type:["numero","horas"].includes(tipo)?"number":"text",min:0,step:tipo==="horas"?"any":1}));
+        }else{
+          var t=h("textarea",{id:id,rows:tipo==="flujo"?5:2,maxlength:3000,placeholder:tipo==="flujo"?"Factura de proveedor: recibir → comprobar → aprobar → pagar → archivar":"Escribe aquí tu respuesta"});
+          t.value=datos[k]||"";t.oninput=function(){guardar(t.value);};caja.appendChild(t);
+        }
+        panel.appendChild(caja);
+      });
+      f.appendChild(panel);
+    });
+  }
   function vistaArea(a) {
     var def = AREAS[a], area = S.areas[a];
     var f = document.createDocumentFragment();
@@ -1355,6 +1395,7 @@
       S.puestos.length ? null : h("p", { class: "p" }, "Aún no has añadido puestos en «Quién trabaja»: añádelos y aparecerán aquí."),
       selector(opcionesQuien(["x:nadie"]), area.responsable, function (v) { area.responsable = v; cambio(); }, { id: "resp-" + a })));
 
+    entrevista(a,area,f);
     f.appendChild(h("h2", null, "¿Qué procesos hacéis?"));
     var tipos = Array.isArray(S.r.E5) ? S.r.E5 : [];
     var habituales = {};
@@ -1805,10 +1846,11 @@
 
     f.appendChild(h("h2", null, "Enviar a Banteq"));
     f.appendChild(h("p", {class:"sub"}, "No hay contratación ni cobro al enviar. Te contactaremos en menos de 72 horas naturales con los dos diagnósticos preparados para comentarlos y explicarte los honorarios y las condiciones de entrega."));
+    S.r.contactEmail=CORE.email;
     var envio = h("form", {id:"envio-diagnostico"});
     [["contactEmail","Correo de trabajo","email"],["contactPhone","Teléfono (opcional)","tel"]].forEach(function(d){
       var id="envio-"+d[0];
-      envio.appendChild(h("div",{class:"q"},h("label",{class:"t",for:id},d[1]),campoTexto(S.r[d[0]],function(v){S.r[d[0]]=v;cambio();},{id:id,type:d[2],required:d[2]==="email",maxlength:"254"})));
+      envio.appendChild(h("div",{class:"q"},h("label",{class:"t",for:id},d[1]),campoTexto(S.r[d[0]],function(v){S.r[d[0]]=v;cambio();},{id:id,type:d[2],readonly:d[2]==="email",required:d[2]==="email",maxlength:"254"})));
     });
     var consentimiento=h("input",{type:"checkbox",id:"privacidad",required:true});
     envio.appendChild(h("p",null,h("label",{for:"privacidad"},consentimiento," He leído la ",h("a",{href:"/privacidad",target:"_blank",rel:"noopener"},"política de privacidad")," y solicito que Banteq trate mis respuestas para preparar los diagnósticos y contactar conmigo. No incluyo contraseñas ni datos personales de terceros.")));
@@ -1820,7 +1862,7 @@
       e.preventDefault();
       if(!tiene(S.r.E1)||!tiene(S.persona.nombre)){resultado.className="mensaje mal";resultado.textContent="Indica tu nombre en Empezar y el nombre de la empresa en Tu empresa.";resultado.focus();return;}
       var procesos=ORDEN_AREAS.reduce(function(n,a){return n+S.areas[a].procesos.filter(function(p){return p.pasos.length>0;}).length;},0);
-      if(!procesos){resultado.className="mensaje mal";resultado.textContent="Describe al menos un proceso con sus pasos para preparar el diagnóstico.";resultado.focus();return;}
+      if(!procesos&&!flujosDeclarados().length){resultado.className="mensaje mal";resultado.textContent="Describe al menos un proceso con sus pasos para preparar el diagnóstico.";resultado.focus();return;}
       enviar.disabled=true;enviar.textContent="Enviando cuestionario…";
       try{
         var estable=exportar(); delete estable.actualizado; delete estable.r._submissionId; delete estable.r._submissionHash;
@@ -1888,9 +1930,31 @@
     setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
     return nombre;
   }
+  function flujosDeclarados(){
+    var area=S.areas.administracion;
+    if(!S.persona.areas.includes("administracion"))return [];
+    var texto=(area.core||{})["2-1"];
+    if(typeof texto!=="string")return [];
+    var result=[];
+    texto.split(/\r?\n/).forEach(function(line,i){
+      var partes=line.split(/→|->/).map(function(x){return x.trim();}).filter(Boolean);
+      if(partes.length<2)return;
+      var titulo="Flujo administrativo "+(i+1);
+      var corte=partes[0].indexOf(":");
+      if(corte>0){titulo=partes[0].slice(0,corte);partes[0]=partes[0].slice(corte+1).trim();}
+      if(area.procesos.some(function(p){return p.nombre.toLowerCase()===titulo.toLowerCase()&&p.pasos.length;}))return;
+      var p=nuevoProceso("core-adm-"+i,titulo,true);
+      p.pasos=partes.filter(Boolean).map(function(v,j){
+        var paso=nuevoPaso(v,area.responsable);paso.id=p.id+"-"+j;return paso;
+      });
+      if(p.pasos.length>1)result.push(p);
+    });
+    return result;
+  }
   function exportar() {
     var copia = JSON.parse(JSON.stringify(S));
-    copia.versionCuestionario = "2026-11-01";
+    copia.areas.administracion.procesos.push.apply(copia.areas.administracion.procesos,flujosDeclarados());
+    copia.versionCuestionario = "core360-1";
     copia.actualizado = new Date().toISOString();
     // Los nombres van resueltos junto a cada referencia para que el archivo se lea solo.
     copia.herramientas.forEach(function (t) {
@@ -2082,6 +2146,12 @@
     document.getElementById("guardado").textContent = "Descargado «" + nombre + "»: cárgalo desde «Empezar» para seguir";
   });
 
+  document.getElementById("salir").onclick=async function(){
+    if(!confirm("Se borrará el borrador de este navegador. ¿Cerrar sesión?"))return;
+    clearTimeout(temporizador);localStorage.removeItem(CLAVE);
+    var r=await fetch("/api/diagnosticos",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({action:"salir"})});
+    if(r.ok)location.replace("/diagnostico");else alert("No se pudo cerrar la sesión. Inténtalo de nuevo.");
+  };
   render(false);
   fetch("/api/diagnosticos",{headers:{Accept:"application/json"}}).then(function(r){if(!r.ok)throw new Error("estado");return r.json();}).then(function(d){envioDisponible=d.ready===true;if(pasoActual===0||PASOS[pasoActual].id==="revisar")render(false);}).catch(function(){envioDisponible=false;if(pasoActual===0||PASOS[pasoActual].id==="revisar")render(false);});
 })();

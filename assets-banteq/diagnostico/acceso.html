@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Acceso privado · CORE 360 · Banteq</title>
+<link rel="icon" href="/favicon.ico">
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui;color:#17233a;background:#f2f5fc;min-height:100svh;display:grid;place-items:center;padding:22px}
+main{width:min(100%,460px)}section{padding:clamp(22px,6vw,42px);border:1px solid #dfe5f0;background:white;border-radius:24px;box-shadow:0 12px 50px #12285d0a}
+h1{font-size:clamp(30px,6vw,38px);letter-spacing:-.05em;line-height:1.04;margin:20px 0 16px}
+strong{font-size:24px;letter-spacing:-.05em;color:#2056db}small{float:right;color:#375775;background:#edf3ff;border-radius:16px;padding:5px 12px;margin-top:3px}
+p,footer,a{color:#526079}label{display:block;font-weight:600;margin-top:20px}input,button{width:100%;padding:14px;border:1px solid #c5cedf;border-radius:10px;font:inherit;margin-top:8px}button{background:#2056db;color:white;font-weight:600;border:0;cursor:pointer;margin-top:16px}button:disabled{opacity:.55}footer{text-align:center;margin:20px;font-size:13px}#msg{font-size:14px;margin-bottom:0}
+</style></head>
+<body><main><section><strong>banteq</strong><small>Acceso privado</small><h1>Diagnóstico<br>CORE 360</h1>
+<p>Usa el correo que Banteq ha autorizado para tu empresa. Te enviaremos un código para abrir el cuestionario.</p>
+<form id="login"><label>Correo de trabajo<input type="email" name="email" autocomplete="email" required maxlength="254" placeholder="nombre@empresa.com"></label>
+<div hidden id="step"><label>Código de acceso<input name="code" autocomplete="one-time-code" spellcheck="false" autocapitalize="off"></label></div>
+<button>Solicitar código</button><p id="msg" role="status"></p></form>
+<p><a hidden id="restart" href="/diagnostico">Cambiar correo o solicitar otro código</a></p>
+<a href="/#contacto">Contactar con Banteq</a></section><footer><a href="https://banteq.com/" rel="nofollow">Web desarrollada por Banteq</a> · <a href="/privacidad">Privacidad</a></footer></main>
+<script>
+const form=document.querySelector('form'),btn=form.querySelector('button'),msg=document.getElementById('msg'),step=document.getElementById('step');
+form.onsubmit=async e=>{
+ e.preventDefault();btn.disabled=true;msg.textContent='Comprobando…';
+ try{
+ const r=await fetch('/api/diagnosticos',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:step.hidden?'solicitar':'verificar',email:form.email.value,code:form.code.value.trim()})});
+ const data=await r.json();if(!r.ok)throw Error(data.error);
+ if(!step.hidden){location.replace('/api/diagnosticos?form=1');return}
+ form.email.readOnly=true;step.hidden=false;form.code.required=true;form.code.focus();btn.textContent='Abrir cuestionario';document.getElementById('restart').hidden=false;
+ msg.textContent='Si tienes permiso, recibirás un código válido durante 10 minutos. Pégalo aquí en este navegador. Revisa también el correo no deseado.';
+ }catch(err){msg.textContent=err.message||'No se ha podido abrir el formulario.'}finally{btn.disabled=false}
+};
+</script></body></html>

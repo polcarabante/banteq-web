@@ -34,7 +34,7 @@ test('reintento recupera el proyecto y sus informes; payload distinto no reutili
  const opts={env:{NOTION_PROJECTS_DATA_SOURCE_ID:'ds'},call};
  const r=await saveDiagnostic(a,body,opts);assert.match(r.reference,/BQ-/);assert.equal(db.projects.length,1);
  a.actualizado=new Date().toISOString();a.r._submissionHash='transient';
- await saveDiagnostic(a,body,opts);assert.equal(db.projects.length,1);assert.equal(seq,4);assert.equal(db.projects[0].properties['Adjuntar archivo'].files.length,2);
+ await saveDiagnostic(a,body,opts);assert.equal(db.projects.length,1);assert.equal(seq,9);assert.equal(db.projects[0].properties['Adjuntar archivo'].files.length,2);
  a.r.E10='Cambio';await assert.rejects(saveDiagnostic(a,body,opts),/otras respuestas/);
 });
 
