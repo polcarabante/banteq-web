@@ -7,7 +7,8 @@ import test from "node:test";
 const raiz = new URL("../", import.meta.url);
 const leer = (ruta) => readFileSync(new URL(`public/${ruta}${ruta ? "/" : ""}index.html`, raiz), "utf8");
 const plano = (h) => h.replace(/<(script|style)\b[\s\S]*?<\/\1>/g, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;|\u00a0/g, " ").replace(/\s+/g, " ");
-const euros = (n) => `(?:${n} €|€${n})(?!\\s*(?:/|al mes|per month|a month))`;
+// No confundir la tarifa de €520 con el valor de €520,000 del gráfico de Atik.
+const euros = (n) => `(?:${n} €|€${n}(?!,\\d{3}))(?!\\s*(?:/|al mes|per month|a month))`;
 const FORMULA = {
   es: ["", "desarrollo-web", "mantenimiento-web", "aviso-legal"],
   ca: ["ca", "ca/desenvolupament-web", "ca/manteniment-web", "ca/avis-legal"],

@@ -17,27 +17,27 @@ const GANCHO = /grat(is|uït|uit)|de franc|\bfree\b|\d\s*€|€\s*\d/i;
 const PORTADAS = {
   es: {
     ruta: "index.html",
-    h1: "Consultoría de IA y automatización para empresas",
-    sub: "Primero revisamos cómo trabajáis, dónde están los datos y qué puede fallar. Después decidís qué automatizar.",
-    cta: "Pedir diagnóstico",
-    title: "Consultoría de IA y automatización en Barcelona | Banteq",
-    desc: "Revisamos procesos, información y vulnerabilidades, y priorizamos dónde aplicar IA y automatización. También diseño web para empresas.",
+    h1: "Consultoría de IA y n8n para empresas",
+    sub: "Antes de automatizar, estudiamos cómo trabaja tu equipo, ordenamos la información y detectamos cuellos de botella. Tú decides qué mejoras implementar.",
+    cta: "Pedir un diagnóstico",
+    title: "Consultoría de IA y n8n en Barcelona para empresas | Banteq",
+    desc: "Consultoría de IA y n8n para empresas de Barcelona y toda España. Diagnosticamos procesos y riesgos antes de automatizar WhatsApp, reservas y presupuestos.",
   },
   ca: {
     ruta: "ca/index.html",
-    h1: "Consultoria d'IA i automatització per a empreses",
-    sub: "Primer revisem com treballeu, on són les dades i què pot fallar. Després decidiu què automatitzar.",
-    cta: "Demanar diagnòstic",
-    title: "Consultoria d'IA i automatització a Barcelona | Banteq",
-    desc: "Revisem processos, informació i vulnerabilitats, i prioritzem on aplicar IA i automatització. També disseny web per a empreses.",
+    h1: "Consultoria d’IA i n8n per a empreses",
+    sub: "Abans d’automatitzar, estudiem com treballa el teu equip, ordenem la informació i detectem colls d’ampolla. Tu decideixes quines millores vols aplicar.",
+    cta: "Demanar un diagnòstic",
+    title: "Consultoria d’IA i n8n a Barcelona per a empreses | Banteq",
+    desc: "Consultoria d’IA i n8n per a empreses de Barcelona i tot Espanya. Analitzem processos i riscos abans d’automatitzar WhatsApp, reserves i pressupostos.",
   },
   en: {
     ruta: "en/index.html",
-    h1: "AI and automation consulting for businesses",
-    sub: "First we review how you work, where your data lives and what can go wrong. Then you decide what to automate.",
-    cta: "Request an assessment",
-    title: "AI and automation consulting in Barcelona | Banteq",
-    desc: "We review processes, information and vulnerabilities, and prioritise where to apply AI and automation. We also design business websites.",
+    h1: "AI and n8n consulting for businesses",
+    sub: "Before automating, we review how your team works, organise your data and spot bottlenecks. You decide which improvements to put into practice.",
+    cta: "Request a review",
+    title: "AI consulting and n8n automation in Barcelona | Banteq",
+    desc: "AI and n8n consulting for businesses in Barcelona and across Spain. We review processes and risks before automating WhatsApp, bookings and quotes.",
   },
 };
 
@@ -82,3 +82,33 @@ test("Datos estructurados de las portadas y llms.txt usan la descripción nueva"
   }
   assert.ok(leer("llms.txt").includes(`> ${PORTADAS.es.desc}\n`));
 });
+
+for (const [idioma, espera, opcion] of [
+  ["es", "dentro de tres meses", "Solo implementamos las mejoras que tú elijas"],
+  ["ca", "d’aquí a tres mesos", "Només implementem les millores que triïs"],
+  ["en", "in three months", "We only implement the changes you choose"],
+]) {
+  test(`Consultoría ${idioma}: caso y alcance visibles antes de las demos`, () => {
+    const html = leer(PORTADAS[idioma].ruta);
+    const caso = html.match(/<section class="bq-consulta">([\s\S]*?)<\/section>/);
+    assert.ok(caso && caso.index < html.indexOf('<div class="bq-demos-rejilla">'));
+    for (const frase of [espera, opcion, "ISO 9001", "WhatsApp", "n8n"]) {
+      assert.ok(texto(caso[1]).includes(frase), frase);
+    }
+    assert.equal((caso[1].match(/<blockquote>/g) || []).length, 2);
+  });
+}
+
+for (const idioma of ["es", "ca", "en"]) {
+  test(`Consultoría ${idioma}: servicio en los datos estructurados y sin enlaces al cuestionario privado`, () => {
+    const html = leer(PORTADAS[idioma].ruta);
+    const grafo = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].flatMap((m) => JSON.parse(m[1])["@graph"] || []);
+    const servicios = grafo.filter((n) => n["@type"] === "Service");
+    assert.equal(servicios.length, 1);
+    assert.equal(servicios[0].name, PORTADAS[idioma].h1);
+    assert.equal(servicios[0].description, PORTADAS[idioma].sub);
+    assert.equal(grafo.filter((n) => n["@type"] === "FAQPage").length, 1);
+    assert.ok(!grafo.some((n) => n["@type"] === "Review"));
+    assert.doesNotMatch(html, /href="[^"]*\/diagnostico"/);
+  });
+}

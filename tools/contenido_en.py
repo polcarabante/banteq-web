@@ -140,6 +140,7 @@ SERVICIOS_EN = [
         "h1": "Business process automation for SMEs",
         "subtitulo": "We connect WhatsApp Business to your calendar and CRM to keep track of every booking.",
         "intro": [
+            "Before automating, we trace how requests arrive, who handles them and where work stalls. You receive a process and risk assessment and a separate review of automation opportunities. You decide whether to proceed with implementation.",
             "How many messages does it take to book an appointment? At Banteq we help small businesses across Spain automate WhatsApp conversations, log orders and process invoices using their existing software. You decide when your team steps in.",
             "Invoices entered by hand, emails that have to be forwarded, data copied from one spreadsheet to another, "
             "requests left unanswered. These are small tasks that add up to hours every week and end up causing mistakes.",
@@ -243,6 +244,7 @@ SERVICIOS_EN = [
         "h1": "Artificial intelligence for businesses",
         "subtitulo": "Assistants that respond, sort and draft inside your tools, with your team in charge.",
         "intro": [
+            "Before building an AI assistant, we check which information is current, who may access it and when a person should step in. The review may show that organising your documents comes first.",
             "At Banteq we build artificial intelligence assistants for SMEs in Barcelona and the Vallès area: they read documents, sort emails and requests, "
             "answer routine enquiries and prepare drafts inside the tools you already use. Always with human review: the AI proposes and your team decides.",
             "Artificial intelligence is already useful in the day-to-day of an SME: it answers enquiries, finds information "
@@ -308,6 +310,7 @@ SERVICIOS_EN = [
         "h1": "n8n automation and tool integration",
         "subtitulo": "Your programs, connected to each other: information moves from one to the next without copying and pasting.",
         "intro": [
+            "Our n8n consulting starts with a process review. If two systems show different amounts for the same order, we agree which record to trust and who resolves discrepancies before connecting them.",
             "Most businesses already have good tools. The problem is that they don't talk to each other: the order is in one program, the customer in another and the invoice in a third, and someone spends part of the day moving data from one place to another.",
             "At Banteq we connect those tools with n8n, with Make or with custom integrations through their APIs, depending on what suits each case.",
         ],

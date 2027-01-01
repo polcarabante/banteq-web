@@ -41,19 +41,19 @@ IMAGEN_GENERAL = "https://banteq.com/framerusercontent.com/images/mesMNsTTSgV6Xg
 
 TEXTOS = {
     "es": {
-        "titular": ("Consultoría de IA", "y automatización"),
-        "servicios": ("Procesos documentados", "Mapa de información y riesgos", "Oportunidades priorizadas"),
-        "alt": "Banteq: consultoría de IA y automatización para empresas — procesos documentados, mapa de información y riesgos, oportunidades priorizadas",
+        "titular": ("Consultoría", "de IA y n8n"),
+        "servicios": ("Diagnóstico de procesos", "Oportunidades de automatización", "WhatsApp, CRM y reservas"),
+        "alt": "Banteq · Consultoría de IA y n8n para empresas. Diagnóstico de procesos y oportunidades de automatización en WhatsApp, CRM y reservas.",
     },
     "ca": {
-        "titular": ("Consultoria d'IA", "i automatització"),
-        "servicios": ("Processos documentats", "Mapa d'informació i riscos", "Oportunitats prioritzades"),
-        "alt": "Banteq: consultoria d'IA i automatització per a empreses — processos documentats, mapa d'informació i riscos, oportunitats prioritzades",
+        "titular": ("Consultoria", "d’IA i n8n"),
+        "servicios": ("Diagnòstic de processos", "Oportunitats d’automatització", "WhatsApp, CRM i reserves"),
+        "alt": "Banteq · Consultoria d’IA i n8n per a empreses. Diagnòstic de processos i oportunitats d’automatització a WhatsApp, CRM i reserves.",
     },
     "en": {
-        "titular": ("AI and automation", "consulting"),
-        "servicios": ("Documented processes", "Information and risk map", "Prioritised opportunities"),
-        "alt": "Banteq: AI and automation consulting for businesses — documented processes, information and risk map, prioritised opportunities",
+        "titular": ("AI and n8n", "consulting"),
+        "servicios": ("Process reviews", "Automation opportunities", "WhatsApp, CRM and bookings"),
+        "alt": "Banteq · AI and n8n consulting for businesses. Process reviews and automation opportunities for WhatsApp, CRM and bookings.",
     },
 }
 IDIOMAS = tuple(TEXTOS)

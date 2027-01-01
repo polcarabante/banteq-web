@@ -45,6 +45,7 @@ SERVICIOS_CA = [
         "h1": "Automatització de processos per a pimes",
         "subtitulo": "Connectem WhatsApp Business amb l’agenda i el CRM perquè cada cita quedi registrada.",
         "intro": [
+            "Abans d’automatitzar, revisem amb el teu equip com arriba cada petició, qui l’atén i on s’encalla. Reps un diagnòstic de processos i vulnerabilitats i un altre d’oportunitats d’automatització. Tu decideixes si vols que les implementem.",
             "Quants missatges intercanvies per concretar una cita? A Banteq t’ajudem a automatitzar WhatsApp, registrar comandes i processar factures amb els programes que ja fas servir. Tu decideixes què es pot resoldre automàticament i quan hi intervé el teu equip.",
             "Cada cop que arriba una comanda per correu, algú n’ha de copiar les dades a l’Excel? Des de Santa Perpètua de Mogoda ajudem pimes de Barcelona i del Vallès, com les de Sabadell, Terrassa, Granollers o Mollet, a automatitzar feines com aquesta. L’equip continua revisant les dades que falten o que no quadren.",
             ["A ", ("a", "RentUp Capital", "/proyectos/rentup-capital"), " vam connectar els formularis del web amb la seva llista de contactes. Quan algú hi deixa les dades, rep una confirmació i l’equip rep un avís per fer-ne el seguiment."],
@@ -179,6 +180,7 @@ SERVICIOS_CA = [
         "h1": "Intel·ligència artificial per a empreses",
         "subtitulo": "Assistents que atenen, classifiquen i redacten dins de les teves eines, amb el teu equip al comandament.",
         "intro": [
+            "Abans de crear un assistent d’IA, comprovem amb el teu equip quina informació està al dia, qui la pot consultar i quan hi ha d’intervenir una persona. El diagnòstic pot indicar que primer cal ordenar els documents.",
             "A Banteq creem assistents d'intel·ligència artificial per a pimes de Barcelona i el Vallès: llegeixen documents, classifiquen correus i sol·licituds, "
             "responen les consultes habituals i preparen esborranys dins de les eines que ja fas servir. Sempre amb revisió humana: la IA proposa i el teu equip decideix.",
             "La intel·ligència artificial ja és útil en el dia a dia d'una pime: respon consultes, troba informació "
@@ -244,6 +246,7 @@ SERVICIOS_CA = [
         "h1": "Consultor n8n: automatització i integració d'eines",
         "subtitulo": "Els teus programes, connectats entre si: la informació passa de l'un a l'altre sense copiar i enganxar.",
         "intro": [
+            "La consultoria amb n8n comença amb un diagnòstic. Si dos programes mostren imports diferents per a la mateixa comanda, acordem quin registre és correcte i qui resol les diferències abans de connectar els sistemes.",
             "La majoria de les empreses ja té bones eines. El problema és que no es parlen: la comanda és en un programa, el client en un altre i la factura en un tercer, i algú dedica part del dia a passar dades d'un lloc a un altre.",
             "A Banteq connectem aquestes eines amb n8n, amb Make o amb integracions a mida mitjançant les seves API, segons el que convingui a cada cas.",
         ],

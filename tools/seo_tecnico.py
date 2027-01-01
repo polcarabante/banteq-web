@@ -202,6 +202,7 @@ def llms_full(guias, fechas):
         f"> Texto de las páginas principales de {C.SITIO} (servicios, proyectos y guías), sin menús ni pie, para "
         f"asistentes de IA. Versión resumida con enlaces: {C.SITIO}/llms.txt. Generado desde el mismo contenido que la web.", "",
         f"{C.ZONA_FRASE} Contacto: {C.EMAIL_CONTACTO}.", "",
+        C.CONSULTORIA, "",
         "## Servicios", ""]
     pagina = lambda nivel, titulo, url, fecha, cuerpo, idioma="es": [
         f"{'#' * nivel} {titulo}", "", f"URL: {url}", f"Actualizado: {fecha or hoy}", f"Idioma: {idioma}", "", *cuerpo]

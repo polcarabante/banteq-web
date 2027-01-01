@@ -531,22 +531,6 @@
     io.observe(g);
   });
 
-  // Ejemplo del restaurante: antes, causa y después aparecen una sola vez, en ese orden (banteq.css).
-  // Sin JS, con movimiento reducido o si ya está en pantalla, se ve entero desde el principio.
-  const montarCaso = () => document.querySelectorAll(".bq-atasco:not([data-bq-listo])").forEach((s) => {
-    s.dataset.bqListo = "1";
-    if (reduceMotion.matches || !("IntersectionObserver" in window)) return;
-    const rejilla = s.querySelector(".bq-at-rejilla");
-    if (!rejilla || rejilla.getBoundingClientRect().top < window.innerHeight * 0.9) return;
-    s.classList.add("bq-at-espera");
-    const io = new IntersectionObserver((entradas) => {
-      if (!entradas.some((e) => e.isIntersecting)) return;
-      io.disconnect();
-      requestAnimationFrame(() => s.classList.remove("bq-at-espera"));
-    }, { rootMargin: "0px 0px -12% 0px" });
-    io.observe(rejilla);
-  });
-
   // ---------------------------------------------------------------------------------------------
   // Formulario de contacto: el cliente elige cómo prefiere que le contactemos, WhatsApp (por
   // defecto) o correo, y solo tiene que dar ese dato. El formulario es el de Framer; aquí se le
@@ -813,11 +797,12 @@
     const links = root.querySelectorAll ? root.querySelectorAll("a") : [];
     for (const link of links) {
       if (/^solicitar diagn[oó]stico(?:\s*solicitar diagn[oó]stico)?$/i.test(link.textContent.trim())) link.setAttribute("href", "/diagnostico");
+      if (/^realizar diagn[oó]stico avanzado(?:\s*realizar diagn[oó]stico avanzado)?$/i.test(link.textContent.trim())) link.setAttribute("href", "#hablemos");
     }
   }
   // Respaldo para las variantes de Framer al cambiar de página o de tamaño. «Quiero mejorar» abre su
   // ventana (sin JS, o en otra pestaña, baja al formulario: /diagnostico es privado y un visitante
-  // nuevo no podría avanzar). «Solicitar diagnóstico» sigue yendo al cuestionario.
+  // nuevo no podría avanzar; «Realizar diagnóstico avanzado» también baja). «Solicitar diagnóstico» sigue yendo al cuestionario.
   document.addEventListener("click", event => {
     const link = event.target.closest?.("a");
     const texto = link ? link.textContent.trim() : "";
@@ -859,14 +844,12 @@
     if (demos) {
       montarDemos();
       montarGarantia();
-      montarCaso();
     }
   }).observe(document.documentElement, { childList: true, subtree: true });
   scanForms();
   scanDemos();
   montarDemos();
   montarGarantia();
-  montarCaso();
 
   setInterval(scanTickers, 1500);
   window.addEventListener("load", scanTickers);

@@ -25,13 +25,16 @@ MOSTRAR_COPILOT_FUNDAE = False
 # #por-que-banteq y la numeración corrida.
 MOSTRAR_POR_QUE_BANTEQ = False
 
-# Intención principal de la portada (2026-12-31): consultoría de IA y automatización, con diagnóstico
-# previo (tools/consultoria_home.py); el diseño web se trabaja en /desarrollo-web. Tres líneas:
+# Intención principal (2026-12-05): «digitalización de pymes». Banteq Digital tiene tres líneas:
 # automatización de procesos, software privado a medida de uso interno y diseño/renovación web.
-META_TITLE = "Consultoría de IA y automatización en Barcelona | Banteq"
+META_TITLE = "Consultoría de IA y n8n en Barcelona para empresas | Banteq"
+# Servicio de la portada en los datos estructurados y llms.txt: el titular y el subtítulo visibles.
+CONSULTORIA_NOMBRE = "Consultoría de IA y n8n para empresas"
+CONSULTORIA_DESC = "Antes de automatizar, estudiamos cómo trabaja tu equipo, ordenamos la información y detectamos cuellos de botella. Tú decides qué mejoras implementar."
+CONSULTORIA = "Antes de implementar IA o flujos con n8n, Banteq ofrece un diagnóstico de procesos y vulnerabilidades y otro de oportunidades de automatización. La implementación es opcional. El mapa de procesos puede ayudar a preparar la certificación ISO 9001. Banteq no certifica."
 # Descripción para buscadores y redes (home y páginas sin una propia). Texto fijado por Banteq: no
 # menciona Copilot ni FUNDAE, que ya no se ofrecen (MOSTRAR_COPILOT_FUNDAE no la cambia).
-META_DESCRIPTION = "Revisamos procesos, información y vulnerabilidades, y priorizamos dónde aplicar IA y automatización. También diseño web para empresas."
+META_DESCRIPTION = "Consultoría de IA y n8n para empresas de Barcelona y toda España. Diagnosticamos procesos y riesgos antes de automatizar WhatsApp, reservas y presupuestos."
 
 # Identidad en buscadores (tools/build.py → apply_seo): dominio canónico, sin www ni barra final, y
 # nombre del sitio para Google (el que muestra encima de la URL en los resultados).
@@ -155,17 +158,17 @@ REVEAL = (
 # Sustituciones de texto en la home (módulo de la página + HTML pre-renderizado).
 HOME = [
     # Hero
-    ("Unicorn AI Partner", "Tecnología aplicada a empresas"),
-    # Titular (2026-12-31): consultoría de IA y automatización. Sin precio ni «gratis» en la primera pantalla.
-    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Consultoría de IA y automatización `,g(`br`,{}),`para empresas`"),
-    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Consultoría de IA y automatización <br class=\"framer-text\">para empresas"),
-    ("`Intelligent Automation for Modern Teams`", "`Consultoría de IA y automatización para empresas`"),
-    ("\"Intelligent Automation for Modern Teams\"", "\"Consultoría de IA y automatización para empresas\""),
+    ("Unicorn AI Partner", "Diagnóstico de procesos para pymes"),
+    # Titular (2026-12-29): diseño web y automatización. Sin precio ni «gratis» en la primera pantalla.
+    ("`Intelligent Automation `,g(`br`,{}),`for Modern Teams`", "`Consultoría de IA y n8n `,g(`br`,{}),`para empresas`"),
+    ("Intelligent Automation <br class=\"framer-text\">for Modern Teams", "Consultoría de IA y n8n <br class=\"framer-text\">para empresas"),
+    ("`Intelligent Automation for Modern Teams`", "`Consultoría de IA y n8n para empresas`"),
+    ("\"Intelligent Automation for Modern Teams\"", "\"Consultoría de IA y n8n para empresas\""),
     (
         "We build AI-powered automation systems that eliminate manual work, reduce costs, and multiply your business performance.",
-        "Primero revisamos cómo trabajáis, dónde están los datos y qué puede fallar. Después decidís qué automatizar.",
+        "Antes de automatizar, estudiamos cómo trabaja tu equipo, ordenamos la información y detectamos cuellos de botella. Tú decides qué mejoras implementar.",
     ),
-    ("Work with Us", "Pedir diagnóstico"),
+    ("Work with Us", "Pedir un diagnóstico"),
     # About: ticker
     ("`500+`", "`Procesos`"),
     (">500+<", ">Procesos<"),
@@ -215,6 +218,19 @@ HOME = [
         "Automated dashboards, business intelligence, performance forecasting.",
         "Informes automáticos, métricas semanales y alertas para decidir con información al día.",
     ),
+    ("Not sure what to automate first?", "¿No sabes por dónde empezar?"),
+    ("Book a free 30-minute AI strategy session.<br class=\"framer-text\">", "En unos 30 minutos puedes dar el primer paso para cambiar cómo trabaja tu empresa y descubrir dónde recuperar tiempo.<br class=\"framer-text\">"),
+    ("`Book a free 30-minute AI strategy session.`,g(`br`,{})", "`En unos 30 minutos puedes dar el primer paso para cambiar cómo trabaja tu empresa y descubrir dónde recuperar tiempo.`,g(`br`,{})"),
+    (
+        "We’ll analyze your current workflows and identify the highest-ROI automation opportunities for your business.",
+        (
+            "Preparamos dos diagnósticos separados: procesos y oportunidades de automatización. El primero organiza cómo trabajáis y ayuda a preparar el camino hacia ISO 9001. "
+            "El segundo identifica tareas que podrían hacerse con menos tiempo y errores. Te contactaremos en menos de 72 horas naturales para comentar las conclusiones, los honorarios y las condiciones de entrega. "
+            "Enviar el cuestionario no supone contratar ni pagar."
+        ),
+    ),
+    # Botón de la tarjeta «Primero entendemos cómo trabajas»: baja al formulario (/diagnostico es privado).
+    ("Schedule a Session", "Realizar diagnóstico avanzado"),
     # Copilot y FUNDAE (antes: precios)
     (
         "Whether you're starting small or scaling fast, we have an automation plan that fits.",
@@ -345,10 +361,10 @@ HOME = [
         "Trabajamos con las herramientas que ya usa tu empresa y las conectamos entre sí para que la información fluya sin copiar y pegar.",
     ),
     # FAQ
-    ("What industries do you work with?", "¿Con qué tipo de empresas trabajáis?"),
+    ("What industries do you work with?", "¿Tengo que contratar la implementación tras el diagnóstico?"),
     (
         "We work with businesses across a wide range of industries including real estate, healthcare, e-commerce, finance, education, legal, SaaS, marketing agencies, and local service businesses. Our AI automation systems are customized to fit your workflows, whether you need lead generation, customer support, appointment booking, CRM automation, or internal operations optimization.",
-        "Con empresas de cualquier sector que quieran trabajar mejor: pymes, equipos administrativos, empresas industriales, inversión inmobiliaria o negocios de servicios. Lo importante no es el sector, sino que haya procesos, datos o tareas que se puedan mejorar con tecnología.",
+        "No. Puedes contratar solo el diagnóstico. Recibes un mapa de procesos y una lista de oportunidades ordenadas por impacto, esfuerzo y riesgo. Si decides avanzar, acordamos contigo qué implementar y cómo comprobar el resultado.",
     ),
     ("How long does implementation take?", "¿Cuánto tarda un proyecto?"),
     (
@@ -381,6 +397,14 @@ HOME = [
     ("Get this Template", "Quiero mejorar"),
 ]
 
+
+# Tarjeta «¿No sabes por dónde empezar?»: tarjeta clara de la derecha (título + frase, sobre el botón).
+# Recoge la idea de la antigua tarjeta «Seguridad y control en cada proceso», que ya no se muestra.
+DIAGNOSTICO_NOTA = (
+    "Primero entendemos cómo trabajas.",
+    "Después automatizamos de forma segura: protegemos tus datos y mantenemos la revisión humana "
+    "donde importa para evitar errores.",
+)
 
 # Variantes móviles que la plantilla escribe en dos líneas.
 LINEAS_MOVIL = [
@@ -910,6 +934,7 @@ SERVICIOS = [
         "h1": "Automatización de procesos para pymes",
         "subtitulo": "Conectamos WhatsApp Business con tu agenda y tu CRM para que cada cita quede registrada.",
         "intro": [
+            "Antes de automatizar, revisamos con tu equipo cómo entra cada solicitud, quién la atiende y dónde se atasca. Recibes un diagnóstico de procesos y vulnerabilidades y otro de oportunidades de automatización. Tú decides si quieres que las implementemos.",
             "¿Cuántos mensajes intercambias para cerrar una cita? En Banteq te ayudamos a automatizar WhatsApp, registrar pedidos y procesar facturas con los programas que ya usas. Tú decides qué puede resolverse automáticamente y cuándo interviene tu equipo.",
             "¿Tu equipo vuelve a teclear en Excel los pedidos que llegan por correo? Desde Santa Perpètua de Mogoda ayudamos a pymes de Barcelona y del Vallès, como las de Sabadell, Terrassa, Granollers o Mollet, a automatizar tareas como esta. El equipo sigue revisando los datos que faltan o no cuadran.",
             ["En ", ("a", "RentUp Capital", "/proyectos/rentup-capital"), " conectamos los formularios de la web con su lista de contactos. Alguien deja sus datos, recibe una confirmación y el equipo recibe el aviso para hacer el seguimiento."],
@@ -1018,6 +1043,7 @@ SERVICIOS = [
         "h1": "Inteligencia artificial para empresas",
         "subtitulo": "Asistentes que atienden, clasifican y redactan dentro de tus herramientas, con tu equipo al mando.",
         "intro": [
+            "Antes de crear un asistente de IA, comprobamos con tu equipo qué información está al día, quién puede consultarla y cuándo debe intervenir una persona. El diagnóstico puede señalar que primero conviene ordenar los documentos.",
             "En Banteq creamos asistentes de inteligencia artificial para pymes de Barcelona y el Vallès: leen documentos, clasifican correos y solicitudes, "
             "responden las consultas habituales y preparan borradores dentro de las herramientas que ya usas. Siempre con revisión humana: la IA propone y tu equipo decide.",
             "La inteligencia artificial ya es útil en el día a día de una pyme: responde consultas, encuentra información "
@@ -1083,6 +1109,7 @@ SERVICIOS = [
         "h1": "Consultor n8n: automatización e integración de herramientas",
         "subtitulo": "Tus programas, conectados entre sí: la información pasa de uno a otro sin copiar y pegar.",
         "intro": [
+            "La consultoría de n8n empieza con un diagnóstico. Si dos programas muestran importes distintos para el mismo pedido, acordamos qué registro es el correcto y quién resuelve las diferencias antes de conectar ambos sistemas.",
             "La mayoría de las empresas ya tiene buenas herramientas. El problema es que no se hablan: el pedido está en un programa, el cliente en otro y la factura en un tercero, y alguien dedica parte del día a pasar datos de un sitio a otro.",
             "En Banteq conectamos esas herramientas con n8n, con Make o con integraciones a medida mediante sus API, según lo que convenga a cada caso.",
         ],

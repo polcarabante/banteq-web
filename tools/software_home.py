@@ -165,3 +165,7 @@ def interior(lang=0):
 <div class="bqs-status"><span class="bqs-before">{t[35]}</span><span class="bqs-after">{t[36]}</span></div></div>
 <label for="bqs-price"><span class="bqs-before">{t[37]}</span><span class="bqs-after">{t[38]}</span></label>
 </div></div></div></div></div>""".replace("\n", "")
+
+# Framer comparte el HTML castellano entre idiomas. Incluimos también los importes de la demo.
+TABLA.extend(tuple(_eur(miles * 1000, lang) for lang in range(3))
+             for miles in (398, 410, 480, 498, 500, 520, 525, 540, 720))

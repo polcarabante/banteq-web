@@ -24,15 +24,16 @@ TABLA = [
     ("Privacidad", "Privacitat", "Privacy"),
     ("© 2026 · Web desarrollada por Banteq", "© 2026 · Web desenvolupat per Banteq", "© 2026 · Website developed by Banteq"),
     # --- Portada: cabecera ---------------------------------------------------------------------
-    ("Tecnología aplicada a empresas", "Tecnologia aplicada a empreses", "Technology for business"),
-    ("Consultoría de IA y automatización", "Consultoria d'IA i automatització", "AI and automation consulting"),
+    ("Diagnóstico de procesos para pymes", "Diagnòstic de processos per a pimes", "Process reviews for SMEs"),
+    ("Consultoría de IA y n8n", "Consultoria d’IA i n8n", "AI and n8n consulting"),
     ("para empresas", "per a empreses", "for businesses"),
-    ("Primero revisamos cómo trabajáis, dónde están los datos y qué puede fallar. Después decidís qué automatizar.",
-     "Primer revisem com treballeu, on són les dades i què pot fallar. Després decidiu què automatitzar.",
-     "First we review how you work, where your data lives and what can go wrong. Then you decide what to automate."),
+    ("Antes de automatizar, estudiamos cómo trabaja tu equipo, ordenamos la información y detectamos cuellos de botella. Tú decides qué mejoras implementar.",
+     "Abans d’automatitzar, estudiem com treballa el teu equip, ordenem la informació i detectem colls d’ampolla. Tu decideixes quines millores vols aplicar.",
+     "Before automating, we review how your team works, organise your data and spot bottlenecks. You decide which improvements to put into practice."),
+    ("Consultoría de IA y n8n para empresas", "Consultoria d’IA i n8n per a empreses", "AI and n8n consulting for businesses"),
     ("Pedir diagnóstico", "Demanar diagnòstic", "Request an assessment"),
     ("Quiero mejorar", "Vull millorar", "I want to improve"),
-    ("Pedir presupuesto", "Demanar pressupost", "Request a quote"),
+    ("Pedir un diagnóstico", "Demanar un diagnòstic", "Request a review"),
     ("Quiero mi web", "Vull el meu web", "Get my website"),
     ("Empresas que ya confían en Banteq", "Empreses que ja confien en Banteq", "Companies that already trust Banteq"),
     # --- Quiénes somos -------------------------------------------------------------------------
@@ -71,6 +72,15 @@ TABLA = [
      "Cobreix la implementació de les automatitzacions incloses en la garantia. No inclou manteniment, eines externes ni costos de tercers.",
      "It covers the implementation of the automations included in the guarantee. It does not include maintenance, external tools or third-party costs."),
     ("Condiciones de la garantía", "Condicions de la garantia", "Guarantee terms"),
+    ("¿No sabes por dónde empezar?", "No saps per on començar?", "Not sure where to start?"),
+    ("En unos 30 minutos puedes dar el primer paso para cambiar cómo trabaja tu empresa y descubrir dónde recuperar tiempo. Preparamos dos diagnósticos separados: procesos y oportunidades de automatización. El primero organiza cómo trabajáis y ayuda a preparar el camino hacia ISO 9001. El segundo identifica tareas que podrían hacerse con menos tiempo y errores. Te contactaremos en menos de 72 horas naturales para comentar las conclusiones, los honorarios y las condiciones de entrega. Enviar el cuestionario no supone contratar ni pagar.",
+     "En uns 30 minuts pots fer el primer pas per canviar com treballa la teva empresa i descobrir on recuperar temps. Preparem dos diagnòstics separats: processos i oportunitats d'automatització. El primer organitza com treballeu i ajuda a preparar el camí cap a la ISO 9001. El segon identifica tasques que es podrien fer amb menys temps i errors. Us contactarem en menys de 72 hores naturals per comentar les conclusions, els honoraris i les condicions de lliurament. Enviar el qüestionari no suposa contractar ni pagar.",
+     "In about 30 minutes you can take the first step towards changing how your business works and discovering where to win back time. We prepare two separate diagnostics: processes and automation opportunities. The first organises how you work and helps prepare the way towards ISO 9001. The second identifies tasks that could be done with less time and fewer errors. We will contact you within 72 calendar hours to go over the conclusions, fees and delivery terms. Submitting the questionnaire does not mean hiring us or paying anything."),
+    ("Primero entendemos cómo trabajas.", "Primer entenem com treballes.", "First we understand how you work."),
+    ("Después automatizamos de forma segura: protegemos tus datos y mantenemos la revisión humana donde importa para evitar errores.",
+     "Després automatitzem de manera segura: protegim les teves dades i mantenim la revisió humana on importa per evitar errors.",
+     "Then we automate safely: we protect your data and keep human review where it matters to avoid mistakes."),
+    ("Realizar diagnóstico avanzado", "Fer el diagnòstic avançat", "Take the advanced diagnostic"),
     # --- Desarrollo web -------------------------------------------------------------------------
     ("desarrollo web", "desenvolupament web", "web development"),
     ("Webs que trabajan para tu negocio", "Webs que treballen per al teu negoci", "Websites that work for your business"),
@@ -199,10 +209,10 @@ TABLA = [
     # --- Preguntas frecuentes ---------------------------------------------------------------------
     ("preguntas frecuentes", "preguntes freqüents", "frequently asked questions"),
     ("Preguntas frecuentes", "Preguntes freqüents", "Frequently asked questions"),
-    ("¿Con qué tipo de empresas trabajáis?", "Amb quin tipus d'empreses treballeu?", "What kinds of companies do you work with?"),
-    ("Con empresas de cualquier sector que quieran trabajar mejor: pymes, equipos administrativos, empresas industriales, inversión inmobiliaria o negocios de servicios. Lo importante no es el sector, sino que haya procesos, datos o tareas que se puedan mejorar con tecnología.",
-     "Amb empreses de qualsevol sector que vulguin treballar millor: pimes, equips administratius, empreses industrials, inversió immobiliària o negocis de serveis. L'important no és el sector, sinó que hi hagi processos, dades o tasques que es puguin millorar amb tecnologia.",
-     "With businesses in any sector that want to work better: SMEs, administrative teams, industrial companies, real estate investment or service businesses. What matters is not the sector, but that there are processes, data or tasks that technology can improve."),
+    ("¿Tengo que contratar la implementación tras el diagnóstico?", "He de contractar la implementació després del diagnòstic?", "Do I have to pay for implementation after the review?"),
+    ("No. Puedes contratar solo el diagnóstico. Recibes un mapa de procesos y una lista de oportunidades ordenadas por impacto, esfuerzo y riesgo. Si decides avanzar, acordamos contigo qué implementar y cómo comprobar el resultado.",
+     "No. Pots contractar només el diagnòstic. Reps un mapa de processos i una llista d’oportunitats ordenades per impacte, esforç i risc. Si decideixes avançar, acordem què implementarem i com comprovarem el resultat.",
+     "No. You can book the review on its own. You receive a process map and a list of opportunities ranked by impact, effort and risk. If you decide to proceed, we agree on what to implement and how to measure the results."),
     ("¿Cuánto tarda un proyecto?", "Quant triga un projecte?", "How long does a project take?"),
     ("Depende del alcance. Una automatización concreta o una web corporativa no se plantean igual que un sistema que conecta varios departamentos. Después del diagnóstico te damos un plan con fases y plazos concretos.",
      "Depèn de l'abast. Una automatització concreta o un web corporatiu no es plantegen igual que un sistema que connecta diversos departaments. Després del diagnòstic et donem un pla amb fases i terminis concrets.",
@@ -321,11 +331,12 @@ TABLA = [
     ("Nueva Zelanda (+64)", "Nova Zelanda (+64)", "New Zealand (+64)"),
 ]
 
-from consultoria_home import TABLA as CONSULTORIA_HOME
-TABLA.extend(CONSULTORIA_HOME)
 from software_home import TABLA as SOFTWARE_HOME
 TABLA.extend(SOFTWARE_HOME)
 from software_nara import TABLA as SOFTWARE_NARA
 TABLA.extend(fila for fila in SOFTWARE_NARA if fila not in SOFTWARE_HOME)
 from carrusel_web import TABLA as CARRUSEL_WEB
 TABLA.extend(CARRUSEL_WEB)
+
+from consultoria import TEXTOS as CONSULTORIA
+TABLA.extend(CONSULTORIA.values())

@@ -1,6 +1,8 @@
 # Banteq
 
-> Revisamos procesos, información y vulnerabilidades, y priorizamos dónde aplicar IA y automatización. También diseño web para empresas.
+> Consultoría de IA y n8n para empresas de Barcelona y toda España. Diagnosticamos procesos y riesgos antes de automatizar WhatsApp, reservas y presupuestos.
+
+Antes de implementar IA o flujos con n8n, Banteq ofrece un diagnóstico de procesos y vulnerabilidades y otro de oportunidades de automatización. La implementación es opcional. El mapa de procesos puede ayudar a preparar la certificación ISO 9001. Banteq no certifica.
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. Contacto: pol@banteq.org o el formulario de https://banteq.com/#hablemos.
 
@@ -13,7 +15,7 @@ Texto completo de servicios, proyectos y guías, sin menús ni pie: https://bant
 
 ## Servicios
 
-- [Consultoría de IA y automatización para empresas](https://banteq.com/): Primero revisamos cómo trabajáis, dónde están los datos y qué puede fallar. Después decidís qué automatizar. La implementación es opcional y se presupuesta aparte. La documentación puede servirte para preparar ISO 9001. Banteq no certifica: la certificación la concede una entidad independiente.
+- [Consultoría de IA y n8n para empresas](https://banteq.com/): Antes de automatizar, estudiamos cómo trabaja tu equipo, ordenamos la información y detectamos cuellos de botella. Tú decides qué mejoras implementar.
 - [Automatización de procesos](https://banteq.com/automatizacion-procesos): Automatizamos pedidos, citas, facturas y correos de pymes con las herramientas que ya usas. En Barcelona, el Vallès y en remoto en toda España.
 - [Software a medida de uso interno](https://banteq.com/software-a-medida): Software de gestión a medida para pymes: cambia Excel dispersos por una herramienta privada con usuarios y permisos. Barcelona, el Vallès y toda España.
 - [Software para psicólogos](https://banteq.com/software-para-psicologos): Nara es un programa para psicólogos con agenda, fichas de pacientes, notas privadas, cobros y bonos de sesiones. Crea tu cuenta y pruébalo.

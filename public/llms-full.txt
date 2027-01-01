@@ -4,15 +4,19 @@
 
 Estamos en Santa Perpètua de Mogoda (Barcelona) y trabajamos con empresas de Barcelona, el Vallès y, en remoto, del resto de España. Contacto: pol@banteq.org.
 
+Antes de implementar IA o flujos con n8n, Banteq ofrece un diagnóstico de procesos y vulnerabilidades y otro de oportunidades de automatización. La implementación es opcional. El mapa de procesos puede ayudar a preparar la certificación ISO 9001. Banteq no certifica.
+
 ## Servicios
 
 ### Automatización de procesos para pymes
 
 URL: https://banteq.com/automatizacion-procesos
-Actualizado: 2026-12-29
+Actualizado: 2027-01-01
 Idioma: es
 
 Conectamos WhatsApp Business con tu agenda y tu CRM para que cada cita quede registrada.
+
+Antes de automatizar, revisamos con tu equipo cómo entra cada solicitud, quién la atiende y dónde se atasca. Recibes un diagnóstico de procesos y vulnerabilidades y otro de oportunidades de automatización. Tú decides si quieres que las implementemos.
 
 ¿Cuántos mensajes intercambias para cerrar una cita? En Banteq te ayudamos a automatizar WhatsApp, registrar pedidos y procesar facturas con los programas que ya usas. Tú decides qué puede resolverse automáticamente y cuándo interviene tu equipo.
 
@@ -276,7 +280,7 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Software para psicólogos y consultas de psicología
 
 URL: https://banteq.com/software-para-psicologos
-Actualizado: 2026-12-31
+Actualizado: 2027-01-01
 Idioma: es
 
 La agenda, las notas y los cobros de tu consulta en un solo lugar. Y pacientes que no tienen que contar su historia desde cero.
@@ -382,10 +386,12 @@ También te puede interesar: [software a medida](https://banteq.com/software-a-m
 ### Inteligencia artificial para empresas
 
 URL: https://banteq.com/inteligencia-artificial
-Actualizado: 2026-12-29
+Actualizado: 2027-01-01
 Idioma: es
 
 Asistentes que atienden, clasifican y redactan dentro de tus herramientas, con tu equipo al mando.
+
+Antes de crear un asistente de IA, comprobamos con tu equipo qué información está al día, quién puede consultarla y cuándo debe intervenir una persona. El diagnóstico puede señalar que primero conviene ordenar los documentos.
 
 En Banteq creamos asistentes de inteligencia artificial para pymes de Barcelona y el Vallès: leen documentos, clasifican correos y solicitudes, responden las consultas habituales y preparan borradores dentro de las herramientas que ya usas. Siempre con revisión humana: la IA propone y tu equipo decide.
 
@@ -460,10 +466,12 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Consultor n8n: automatización e integración de herramientas
 
 URL: https://banteq.com/automatizacion-n8n
-Actualizado: 2026-12-29
+Actualizado: 2027-01-01
 Idioma: es
 
 Tus programas, conectados entre sí: la información pasa de uno a otro sin copiar y pegar.
+
+La consultoría de n8n empieza con un diagnóstico. Si dos programas muestran importes distintos para el mismo pedido, acordamos qué registro es el correcto y quién resuelve las diferencias antes de conectar ambos sistemas.
 
 La mayoría de las empresas ya tiene buenas herramientas. El problema es que no se hablan: el pedido está en un programa, el cliente en otro y la factura en un tercero, y alguien dedica parte del día a pasar datos de un sitio a otro.
 
