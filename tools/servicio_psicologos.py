@@ -1,13 +1,13 @@
 """Página «software para psicólogos» (Nara by Banteq) en los tres idiomas (2026-12-29).
 
 Módulo autónomo, mismo formato de bloques que SERVICIOS; lo registran al final contenido.py,
-contenido_ca.py y contenido_en.py. Solo describe funciones comprobadas en la demo de Nara
+contenido_ca.py y contenido_en.py. Solo describe funciones comprobadas en Nara
 (https://nara.banteq.com/). Nara NO emite facturas ni escribe a los pacientes: se dice. Sin
 precios, clientes, cifras ni afirmaciones de cumplimiento del RGPD hasta que Pol las confirme.
-Los bloques "captura" (nombre, alt, pie) son pantallas de la demo hechas con tools/capturas_nara.mjs.
+Los bloques "captura" (nombre, alt, pie) son pantallas de Nara con datos ficticios hechas con tools/capturas_nara.mjs.
 "producto" añade el nodo SoftwareApplication al JSON-LD (build.py).
 """
-DEMO = "https://nara.banteq.com/"
+APP = "https://nara.banteq.com/"
 
 PSICOLOGOS_ES = {
     "slug": "software-para-psicologos",
@@ -20,13 +20,13 @@ PSICOLOGOS_ES = {
     "title": "Software para psicólogos: agenda, notas y bonos | Nara",
     "descripcion": (
         "Nara es un programa para psicólogos con agenda, fichas de pacientes, notas privadas, cobros y bonos "
-        "de sesiones. Prueba la demo con datos ficticios."
+        "de sesiones. Crea tu cuenta y pruébalo."
     ),
     "h1": "Software para psicólogos y consultas de psicología",
     "subtitulo": "La agenda, las notas y los cobros de tu consulta en un solo lugar. Y pacientes que no tienen que contar su historia desde cero.",
     "intro": [
         "Nara es un software de gestión para psicólogos desarrollado por Banteq. En un mismo programa llevas las citas, las fichas de pacientes, las notas de sesión, los cobros y los bonos. Tus pacientes tienen un portal propio para preparar su historia antes de la primera visita.",
-        [("a", "Prueba la demo de Nara", DEMO), " con una cuenta de ejemplo: se abre en el navegador y los datos son ficticios. Si quieres usarlo en tu consulta, ", ("a", "cuéntanos cómo trabajas", "#hablemos"), ". Las pantallas que verás aquí son de esa demo."],
+        [("a", "Crea tu cuenta en Nara", APP), " y ábrelo en el navegador, sin instalar nada. Si antes quieres resolver alguna duda, ", ("a", "cuéntanos cómo trabajas", "#hablemos"), ". Las pantallas que verás aquí son de Nara, con datos ficticios."],
     ],
     "secciones": [
         ("Cambiar de psicólogo sin contarlo todo desde cero", [
@@ -90,16 +90,16 @@ PSICOLOGOS_ES = {
         ("Preguntas frecuentes", [
             ("faq", [
                 ("¿Qué es un software para psicólogos?", "Es un programa pensado para gestionar una consulta de psicología: citas, fichas de pacientes, notas de sesión y cobros. Sustituye a la combinación de calendario, hojas de cálculo y documentos sueltos."),
-                ("¿Puedo probar Nara antes de decidir?", "Sí. La demo se abre en el navegador con una cuenta de ejemplo. Usa solo datos inventados: es un entorno de prueba, no un lugar para guardar información de pacientes reales."),
+                ("¿Puedo probar Nara antes de decidir?", "Sí. Creas tu cuenta y puedes hacer una prueba gratuita de 14 días. Para empezarla se pide una tarjeta, pero ese día no se cobra nada. Si cancelas antes de que termine, no pagas."),
                 ("¿Mis pacientes pueden leer mis notas?", "No. Las notas clínicas no aparecen en el portal del paciente. Allí cada persona ve su propia historia, los permisos que ha dado, sus pagos y sus bonos."),
                 ("¿Qué pasa con la historia del paciente si cambia de psicólogo?", "Se queda con él. Puede compartirla con el nuevo profesional mediante un enlace, elegir qué respuestas incluye y retirar el acceso al anterior. Las notas clínicas que escribió cada psicólogo no se comparten."),
                 ("¿Nara hace facturas?", "No. Registra cobros, vencimientos y bonos, pero no emite facturas. Para eso sigues con tu programa de facturación o con tu gestoría."),
                 ("¿Funciona en el móvil?", "Sí. Se usa desde el navegador, tanto en el ordenador como en el teléfono. En el móvil la agenda muestra un día cada vez."),
-                ("¿Cómo empiezo a usarlo en mi consulta?", "Prueba la demo y escríbenos con el formulario de esta página. Dinos cuántos profesionales sois y qué usáis ahora. Te contestamos con las condiciones, el precio y cómo se tratarían los datos."),
+                ("¿Cómo empiezo a usarlo en mi consulta?", "Crea tu cuenta de profesional con tu nombre y tu correo. Antes de que puedas invitar a pacientes, comprobamos tu colegiación. Antes de guardar sus datos, aceptas el contrato de encargo de tratamiento. Si tienes dudas, escríbenos con el formulario de esta página."),
             ]),
         ]),
         ("¿Lo vemos con tu consulta?", [
-            ("p", ["Estamos en Santa Perpètua de Mogoda (Barcelona) y atendemos en remoto a consultas de toda España. ", ("a", "Escríbenos", "#hablemos"), " o ", ("a", "abre la demo", DEMO), "."]),
+            ("p", ["Estamos en Santa Perpètua de Mogoda (Barcelona) y atendemos en remoto a consultas de toda España. ", ("a", "Escríbenos", "#hablemos"), " o ", ("a", "entra en Nara", APP), "."]),
             ("p", ["También te puede interesar: ", ("a", "software a medida", "/software-a-medida"), ", ", ("a", "automatización de procesos", "/automatizacion-procesos"), " y ", ("a", "diseño web", "/desarrollo-web"), "."]),
         ]),
     ],
@@ -116,13 +116,13 @@ PSICOLOGOS_CA = {
     "title": "Programari i software per a psicòlegs | Nara by Banteq",
     "descripcion": (
         "Nara és un programa per a psicòlegs amb agenda, fitxes de pacients, notes privades, cobraments i "
-        "abonaments. Prova la demo amb dades fictícies."
+        "abonaments. Crea el teu compte i prova’l."
     ),
     "h1": "Programari per a psicòlegs i consultes de psicologia",
     "subtitulo": "L’agenda, les notes i els cobraments de la teva consulta en un sol lloc. I pacients que no han d’explicar la seva història des de zero.",
     "intro": [
         "Nara és un software de gestió per a psicòlegs desenvolupat per Banteq. En un mateix programa portes les cites, les fitxes de pacients, les notes de sessió, els cobraments i els abonaments. Els teus pacients tenen un portal propi per preparar la seva història abans de la primera visita.",
-        [("a", "Prova la demo de Nara", DEMO), " amb un compte d’exemple: s’obre al navegador i les dades són fictícies. L’aplicació és en castellà. Si la vols fer servir a la teva consulta, ", ("a", "explica’ns com treballes", "#hablemos"), ". Les pantalles que veuràs aquí són d’aquesta demo."],
+        [("a", "Crea el teu compte a Nara", APP), " i obre’l al navegador, sense instal·lar res. L’aplicació és en castellà. Si abans vols resoldre algun dubte, ", ("a", "explica’ns com treballes", "#hablemos"), ". Les pantalles que veuràs aquí són de Nara, amb dades fictícies."],
     ],
     "secciones": [
         ("Canviar de psicòleg sense explicar-ho tot des de zero", [
@@ -186,16 +186,16 @@ PSICOLOGOS_CA = {
         ("Preguntes freqüents", [
             ("faq", [
                 ("Què és un software per a psicòlegs?", "És un programa pensat per gestionar una consulta de psicologia: cites, fitxes de pacients, notes de sessió i cobraments. Substitueix la combinació de calendari, fulls de càlcul i documents separats."),
-                ("Puc provar Nara abans de decidir?", "Sí. La demo s’obre al navegador amb un compte d’exemple. Fes servir només dades inventades: és un entorn de prova, no un lloc per desar informació de pacients reals."),
+                ("Puc provar Nara abans de decidir?", "Sí. Crees el teu compte i pots fer una prova gratuïta de 14 dies. Per començar-la es demana una targeta, però aquell dia no es cobra res. Si cancel·les abans que s’acabi, no pagues."),
                 ("Els meus pacients poden llegir les meves notes?", "No. Les notes clíniques no apareixen al portal del pacient. Allà cada persona veu la seva història, els permisos que ha donat, els seus pagaments i els seus abonaments."),
                 ("Què passa amb la història del pacient si canvia de psicòleg?", "Es queda amb ell. La pot compartir amb el nou professional mitjançant un enllaç, triar quines respostes inclou i retirar l’accés a l’anterior. Les notes clíniques que va escriure cada psicòleg no es comparteixen."),
                 ("Nara fa factures?", "No. Registra cobraments, venciments i abonaments, però no emet factures. Per a això continues amb el teu programa de facturació o amb la teva gestoria."),
                 ("Funciona al mòbil?", "Sí. Es fa servir des del navegador, tant a l’ordinador com al telèfon. Al mòbil l’agenda mostra un dia cada vegada."),
-                ("Com començo a fer-lo servir a la meva consulta?", "Prova la demo i escriu-nos amb el formulari d’aquesta pàgina. Digues-nos quants professionals sou i què feu servir ara. Et responem amb les condicions, el preu i com es tractarien les dades."),
+                ("Com començo a fer-lo servir a la meva consulta?", "Crea el teu compte de professional amb el teu nom i el teu correu. Abans que puguis convidar pacients, comprovem la teva col·legiació. Abans de desar les seves dades, acceptes el contracte d’encàrrec de tractament. Si tens dubtes, escriu-nos amb el formulari d’aquesta pàgina."),
             ]),
         ]),
         ("Ho mirem amb la teva consulta?", [
-            ("p", ["Som a Santa Perpètua de Mogoda (Barcelona) i atenem en remot consultes de tot Espanya. ", ("a", "Escriu-nos", "#hablemos"), " o ", ("a", "obre la demo", DEMO), "."]),
+            ("p", ["Som a Santa Perpètua de Mogoda (Barcelona) i atenem en remot consultes de tot Espanya. ", ("a", "Escriu-nos", "#hablemos"), " o ", ("a", "entra a Nara", APP), "."]),
             ("p", ["També et pot interessar: ", ("a", "programari a mida", "/ca/programari-a-mida"), ", ", ("a", "automatització de processos", "/ca/automatitzacio-processos"), " i ", ("a", "disseny web", "/ca/desenvolupament-web"), "."]),
         ]),
     ],
@@ -212,13 +212,13 @@ PSICOLOGOS_EN = {
     "title": "Software for Psychologists in Spain | Nara by Banteq",
     "descripcion": (
         "Nara is practice software for psychologists: diary, patient records, private notes, payments and "
-        "session packs. Try the demo with sample data."
+        "session packs. Create your account and try it."
     ),
     "h1": "Software for psychologists and psychology practices",
     "subtitulo": "Your practice’s diary, notes and payments in one place. And patients who do not have to tell their story from scratch.",
     "intro": [
         "Nara is practice management software for psychologists, developed by Banteq. One program holds your appointments, patient records, session notes, payments and session packs. Your patients get their own portal to prepare their history before the first visit.",
-        [("a", "Try the Nara demo", DEMO), " with a sample account: it opens in your browser and all the data is fictional. The application is in Spanish. To use it in your practice, ", ("a", "tell us how you work", "#hablemos"), ". The screens on this page come from that demo."],
+        [("a", "Create your Nara account", APP), " and open it in your browser, with nothing to install. The application is in Spanish. If you have any questions first, ", ("a", "tell us how you work", "#hablemos"), ". The screens on this page come from Nara, with fictional data."],
     ],
     "secciones": [
         ("Changing psychologist without starting from scratch", [
@@ -282,16 +282,16 @@ PSICOLOGOS_EN = {
         ("Frequently asked questions", [
             ("faq", [
                 ("What is software for psychologists?", "It is a program for running a psychology practice: appointments, patient records, session notes and payments. It replaces the mix of calendar, spreadsheets and separate documents."),
-                ("Can I try Nara before deciding?", "Yes. The demo opens in your browser with a sample account. Use made-up data only: it is a test environment, not a place to keep real patients’ information."),
+                ("Can I try Nara before deciding?", "Yes. You create your account and can take a 14-day free trial. A card is required to start it, but nothing is charged that day. If you cancel before it ends, you pay nothing."),
                 ("Can my patients read my notes?", "No. Clinical notes do not appear in the patient portal. There, each person sees their own history, the permissions they have given, their payments and their session packs."),
                 ("What happens to the patient’s history if they change psychologist?", "It stays with them. They can share it with the new professional through a link, choose which answers to include and withdraw the previous one’s access. The clinical notes each psychologist wrote are not shared."),
                 ("Does Nara issue invoices?", "No. It records payments, due dates and session packs, but it does not issue invoices. You keep using your invoicing program or your accountant for that."),
                 ("Does it work on a phone?", "Yes. You use it from the browser, on a computer or a phone. On a phone the diary shows one day at a time."),
-                ("How do I start using it in my practice?", "Try the demo and write to us using the form on this page. Tell us how many professionals you are and what you use now. We will reply with the terms, the price and how the data would be handled."),
+                ("How do I start using it in my practice?", "Create your professional account with your name and email. Before you can invite patients, we check your professional registration. Before storing their data, you accept the data processing agreement. If you have questions, write to us using the form on this page."),
             ]),
         ]),
         ("Shall we look at your practice?", [
-            ("p", ["We are based in Santa Perpètua de Mogoda (Barcelona) and work remotely with practices across Spain. ", ("a", "Write to us", "#hablemos"), " or ", ("a", "open the demo", DEMO), "."]),
+            ("p", ["We are based in Santa Perpètua de Mogoda (Barcelona) and work remotely with practices across Spain. ", ("a", "Write to us", "#hablemos"), " or ", ("a", "open Nara", APP), "."]),
             ("p", ["You may also be interested in: ", ("a", "custom software", "/en/custom-software"), ", ", ("a", "process automation", "/en/process-automation"), " and ", ("a", "web design", "/en/web-development"), "."]),
         ]),
     ],

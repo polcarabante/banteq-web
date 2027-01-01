@@ -2,11 +2,11 @@
 
 Va antes que el de Atik. Datos ficticios. El interruptor muestra lo que hace la aplicación: la
 paciente decide qué apartados de su historia ve su psicóloga. El mensaje central (Pol, 2026-12-29): al
-cambiar de psicólogo no hay que volver a contarlo todo; en la demo, el paciente comparte por enlace.
+cambiar de psicólogo no hay que volver a contarlo todo; en Nara, el paciente comparte por enlace.
 """
 from html import escape
 
-DEMO = "https://nara.banteq.com/"
+APP = "https://nara.banteq.com/"
 TABLA = [
     ("Nara, software para psicólogos", "Nara, programari per a psicòlegs", "Nara, software for psychologists"),  # 0
     ("La consulta, en orden", "La consulta, en ordre", "A practice in order"),
@@ -15,7 +15,7 @@ TABLA = [
     ("Tu paciente llega con su historia ya escrita. Elige qué comparte y puede retirarlo cuando quiera.", "El teu pacient arriba amb la seva història ja escrita. Tria què comparteix i ho pot retirar quan vulgui.", "Your patient arrives with their history already written. They choose what to share and can withdraw it at any time."),
     ("Cobros y bonos al día", "Cobraments i abonaments al dia", "Payments and session packs up to date"),  # 5
     ("Sesiones que quedan, pagos pendientes y avisos antes de que venzan.", "Sessions que queden, pagaments pendents i avisos abans que vencin.", "Sessions left, outstanding payments and reminders before they fall due."),
-    ("Ver demo de Nara", "Veure la demo de Nara", "See the Nara demo"),
+    ("Probar Nara", "Provar Nara", "Try Nara"),
     ("Hoy", "Avui", "Today"),
     ("Agenda", "Agenda", "Diary"),
     ("Pacientes", "Pacients", "Patients"),  # 10
@@ -80,6 +80,6 @@ def panel(lang=0):
 <label for="bqn-share"><span class="bqs-before">{t[28]}</span><span class="bqs-after">{t[29]}</span></label>
 </div></div></div>
 <div class="bqs-side-l"><h3 class="bqn-title">{t[0]}</h3><p class="bqn-lead">{t[31]}</p><ul class="bqs-features">{puntos}</ul>
-<a class="bqs-primary" href="{DEMO}" target="_blank" rel="noopener noreferrer">{t[7]}<span aria-hidden="true">↗</span></a>
+<a class="bqs-primary" href="{APP}" target="_blank" rel="noopener noreferrer">{t[7]}<span aria-hidden="true">↗</span></a>
 <a class="bqn-more" href="/software-para-psicologos">{t[30]}</a></div>
 </div>"""

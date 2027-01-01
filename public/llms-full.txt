@@ -276,14 +276,14 @@ También te puede interesar: [automatización de procesos](https://banteq.com/au
 ### Software para psicólogos y consultas de psicología
 
 URL: https://banteq.com/software-para-psicologos
-Actualizado: 2026-12-29
+Actualizado: 2026-12-31
 Idioma: es
 
 La agenda, las notas y los cobros de tu consulta en un solo lugar. Y pacientes que no tienen que contar su historia desde cero.
 
 Nara es un software de gestión para psicólogos desarrollado por Banteq. En un mismo programa llevas las citas, las fichas de pacientes, las notas de sesión, los cobros y los bonos. Tus pacientes tienen un portal propio para preparar su historia antes de la primera visita.
 
-[Prueba la demo de Nara](https://nara.banteq.com/) con una cuenta de ejemplo: se abre en el navegador y los datos son ficticios. Si quieres usarlo en tu consulta, [cuéntanos cómo trabajas](https://banteq.com/#hablemos). Las pantallas que verás aquí son de esa demo.
+[Crea tu cuenta en Nara](https://nara.banteq.com/) y ábrelo en el navegador, sin instalar nada. Si antes quieres resolver alguna duda, [cuéntanos cómo trabajas](https://banteq.com/#hablemos). Las pantallas que verás aquí son de Nara, con datos ficticios.
 
 #### Cambiar de psicólogo sin contarlo todo desde cero
 
@@ -351,7 +351,7 @@ Es un programa pensado para gestionar una consulta de psicología: citas, fichas
 
 **¿Puedo probar Nara antes de decidir?**
 
-Sí. La demo se abre en el navegador con una cuenta de ejemplo. Usa solo datos inventados: es un entorno de prueba, no un lugar para guardar información de pacientes reales.
+Sí. Creas tu cuenta y puedes hacer una prueba gratuita de 14 días. Para empezarla se pide una tarjeta, pero ese día no se cobra nada. Si cancelas antes de que termine, no pagas.
 
 **¿Mis pacientes pueden leer mis notas?**
 
@@ -371,11 +371,11 @@ Sí. Se usa desde el navegador, tanto en el ordenador como en el teléfono. En e
 
 **¿Cómo empiezo a usarlo en mi consulta?**
 
-Prueba la demo y escríbenos con el formulario de esta página. Dinos cuántos profesionales sois y qué usáis ahora. Te contestamos con las condiciones, el precio y cómo se tratarían los datos.
+Crea tu cuenta de profesional con tu nombre y tu correo. Antes de que puedas invitar a pacientes, comprobamos tu colegiación. Antes de guardar sus datos, aceptas el contrato de encargo de tratamiento. Si tienes dudas, escríbenos con el formulario de esta página.
 
 #### ¿Lo vemos con tu consulta?
 
-Estamos en Santa Perpètua de Mogoda (Barcelona) y atendemos en remoto a consultas de toda España. [Escríbenos](https://banteq.com/#hablemos) o [abre la demo](https://nara.banteq.com/).
+Estamos en Santa Perpètua de Mogoda (Barcelona) y atendemos en remoto a consultas de toda España. [Escríbenos](https://banteq.com/#hablemos) o [entra en Nara](https://nara.banteq.com/).
 
 También te puede interesar: [software a medida](https://banteq.com/software-a-medida), [automatización de procesos](https://banteq.com/automatizacion-procesos) y [diseño web](https://banteq.com/desarrollo-web).
 

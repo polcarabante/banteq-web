@@ -1,6 +1,6 @@
 {
  "https://banteq.com/": {
-  "firma": "58617f3491e2",
+  "firma": "259fdd5e95bc",
   "fecha": "2026-12-31"
  },
  "https://banteq.com/automatizacion-n8n": {
@@ -40,7 +40,7 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca": {
-  "firma": "e41cbd775e05",
+  "firma": "8472f911c7ba",
   "fecha": "2026-12-31"
  },
  "https://banteq.com/ca/automatitzacio-n8n": {
@@ -96,8 +96,8 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/ca/programari-per-a-psicolegs": {
-  "firma": "8b739f63ce9d",
-  "fecha": "2026-12-29"
+  "firma": "c0ac4b2e2fbd",
+  "fecha": "2026-12-31"
  },
  "https://banteq.com/ca/projectes": {
   "firma": "b3644bbaaff2",
@@ -116,7 +116,7 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en": {
-  "firma": "2c806e7eeb09",
+  "firma": "e44143341f19",
   "fecha": "2026-12-31"
  },
  "https://banteq.com/en/artificial-intelligence": {
@@ -176,8 +176,8 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/en/software-for-psychologists": {
-  "firma": "d1cb2ff271ae",
-  "fecha": "2026-12-29"
+  "firma": "c91964101407",
+  "fecha": "2026-12-31"
  },
  "https://banteq.com/en/web-development": {
   "firma": "d421586a3b46",
@@ -264,7 +264,7 @@
   "fecha": "2026-12-29"
  },
  "https://banteq.com/software-para-psicologos": {
-  "firma": "001f869d75a4",
-  "fecha": "2026-12-29"
+  "firma": "f7326b2fc1b9",
+  "fecha": "2026-12-31"
  }
 }
