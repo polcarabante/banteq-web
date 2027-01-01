@@ -175,7 +175,7 @@ de 12 meses; sin penalizaciones definidas: no añadirlas.
   Sin JS (o con Cmd/Ctrl+clic) baja al formulario, `#hablemos`, igual que «Realizar diagnóstico avanzado»
   de la tarjeta «Primero entendemos cómo trabajas»: `/diagnostico` es privado y la portada no lo enlaza.
   En el móvil ese botón no cabe en una línea: el texto va en dos (banteq.css).
-  El caso del restaurante y los dos diagnósticos están en `tools/consultoria.py` (ES/CA/EN).
+  El caso de la distribuidora y los dos diagnósticos están en `tools/consultoria.py` (ES/CA/EN).
 - Arriba, «Enviar mi idea»: texto libre, nombre, empresa y WhatsApp o correo. Va a `/api/leads` con
   `formType: "Idea de mejora"`: contacto en la lista de contacto de Brevo (`BREVO_CONTACT_LIST_ID`)
   con `TIPO_SOLICITUD` = «Idea de mejora», aviso a `BREVO_ADMIN_EMAIL` con el asunto «Idea de

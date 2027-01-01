@@ -84,15 +84,15 @@ test("Datos estructurados de las portadas y llms.txt usan la descripción nueva"
 });
 
 for (const [idioma, espera, opcion] of [
-  ["es", "dentro de tres meses", "Solo implementamos las mejoras que tú elijas"],
-  ["ca", "d’aquí a tres mesos", "Només implementem les millores que triïs"],
-  ["en", "in three months", "We only implement the changes you choose"],
+  ["es", "Podemos entregar 300 el viernes y 200 el martes", "Solo implementamos las mejoras que tú elijas"],
+  ["ca", "En podem entregar 300 divendres i 200 dimarts", "Només implementem les millores que triïs"],
+  ["en", "We can deliver 300 on Friday and 200 on Tuesday", "We only implement the changes you choose"],
 ]) {
   test(`Consultoría ${idioma}: caso y alcance visibles antes de las demos`, () => {
     const html = leer(PORTADAS[idioma].ruta);
     const caso = html.match(/<section class="bq-consulta">([\s\S]*?)<\/section>/);
     assert.ok(caso && caso.index < html.indexOf('<div class="bq-demos-rejilla">'));
-    for (const frase of [espera, opcion, "ISO 9001", "WhatsApp", "n8n"]) {
+    for (const frase of [espera, opcion, "ISO 9001", "500", "600", "n8n"]) {
       assert.ok(texto(caso[1]).includes(frase), frase);
     }
     assert.equal((caso[1].match(/<blockquote>/g) || []).length, 2);
